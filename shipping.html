@@ -22,13 +22,7 @@
 <style>
 .trackbox{margin:18px 0 10px}
 .trackopen{display:block;width:100%;min-height:46px;border-radius:12px;border:1px solid var(--accent);background:var(--accent);color:#fff;font:inherit;font-size:16px;font-weight:600;cursor:pointer;margin:4px 0 0}
-.trackopen[aria-expanded=true]{margin-bottom:10px}
-.trackform label{display:block;font-size:14px;color:var(--ink-2);margin-bottom:6px}
-.trackform input{width:100%;box-sizing:border-box;text-align:right;height:44px;border-radius:12px;margin:0}
-.trackform .addbtn.wide{margin-top:10px;width:100%}
-.trackres{margin-top:12px;font-size:15px;line-height:1.8}
-.trackres b{display:block;font-size:16px}
-.trackres .tdate{display:block;color:var(--ink-2);font-size:13px}
+.trackopen[aria-expanded=true]{margin-bottom:6px}
 </style>
 </head>
 <body class="product">
@@ -64,49 +58,86 @@
 <section id="order-track" class="trackbox">
 <button class="trackopen" id="trackopen" type="button" aria-expanded="false" aria-controls="trackpanel">تتبع الأوردر</button>
 <div id="trackpanel" hidden>
-<form class="trackform" id="trackform" novalidate>
-<label for="ordercode">كود الأوردر</label>
-<input id="ordercode" name="ordercode" type="text" autocomplete="off" autocapitalize="characters" placeholder="اكتب كود الأوردر">
-<button class="addbtn wide" type="submit">اعرف حالة الأوردر</button>
+<form id="trackform" class="orderform" novalidate>
+<label>رقم الأوردر<input id="ordernum" name="num" type="text" inputmode="numeric" autocomplete="off" placeholder="مثال: 1014"></label>
+<label>آخر ٤ أرقام من الموبايل<input id="orderlast4" name="last4" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="0000"></label>
+<button class="order" type="submit" id="trackbtn">اعرف حالة الأوردر</button>
 </form>
-<p class="trackres" id="trackres" role="status" aria-live="polite"></p>
+<p class="promoerr" id="trackerr" hidden></p>
+<section id="trackres" class="trackres" hidden>
+<h2 id="tracktitle"></h2>
+<p class="trackmeta" id="trackmeta"></p>
+<div class="tracksteps" id="tracksteps"></div>
+</section>
+<p class="note">الأوردر بيظهر هنا أول ما يتسجل، وحالته بتتحدث لما تأكد منه ونشحنه. لو محتاج تعدل حاجة كلمنا على واتساب.</p>
 </div>
 </section>
 <script>
 (function () {
+  var STEPS = [['new', 'اتسجل'], ['confirmed', 'اتأكد'], ['shipped', 'في الشحن'], ['delivered', 'اتسلم']];
+  var TITLES = {new: 'أوردرك اتسجل، وهنكلمك نأكده', confirmed: 'أوردرك اتأكد وجاهز للشحن', shipped: 'أوردرك في الشحن', delivered: 'أوردرك اتسلم'};
   var f = document.getElementById('trackform');
   if (!f) return;
-  var i = document.getElementById('ordercode'), r = document.getElementById('trackres');
-  var NONE = 'مفيش أوردر بالكود ده';
-  function esc(v) { return String(v == null ? '' : v).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
-  function fmt(d) {
-    var t = new Date(d);
-    if (isNaN(t.getTime())) return esc(d);
-    try { return new Intl.DateTimeFormat('ar-EG', {day:'numeric', month:'long', year:'numeric'}).format(t); }
-    catch (e) { return esc(d); }
-  }
-  var open = document.getElementById('trackopen'), panel = document.getElementById('trackpanel');
-  if (open && panel) {
-    open.addEventListener('click', function () {
+  var openBtn = document.getElementById('trackopen'), panel = document.getElementById('trackpanel');
+  if (openBtn && panel) {
+    openBtn.addEventListener('click', function () {
       panel.hidden = false;
-      open.setAttribute('aria-expanded', 'true');
-      i.focus();
+      openBtn.setAttribute('aria-expanded', 'true');
+      var n = document.getElementById('ordernum');
+      if (n) n.focus();
     });
   }
-  f.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var code = (i.value || '').trim().toUpperCase();
-    if (!code) { r.textContent = NONE; return; }
-    r.textContent = 'بندور على الأوردر…';
+  function err(m) { var e = document.getElementById('trackerr'); if (!e) return; e.textContent = m || ''; e.hidden = !m; }
+  function arNum(v) { try { return new Intl.NumberFormat('ar-EG').format(v); } catch (e) { return String(v); } }
+  function when(d) {
+    var t = new Date(d);
+    if (isNaN(t.getTime())) return '';
+    try { return new Intl.DateTimeFormat('ar-EG', {day: 'numeric', month: 'long', year: 'numeric'}).format(t); } catch (e) { return ''; }
+  }
+  function stageOf(v) {
+    v = String(v == null ? '' : v).trim();
+    for (var i = 0; i < STEPS.length; i++) { if (STEPS[i][0] === v || STEPS[i][1] === v) return i; }
+    return 0;
+  }
+  function paint(num, o) {
+    var idx = stageOf(o.stage);
+    document.getElementById('tracktitle').textContent = TITLES[STEPS[idx][0]];
+    var bits = ['أوردر رقم ' + num];
+    if (o.product) bits.push(o.product);
+    if (o.price !== undefined && o.price !== null && o.price !== '') bits.push(arNum(o.price) + ' جنيه');
+    var d = when(o.updated);
+    if (d) bits.push(d);
+    document.getElementById('trackmeta').textContent = bits.join(' — ');
+    document.getElementById('tracksteps').innerHTML = STEPS.map(function (st, i) {
+      return '<span class="tstep' + (i <= idx ? ' on' : '') + '"><i></i>' + st[1] + '</span>';
+    }).join('');
+    document.getElementById('trackres').hidden = false;
+  }
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var num = (document.getElementById('ordernum').value || '').trim();
+    var last4 = (document.getElementById('orderlast4').value || '').replace(/[^0-9]/g, '');
+    document.getElementById('trackres').hidden = true;
+    if (!num || last4.length !== 4) { err('اكتب رقم الأوردر وآخر ٤ أرقام من الموبايل.'); return; }
+    err('');
+    var btn = document.getElementById('trackbtn');
+    btn.disabled = true;
+    btn.textContent = 'بندور…';
     fetch('assets/orders.json?t=' + Date.now(), {cache: 'no-store'})
-      .then(function (res) { return res.json(); })
+      .then(function (r) { return r.json(); })
       .then(function (j) {
+        btn.disabled = false;
+        btn.textContent = 'اعرف حالة الأوردر';
         var orders = (j && j.orders) || {};
-        var o = orders[code];
-        if (!o) { r.textContent = NONE; return; }
-        r.innerHTML = '<b>' + esc(o.status || '') + '</b><span class="tdate">آخر تحديث: ' + fmt(o.updated) + '</span>';
+        var o = orders[num.toUpperCase()] || orders[num];
+        if (!o || (o.phone4 !== undefined && String(o.phone4) !== last4)) { err('مفيش أوردر بالكود ده'); return; }
+        paint(num, o);
       })
-      .catch(function () { r.textContent = 'مش قادرين نجيب حالة الأوردر دلوقتي، جرب تاني.'; });
+      .catch(function () {
+        btn.disabled = false;
+        btn.textContent = 'اعرف حالة الأوردر';
+        err('معلش، مش قادرين نجيب الأوردر دلوقتي. جرّب تاني بعد شوية.');
+      });
   });
 })();
 </script>
