@@ -11990,6 +11990,36 @@
     "n543.jpg"
    ],
    "photo": "n543.jpg"
+  },
+  {
+   "id": "n648",
+   "name": "طقم توابل 12 برطمان زجاج",
+   "price": 585,
+   "priceText": "585 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-02",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n648.jpg"
+   ],
+   "photo": "n648.jpg"
+  },
+  {
+   "id": "n493",
+   "name": "طقم شماعات فورجيه 6 قطع",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "other",
+   "date": "2026-12-01",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n493.jpg"
+   ],
+   "photo": "n493.jpg"
   }
  ]
 }
