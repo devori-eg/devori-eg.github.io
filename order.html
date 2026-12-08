@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إتمام الطلب — ديفوري</title>
+<meta name="description" content="اكتب بياناتك وهنسجل الأوردر، والدفع عند الاستلام.">
+<meta name="theme-color" content="#FAF6F0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=47519d6f">
+<script defer src="assets/app.js?v=0f0c702b"></script>
+<script defer src="assets/ui.js?v=2d113db2"></script>
+</head>
+<body class="product"><div class="annbar" role="region" aria-label="العروض"><div class="annbar-marquee"><div class="annbar-run"><span class="annbar-item first" data-until="2026-12-31T23:59:59+02:00">خصم ٢٠٪ حتى نهاية العام</span><span class="annbar-item">شحن مجاني للطلبات فوق 999 جنيه</span><span class="annbar-item">هدية ٥٠ جنيه على أول أوردر بكود DEVORI50</span></div></div></div>
+<script>(function(){var bar=document.querySelector(".annbar");if(!bar)return;var run=bar.querySelector(".annbar-run");var seq=run.innerHTML;function expired(){var e=bar.querySelectorAll(".annbar-item[data-until]");for(var i=0;i<e.length;i++){var u=e[i].getAttribute("data-until");if(Date.now()>new Date(u).getTime()){e[i].parentNode.removeChild(e[i])}}}expired();if(!run.querySelector(".annbar-item")){if(bar.parentNode)bar.parentNode.removeChild(bar);return}if(!run.querySelector(".annbar-item.first")){var f0=run.querySelector(".annbar-item");if(f0){f0.className+=" first"}}var clean=run.innerHTML;function fill(){var vw=document.documentElement.clientWidth||window.innerWidth||390;if(!(vw>0)||vw>700){vw=390}run.style.setProperty("--shift","0px");run.innerHTML=clean;var one=run.scrollWidth||1;var need=vw*2+one;var copies=Math.min(4,Math.max(2,Math.ceil(need/one)));var html="";for(var i=0;i<copies;i++){html+=clean}run.innerHTML=html;run.style.setProperty("--shift",one+"px");run.style.setProperty("--dur",Math.max(20,Math.round(one/40))+"s")}fill();var t=null;window.addEventListener("resize",function(){clearTimeout(t);t=setTimeout(fill,300)});})();</script><header class="stick"><button class="iconbtn menuopen" type="button" aria-label="الأقسام" aria-controls="menu" aria-expanded="false">☰</button><a class="brandmark" href="index.html">ديفوري</a><button class="iconbtn searchopen" type="button" aria-label="ابحث" aria-controls="searchov" aria-expanded="false">⌕</button><a class="cartlink" href="cart.html" data-cartopen>السلة <b id="cartn" hidden>0</b></a></header>
+<script>window.DEVORI_PROMO={code:"DEVORI50",amt:50,api:"https://fhxkxqmuhucsmydbicsn.supabase.co",key:"sb_publishable_U168ErbWs0fp0SvNoAPR3A_6TCQqtOL"};window.DEVORI_CMP=20;window.DVSETOLD={"set-clean":480,"set-breakfast":1160,"set-coffee":764};window.dvOld=function(n,id){var m=window.DVSETOLD||{};if(id&&m[id]){return m[id];}n=+n||0;var x=n*(1+window.DEVORI_CMP/100);return n<1000?Math.ceil(x/10)*10:Math.ceil(x/50)*50;};window.dvHasSet=function(list){return (list||[]).some(function(it){return it&&String(it.id||"").indexOf("set-")===0;});};</script>
+<script defer src="assets/match.js?v=511fb849"></script>
+<script defer src="assets/promo.js?v=41f6b355"></script>
+<div class="menuwrap" id="menu" hidden><div class="scrim" data-menuclose></div><nav class="menu" aria-label="أقسام المتجر"><div class="menuhead"><span>الأقسام</span><button class="iconbtn" type="button" data-menuclose aria-label="اقفل">×</button></div><ul class="menulist"><li><a href="c/ramadan.html"><span>رمضان والفوانيس</span><b>13</b></a></li>
+<li><a href="c/cups.html"><span>أكواب وزجاجات</span><b>170</b></a></li>
+<li><a href="c/serve.html"><span>تقديم وسرفيس</span><b>134</b></a></li>
+<li><a href="c/storage.html"><span>التخزين والتنظيم</span><b>170</b></a></li>
+<li><a href="c/clean.html"><span>النظافة والغسيل</span><b>60</b></a></li>
+<li><a href="c/bath.html"><span>الحمام والعناية</span><b>15</b></a></li>
+<li><a href="c/kitchen.html"><span>أدوات المطبخ</span><b>141</b></a></li>
+<li><a href="c/decor.html"><span>البيت والديكور</span><b>40</b></a></li>
+<li><a href="c/other.html"><span>متفرقات</span><b>69</b></a></li>
+<li><a href="index.html"><span>كل المنتجات</span><b>812</b></a></li></ul><div class="menufoot"><a href="sale.html">تخفيضات</a><a href="best.html">الأكثر مبيعًا</a><a href="new.html">وصل حديثًا</a><a href="favourites.html">المفضلة</a><a href="cart.html">السلة</a><a href="shipping.html">الشحن والاسترجاع</a><a href="find.html">ساعدنا نختار لك</a><a href="index.html#faq">أسئلة شائعة</a></div></nav></div>
+<main><div class="ostick" id="ostick" hidden><span>الإجمالي: <b id="osticktotal">0 جنيه</b></span><span class="ostick-n">الدفع كاش عند الاستلام</span></div>
+<h1>إتمام الطلب</h1>
+<p class="desc">اكتب بياناتك وهنسجل الأوردر هنا. الدفع كاش عند الاستلام، وهنكلمك خلال ساعة نأكد العنوان.</p>
+<form id="orderform" class="orderform">
+<label>الاسم<input name="name" required autocomplete="name" placeholder="اسمك زي ما تحب نناديك بيه"></label>
+<label>رقم الموبايل<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" pattern="[0-9 +]{10,15}"></label>
+<label>المحافظة<select name="gov" required><option value="القاهرة">القاهرة</option><option value="الجيزة">الجيزة</option><option value="الإسكندرية">الإسكندرية</option><option value="القليوبية">القليوبية</option><option value="الدقهلية">الدقهلية</option><option value="الشرقية">الشرقية</option><option value="الغربية">الغربية</option><option value="المنوفية">المنوفية</option><option value="البحيرة">البحيرة</option><option value="كفر الشيخ">كفر الشيخ</option><option value="دمياط">دمياط</option><option value="بورسعيد">بورسعيد</option><option value="الإسماعيلية">الإسماعيلية</option><option value="السويس">السويس</option><option value="شمال سيناء">شمال سيناء</option><option value="جنوب سيناء">جنوب سيناء</option><option value="الفيوم">الفيوم</option><option value="بني سويف">بني سويف</option><option value="المنيا">المنيا</option><option value="أسيوط">أسيوط</option><option value="سوهاج">سوهاج</option><option value="قنا">قنا</option><option value="الأقصر">الأقصر</option><option value="أسوان">أسوان</option><option value="البحر الأحمر">البحر الأحمر</option><option value="الوادي الجديد">الوادي الجديد</option><option value="مطروح">مطروح</option></select></label>
+<p class="note" id="govfee" hidden></p>
+<label>العنوان بالتفصيل<textarea name="addr" required rows="3" placeholder="الشارع، رقم العمارة، الدور، رقم الشقة"></textarea></label>
+<label>علامة مميزة (اختياري)<input name="landmark" placeholder="جنب الجامع، فوق الصيدلية، قصاد المدرسة…"></label>
+<label>رقم موبايل تاني (اختياري)<input name="phone2" inputmode="tel" placeholder="01xxxxxxxxx"></label>
+<label>ملاحظات (اختياري)<textarea name="note" rows="2" placeholder="أي حاجة تحب تقولها عن الطلب"></textarea></label>
+<div class="hp" aria-hidden="true"><label>لو انت شركة اكتب اسمها<input name="company" type="text" tabindex="-1" autocomplete="off"></label></div>
+<div class="promoline"><input name="code" autocomplete="off" placeholder="كود الهدية (اختياري)" aria-label="كود الهدية"><button type="button" id="applycode">تطبيق</button></div>
+<p class="promoerr" id="promoerr" hidden></p>
+<div id="lastorder" class="lastorder" hidden>
+<h2>طلبي الأخير</h2>
+<p class="lastmeta" id="lastmeta"></p>
+<div class="ordersum" id="lastsum" hidden></div>
+<button type="button" class="lastshow" id="lastshow">اعرض الطلب</button>
+</div>
+<div id="ordersummary" class="ordersum"></div>
+<ul class="trust"><li><span class="ti" aria-hidden="true">₪</span><b>الدفع عند الاستلام</b></li><li><span class="ti" aria-hidden="true">⟳</span><b>توصيل لكل مصر في ١–٥ أيام</b><span class="ts">الشحن من ١٠٠ جنيه حسب المحافظة</span></li><li><span class="ti" aria-hidden="true">✆</span><b>بنرد على الواتساب في دقايق</b></li></ul>
+<button class="order" type="submit" id="sendbtn">أكد الطلب</button>
+<p class="orderrefuse"></p>
+<p class="note">مش بنطلب أي دفع أونلاين. الدفع كاش عند الاستلام.</p>
+</form>
+<section id="done" hidden class="confirm">
+<h2 id="donetitle"></h2>
+<p>رقم الأوردر: <b id="ordernum"></b> <button type="button" class="copybtn" id="copyord">نسخ</button></p>
+<div id="confirmsum" class="ordersum"></div>
+<p class="nextstep">هنكلمك على واتساب نأكد العنوان قبل الشحن.</p>
+<p class="note">لو محتاج تعدل حاجة كلمنا على واتساب.</p>
+<p class="note" id="shipnote">رقم الشحنة هيوصلك على واتساب أول ما الأوردر يتشحن.</p>
+<a class="order" id="waorder" href="https://wa.me/201157443823" target="_blank" rel="noopener">ابعتلنا رقم الأوردر على واتساب</a>
+<a class="order" href="track.html" id="tracklink">تابع أوردرك</a>
+<a class="order" href="best.html">شوف الأكثر طلباً</a>
+<a class="order ghost" href="index.html">كمّل تسوق</a>
+</section>
+<section id="failed" hidden class="confirm">
+<h2>الطلب ماسجلش</h2>
+<p id="failmsg">معلش، حصلت مشكلة والطلب ماسجلش عندنا. بياناتك لسه على الشاشة زي ما هي.</p>
+<button type="button" class="order" id="nogift" hidden>أكد الطلب من غير الهدية</button>
+<button type="button" class="order" id="retry">جرّب تاني</button>
+</section></main><script>
+(function(){
+  var st=document.createElement('style');
+  st.textContent='#ordersummary .cartrow{position:relative}'
+    +'#ordersummary .rowx{position:absolute;left:0;top:34px;width:34px;height:34px;min-width:34px;padding:0;'
+    +'border:0;background:transparent;color:#b3261e;font-size:22px;line-height:34px;text-align:center;cursor:pointer;z-index:3}'
+    +'#ordersummary .rowx:active{opacity:.6}';
+  document.head.appendChild(st);
+  var KEY='devori_cart_v1', CODE='DEVORI50', AMT=50, FREE=999;
+  var WA='201157443823', FKEY='devori_form_v1', LKEY='devori_lastorder_v1', LOADTS=Date.now();
+  var ENDPOINT='https://fhxkxqmuhucsmydbicsn.supabase.co/functions/v1/place-order', WKEY='sb_publishable_U168ErbWs0fp0SvNoAPR3A_6TCQqtOL', RPC='https://fhxkxqmuhucsmydbicsn.supabase.co/rest/v1/rpc/is_code_used';
+  var GOVFEE={"القاهرة": 100, "الجيزة": 100, "الإسكندرية": 100, "القليوبية": 100, "الدقهلية": 100, "الشرقية": 100, "الغربية": 100, "المنوفية": 100, "البحيرة": 100, "كفر الشيخ": 100, "دمياط": 100, "بورسعيد": 100, "الإسماعيلية": 100, "السويس": 100, "شمال سيناء": 160, "جنوب سيناء": 160, "الفيوم": 125, "بني سويف": 125, "المنيا": 125, "أسيوط": 125, "سوهاج": 125, "قنا": 125, "الأقصر": 125, "أسوان": 125, "البحر الأحمر": 160, "الوادي الجديد": 160, "مطروح": 160}, GOVDAYS={"القاهرة": [2, 3], "الجيزة": [2, 3], "الإسكندرية": [3, 5], "القليوبية": [3, 5], "الدقهلية": [3, 5], "الشرقية": [3, 5], "الغربية": [3, 5], "المنوفية": [3, 5], "البحيرة": [3, 5], "كفر الشيخ": [3, 5], "دمياط": [3, 5], "بورسعيد": [3, 5], "الإسماعيلية": [3, 5], "السويس": [3, 5], "شمال سيناء": [3, 5], "جنوب سيناء": [3, 5], "الفيوم": [3, 5], "بني سويف": [3, 5], "المنيا": [3, 5], "أسيوط": [3, 5], "سوهاج": [3, 5], "قنا": [3, 5], "الأقصر": [3, 5], "أسوان": [3, 5], "البحر الأحمر": [3, 5], "الوادي الجديد": [3, 5], "مطروح": [3, 5]};
+  function feeFor(g){ if(!g) return null; var f=GOVFEE[g]; return typeof f==='number'?f:125; }
+  /* delivery days for the picked governorate, from the same map the shipping table uses */
+  function daysText(g){ var d=GOVDAYS[g]||[3,5]; return d[0]+'–'+d[1]+' أيام عمل'; }
+  function saveForm(){
+    try{
+      var f=document.getElementById('orderform'); if(!f) return;
+      var o={};
+      ['name','phone','gov','addr','landmark','phone2'].forEach(function(n){
+        var el=f.querySelector('[name='+n+']'); if(el) o[n]=el.value;
+      });
+      localStorage.setItem(FKEY, JSON.stringify(o));
+    }catch(e){}
+  }
+  function fillForm(){
+    try{
+      var raw=localStorage.getItem(FKEY); if(!raw) return;
+      var o=JSON.parse(raw)||{}, f=document.getElementById('orderform'); if(!f) return;
+      ['name','phone','gov','addr','landmark','phone2'].forEach(function(n){
+        var el=f.querySelector('[name='+n+']');
+        if(el && o[n]) el.value=o[n];
+      });
+    }catch(e){}
+  }
+  function clearForm(){try{localStorage.removeItem(FKEY)}catch(e){}}
+  function govValue(){ var el=document.querySelector('#orderform [name=gov]'); return el?el.value:''; }
+  function read(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
+  function clearCart(){try{localStorage.setItem(KEY,'[]')}catch(e){}}
+  function money(n){return n+' جنيه'}
+  function promoOn(){return !!(window.DVPromo&&window.DVPromo.on())}
+  function totals(){
+    var v=read(), sub=0;
+    v.forEach(function(it){sub+=(it.price||0)*(it.qty||0)});
+    var off=window.DVPromo?window.DVPromo.off(sub):0;
+    var gov=govValue(), fee=feeFor(gov), ship=0;
+    if(sub>0&&sub<FREE&&typeof fee==='number'){ship=fee}
+    return {v:v,sub:sub,off:off,gov:gov,ship:ship,total:sub-off+ship};
+  }
+  function save(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}
+  function setQty(k,q){var v=read();v.forEach(function(it){if((it.k||it.id)===k){it.qty=Math.max(1,q)}});save(v);summary()}
+  function removeItem(k){save(read().filter(function(it){return (it.k||it.id)!==k}));summary()}
+  /* the running total stays on screen while the form is filled. It is fed the
+     same totals() object summary() renders, so it can never disagree with it. */
+  var oStick=document.getElementById('ostick');
+  function sendLabel(t){
+    var b=document.getElementById('sendbtn'); if(!b){return}
+    b.textContent=(t&&t.v&&t.v.length)?('أكد الطلب — '+money(t.total)):'أكد الطلب';
+  }
+  function paintStick(t){
+    sendLabel(t);
+    if(!oStick){return}
+    if(!t||!t.v.length){oStick.hidden=true;return}
+    oStick.hidden=false;
+    var b=document.getElementById('osticktotal');
+    if(b){b.textContent=money(t.total)}
+    var h=document.querySelector('header.stick');
+    oStick.style.top=(36+(h?h.offsetHeight:60))+'px';
+  }
+  function listHTML(t){
+    var html='<ul class="cartlist">';
+    t.v.forEach(function(it){
+      var href='p/'+it.id+'.html';
+      var lk=it.k||it.id;
+      html+='<li class="cartrow" data-row="'+lk+'">'
+        +'<a class="cthumb" href="'+href+'"><img src="'+it.photo+'" alt=""></a>'
+        +'<div class="cinfo"><a class="cname" href="'+href+'">'+it.name+'</a>'
+        +(it.colour?'<p class="ccolour">اللون: '+it.colour+'</p>':'')
+        +'<p class="cprice">'+(window.dvOld?'<s>'+money(dvOld(it.price,it.id))+'</s> ':'')+money(it.price)+' للقطعة</p>'
+        +'<div class="qty"><button type="button" data-dec="'+lk+'" aria-label="أقل">−</button>'
+        +'<span>'+it.qty+'</span>'
+        +'<button type="button" data-inc="'+lk+'" aria-label="أكتر">+</button></div></div>'
+        +'<div class="cline"><b>'+money((it.price||0)*it.qty)+'</b></div>'
+        +'<button class="rowx" type="button" data-del="'+lk+'" aria-label="شيل المنتج">×</button></li>';
+    });
+    html+='</ul>';
+    if(t.ship){html+='<div class="shipline"><span>الشحن لمحافظة '+t.gov+'</span><b>'+money(t.ship)+'</b></div>'}
+    html+='<div class="totals"><span>الإجمالي</span><b>'+money(t.total)+'</b></div>';
+    if(t.off){html+='<p class="note">هدية ٥٠ جنيه على أول أوردر: -'+money(t.off)+'</p>'}
+    if(t.sub>=FREE){html+='<p class="note free">الشحن مجاني لأن طلبك فوق '+money(FREE)+'، والهدية بتنزل لوحدها.</p>'}
+    return html;
+  }
+  function alignX(){
+    var box=document.getElementById('ordersummary');
+    if(!box){return}
+    var rows=box.querySelectorAll('.cartrow');
+    for(var k=0;k<rows.length;k++){
+      var x=rows[k].querySelector('.rowx'), p=rows[k].querySelector('.cprice');
+      if(x&&p){x.style.top=(p.offsetTop+(p.offsetHeight-x.offsetHeight)/2)+'px'}
+    }
+  }
+  function summary(){
+    var t=totals(), box=document.getElementById('ordersummary');
+    box.innerHTML=t.v.length?listHTML(t):'<p class="note">السلة فاضية. <a href="index.html">اختار منتج</a> الأول.</p>';
+    alignX();
+    paintGovFee();
+    paintStick(t);
+    return t;
+  }
+  window.addEventListener('resize',function(){alignX();try{paintStick(totals())}catch(e){}});
+  document.addEventListener('devori:cart',function(){try{summary()}catch(e){}});
+  document.addEventListener('devori:promo',function(){try{summary()}catch(e){}});
+  function err(msg,ok){var e=document.getElementById('promoerr'); if(e){e.textContent=msg; e.hidden=!msg; e.className='promoerr'+(ok?' ok':'')}}
+  /* the governorate decides the shipping fee, so the fee line and the total
+     are recomputed on every change of the select */
+  function paintGovFee(){
+    var el=document.getElementById('govfee');
+    if(!el){return}
+    var t=totals();
+    el.hidden=false;
+    if(!t.gov){el.textContent='الشحن من ١٠٠ جنيه حسب المحافظة — بيتحدد لما تختار محافظتك.'; return}
+    el.textContent = (t.sub>=FREE ? 'الشحن مجاني لأن طلبك فوق '+money(FREE)+'.'
+                                  : 'الشحن لمحافظة '+t.gov+': '+money(t.ship)+'.')
+                     + ' التوصيل '+daysText(t.gov)+'.';
+  }
+  var govSel=document.querySelector('#orderform [name=gov]');
+  if(govSel){govSel.addEventListener('change',function(){summary()})}
+  summary();
+
+  /* a press must always answer with something on the page, never silence */
+  function applyCode(){
+    var f=document.getElementById('orderform');
+    if(!window.DVPromo){err('الصفحة محتاجة تحديث. اعمل ريفريش وجرب تاني.');return}
+    var codeEl=f.querySelector('input[name=code]'), phEl=f.querySelector('input[name=phone]');
+    var code=((codeEl&&codeEl.value)||'').replace(/\s+/g,'').toUpperCase();
+    var typed=(phEl&&phEl.value)||'';
+    var phone=window.DVPromo.normalize(typed);
+    if(code!==CODE){err('الكود مش صح');return}
+    if(phone.length<8){err('اكتب رقم الموبايل الأول');return}
+    err('');
+    var p=window.DVPromo.used(phone);
+    if(!p||typeof p.then!=='function'){
+      err('مش قادرين نتأكد من الكود دلوقتي. جرب تاني بعد شوية.');return;
+    }
+    p.then(function(used){
+      if(used){err('الكود ده اتستخدم قبل كده');summary();return}
+      window.DVPromo.apply(phone,typed);
+      err('مبروك تم خصم ٥٠ جنيه',true);
+      summary();
+    },function(){
+      err('مش قادرين نتأكد من الكود دلوقتي. جرب تاني بعد شوية.');
+    }).catch(function(){
+      err('مش قادرين نتأكد من الكود دلوقتي. جرب تاني بعد شوية.');
+    });
+  }
+  var govSel=document.querySelector('#orderform [name=gov]');
+  if(govSel){govSel.addEventListener('change',function(){try{summary()}catch(e){}})}
+  document.getElementById('applycode').addEventListener('click',function(){
+    try{applyCode()}catch(e){err('حصلت مشكلة في الصفحة. حدّثها وجرب تاني.')}
+  });
+  window.addEventListener('error',function(){
+    try{err('حصلت مشكلة في الصفحة. حدّثها وجرب تاني.')}catch(e){}
+  });
+
+  function payload(t,d){
+    return {
+      items:t.v.map(function(it){return {code:it.id,name:it.name,price:it.price,qty:it.qty,colour:it.colour||''}}),
+      customer:{name:d.get('name'),phone:d.get('phone'),gov:d.get('gov'),address:(d.get('addr')||'').trim(),landmark:(d.get('landmark')||'').trim(),phone2:(d.get('phone2')||'').trim(),note:d.get('note')||'',shipping_fee:(t.ship||0)},
+      promo:promoOn()?{code:CODE,phone:window.DVPromo.phone()}:null,
+      totals:{subtotal:t.sub,discount:t.off,total:t.total},
+      source:'site',
+      hp:((document.querySelector('#orderform [name=company]')||{}).value||'').trim()
+    };
+  }
+  function lastOrder(){
+    try{return JSON.parse(localStorage.getItem(LKEY)||'null')}catch(e){return null}
+  }
+  function paintLast(){
+    var lo=lastOrder(), box=document.getElementById('lastorder');
+    if(!box) return;
+    if(!lo||!lo.num){box.hidden=true; return}
+    var d=new Date(lo.date);
+    var when=d.toLocaleDateString('ar-EG',{day:'numeric',month:'long'});
+    var n=lo.items.reduce(function(s,i){return s+(i.qty||1)},0);
+    document.getElementById('lastmeta').textContent='أوردر رقم '+lo.num+' — '+n+' منتج — '+lo.total+' جنيه — '+when;
+    var rows=lo.items.map(function(i){
+      return '<div class="cartrow"><span class="cn">'+i.name+'</span><span class="cq">×'+(i.qty||1)+'</span><span class="cp">'+(i.price*(i.qty||1))+' جنيه</span></div>';
+    }).join('');
+    document.getElementById('lastsum').innerHTML=rows+'<div class="cartrow total"><span class="cn">الإجمالي</span><span class="cp">'+lo.total+' جنيه</span></div>';
+    box.hidden=false;
+  }
+  function succeed(num){
+    var tt=totals();
+    try{
+      localStorage.setItem(LKEY, JSON.stringify({num:num, items:tt.v, total:tt.total, date:new Date().toISOString()}));
+    }catch(e){}
+    clearForm();
+    clearCart();
+    if(oStick){oStick.hidden=true}
+    if(window.DVPromo){window.DVPromo.clear();}
+    document.getElementById('orderform').hidden=true;
+    document.getElementById('failed').hidden=true;
+    document.getElementById('donetitle').textContent='تم، رقم أوردرك '+num+'، هنكلمك خلال ساعة';
+    document.getElementById('ordernum').textContent=num;
+    document.getElementById('confirmsum').innerHTML='';
+    var ph=document.querySelector('#orderform [name=phone]');
+    var p4=(ph&&ph.value?ph.value:'').replace(/\D/g,'').slice(-4);
+    var tl=document.getElementById('tracklink');
+    if(tl&&p4.length===4){tl.href='track.html?num='+num+'&last4='+p4}
+    var wa=document.getElementById('waorder');
+    if(wa){
+      var lm=document.querySelector('#orderform [name=landmark]');
+      var lmtext=(lm&&lm.value?lm.value.trim():'');
+      wa.href='https://wa.me/'+WA+'?text='+encodeURIComponent('أوردر رقم '+num+' بإجمالي '+tt.total+' جنيه'+(lmtext?' — علامة مميزة: '+lmtext:''));
+    }
+    document.getElementById('done').hidden=false;
+    document.getElementById('done').scrollIntoView({block:'center'});
+  }
+  /* one key per submit attempt, reused when the same attempt is retried */
+  var attemptKey=null;
+  function newKey(){
+    try{if(window.crypto&&crypto.randomUUID){return crypto.randomUUID()}}catch(e){}
+    return 'k'+Date.now()+'-'+Math.random().toString(36).slice(2,10);
+  }
+  function unlock(){var b=document.getElementById('sendbtn'); if(b){b.disabled=false} try{sendLabel(totals())}catch(e){}}
+  function focusField(n){var el=document.querySelector('#orderform [name='+n+']'); if(el){try{el.focus()}catch(e){}}}
+  function showFail(msg, nogift){
+    var p=document.getElementById('failmsg');
+    if(p){p.textContent=msg||'معلش، حصلت مشكلة والطلب ماسجلش عندنا. بياناتك لسه على الشاشة زي ما هي.'}
+    var g=document.getElementById('nogift'); if(g){g.hidden=!nogift}
+    var f=document.getElementById('failed');
+    f.hidden=false; unlock(); f.scrollIntoView({block:'center'});
+  }
+  function submitOrder(){
+    var f=document.getElementById('orderform'), d=new FormData(f), t=totals();
+    err('');
+    var hp=document.querySelector('#orderform [name=company]');
+    if(hp&&hp.value){return}
+    if(Date.now()-LOADTS<2500){err('استنى لحظة وجرّب تاني.');return}
+    if(!t.v.length){err('السلة فاضية. اختار منتج الأول.');return}
+    if(!d.get('name')||!d.get('phone')||!d.get('addr')){err('كمّل الاسم والموبايل والعنوان.');return}
+    if(!ENDPOINT){showFail();return}
+    if(!attemptKey){attemptKey=newKey()}
+    var b=document.getElementById('sendbtn');
+    if(b){b.disabled=true; b.textContent='بنبعت…';}
+    document.getElementById('failed').hidden=true;
+    fetch(ENDPOINT,{
+      method:'POST',
+      headers:{'Content-Type':'application/json','apikey':WKEY,'Idempotency-Key':attemptKey},
+      body:JSON.stringify(payload(t,d))
+    }).then(function(r){
+      return r.text().then(function(txt){
+        var j={}; try{j=JSON.parse(txt)}catch(e){}
+        return {s:r.status,j:j};
+      });
+    },function(){return {s:0,j:{}}}).then(function(res){
+      var st=res.s, j=res.j||{};
+      if((st===201||st===200)&&j.ok&&j.order_number){attemptKey=null; succeed(j.order_number); return}
+      if(st===409||j.error==='code_already_used'){
+        if(window.DVPromo){window.DVPromo.clear()}
+        summary();
+        err('انت استخدمت الكود بتاعك قبل كده');
+        showFail('انت استخدمت الكود بتاعك قبل كده، فمش هننزّل الهدية على الرقم ده. تحب نأكد الأوردر من غير الهدية؟',true);
+        return;
+      }
+      if(st===429){
+        var m=parseInt(j.retry_after_seconds,10)||0;
+        showFail('في ضغط على الموقع دلوقتي. جرّب تاني بعد '+(m>=120?Math.round(m/60)+' دقايق':'شوية')+'، وكل اللي كتبته محفوظ زي ما هو.');
+        return;
+      }
+      if(st===400){
+        var e2=j.error||'';
+        if(e2==='empty_cart'){err('السلة فاضية. اختار منتج الأول.'); unlock(); return}
+        if(e2==='bad_phone'){err('رقم الموبايل مش صح. اكتبه 01xxxxxxxxx.'); focusField('phone'); unlock(); return}
+        if(e2==='bad_totals'){err('في مشكلة في حساب الطلب. حدّث الصفحة وجرب تاني.'); unlock(); return}
+        showFail('معلش، الطلب ماسجلش. بياناتك لسه على الشاشة زي ما هي.');
+        return;
+      }
+      showFail();
+    }).catch(function(){showFail()});
+  }
+  document.getElementById('orderform').addEventListener('submit',function(ev){ev.preventDefault();submitOrder()});
+  document.getElementById('orderform').addEventListener('input',function(){attemptKey=null; saveForm()});
+  var _gov=document.querySelector('#orderform [name=gov]');
+  if(_gov){_gov.addEventListener('change',saveForm)}
+  fillForm();
+  /* the governorate can be restored twice: from our saved form, and by the
+     browser's own form restore on reload. Repaint on both, so the fee, the days
+     and the total always match the governorate the customer sees selected. */
+  try{summary()}catch(e){}
+  window.addEventListener('pageshow',function(){try{fillForm();summary()}catch(e){}});
+  window.addEventListener('load',function(){try{summary()}catch(e){}});
+  var _co=document.getElementById('copyord');
+  if(_co){_co.addEventListener('click',function(){
+    var num=document.getElementById('ordernum'), n=num.textContent||'', settled=false;
+    function finish(ok){
+      if(settled){return}
+      settled=true;
+      if(ok){_co.textContent='اتنسخ'; setTimeout(function(){_co.textContent='نسخ'},2000)}
+      else{
+        try{
+          var r=document.createRange(); r.selectNodeContents(num);
+          var sel=window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+        }catch(e){}
+      }
+    }
+    function fallback(){
+      var ta=document.createElement('textarea'); ta.value=n; ta.setAttribute('readonly','');
+      ta.style.position='fixed'; ta.style.top='0'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,n.length);
+      var ok=false; try{ok=document.execCommand('copy')}catch(e){}
+      document.body.removeChild(ta); finish(ok);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(n).then(function(){finish(true)},function(){fallback()});
+      setTimeout(function(){if(!settled){fallback()}},1200);
+    }else{fallback()}
+  })}
+  var _ls=document.getElementById('lastshow');
+  if(_ls){_ls.addEventListener('click',function(){
+    var sum=document.getElementById('lastsum');
+    sum.hidden=!sum.hidden;
+    _ls.textContent=sum.hidden?'اعرض الطلب':'اقفل الطلب';
+  })}
+  paintLast();
+  document.getElementById('ordersummary').addEventListener('click',function(ev){
+    var t=ev.target, id=t.getAttribute&&(t.getAttribute('data-inc')||t.getAttribute('data-dec')||t.getAttribute('data-del'));
+    if(!id){return}
+    ev.preventDefault();
+    attemptKey=null;
+    var v=read(), cur=1;
+    v.forEach(function(it){if(it.id===id){cur=it.qty||1}});
+    if(t.getAttribute('data-inc')){setQty(id,cur+1)}
+    else if(t.getAttribute('data-dec')){setQty(id,cur-1)}
+    else{removeItem(id)}
+  });
+  document.getElementById('retry').addEventListener('click',function(){
+    document.getElementById('failed').hidden=true;
+    submitOrder();
+  });
+  var ng=document.getElementById('nogift');
+  if(ng){ng.addEventListener('click',function(){attemptKey=null; submitOrder()})}
+})();
+</script><footer class="foot"><div class="footgrid"><div><h3>مين إحنا</h3><p>ديفوري متجر مصري بيوفر أدوات البيت والمطبخ والعناية، والطلب من الموقع والدفع عند الاستلام.</p></div><div><h3>الاسترجاع</h3><p>في حالة وجود عيب بالمنتج لا تستلم ولا تدفع أي مصاريف <a href="shipping.html">التفاصيل</a></p></div><div><h3>تواصل معانا</h3><p><a href="https://wa.me/201157443823">واتساب</a> · <a href="https://instagram.com/devori.eg">إنستجرام</a> · <a href="https://tiktok.com/@devori.eg">تيك توك</a> · <a href="https://www.facebook.com/people/Devori/61596918406737/">فيسبوك</a></p></div></div><nav class="footcats" aria-label="الأقسام"><h3>الأقسام</h3><a href="c/ramadan.html">رمضان والفوانيس</a><a href="c/cups.html">أكواب وزجاجات</a><a href="c/serve.html">تقديم وسرفيس</a><a href="c/storage.html">التخزين والتنظيم</a><a href="c/clean.html">النظافة والغسيل</a><a href="c/bath.html">الحمام والعناية</a><a href="c/kitchen.html">أدوات المطبخ</a><a href="c/decor.html">البيت والديكور</a><a href="c/other.html">متفرقات</a></nav><nav class="footnav"><a href="index.html">كل المنتجات</a><a href="best.html">الأكثر مبيعًا</a><a href="new.html">وصل حديثًا</a><a href="index.html#faq">أسئلة شائعة</a><a href="sale.html">تخفيضات</a><a href="favourites.html">المفضلة</a><a href="cart.html">السلة</a><a href="track.html">تابع أوردرك</a><a href="shipping.html">الشحن والاسترجاع</a><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a></nav><p class="fine">ديفوري · الدفع عند الاستلام · التوصيل لكل محافظات مصر</p></footer>
+<nav class="botbar" aria-label="تنقل سريع"><a href="index.html"><span class="bi">⌂</span>الرئيسية</a><a href="#" data-searchopen><span class="bi">⌕</span>بحث</a><a href="favourites.html"><span class="bi">♡</span>المفضلة</a><a href="cart.html" data-cartopen><span class="bi">▤</span>السلة <b id="cartn2" hidden>0</b></a></nav>
