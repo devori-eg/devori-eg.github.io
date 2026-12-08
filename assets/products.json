@@ -11780,6 +11780,171 @@
     "n661.jpg"
    ],
    "photo": "n661.jpg"
+  },
+  {
+   "id": "m079",
+   "name": "ترابيزة خشب برسومات ديزني",
+   "price": 249,
+   "priceText": "249 جنيه",
+   "cat": "decor",
+   "date": "2026-11-12",
+   "new": false,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m079.jpg"
+   ],
+   "photo": "m079.jpg"
+  },
+  {
+   "id": "m111",
+   "name": "شيالة حلويات ذهبية",
+   "price": 399,
+   "priceText": "399 جنيه",
+   "cat": "storage",
+   "date": "2026-11-05",
+   "new": false,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m111.jpg"
+   ],
+   "photo": "m111.jpg"
+  },
+  {
+   "id": "n140",
+   "name": "صينية تقديم ذهبية",
+   "price": 390,
+   "priceText": "390 جنيه",
+   "cat": "serve",
+   "date": "2026-11-29",
+   "new": false,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n140.jpg"
+   ],
+   "photo": "n140.jpg"
+  },
+  {
+   "id": "n142",
+   "name": "أكياس شفط هواء للتخزين",
+   "price": 115,
+   "priceText": "115 جنيه",
+   "cat": "storage",
+   "date": "2026-11-30",
+   "new": false,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n142.jpg"
+   ],
+   "photo": "n142.jpg"
+  },
+  {
+   "id": "n182",
+   "name": "صينية خشب بتقسيمات 4 خانات",
+   "price": 600,
+   "priceText": "600 جنيه",
+   "cat": "serve",
+   "date": "2026-11-24",
+   "new": false,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n182.jpg"
+   ],
+   "photo": "n182.jpg"
+  },
+  {
+   "id": "n191",
+   "name": "شواية فحم كورية",
+   "price": 375,
+   "priceText": "375 جنيه",
+   "cat": "kitchen",
+   "date": "2026-11-26",
+   "new": false,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n191.jpg"
+   ],
+   "photo": "n191.jpg"
+  },
+  {
+   "id": "n239",
+   "name": "مج إسبريسو سيراميك",
+   "price": 85,
+   "priceText": "85 جنيه",
+   "cat": "cups",
+   "date": "2026-12-05",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n239.jpg"
+   ],
+   "photo": "n239.jpg"
+  },
+  {
+   "id": "n257",
+   "name": "أكياس حفظ الطعام الحراري",
+   "price": 70,
+   "priceText": "70 جنيه",
+   "cat": "storage",
+   "date": "2026-11-10",
+   "new": false,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n257.jpg"
+   ],
+   "photo": "n257.jpg"
+  },
+  {
+   "id": "n589",
+   "name": "زجاجة",
+   "price": 285,
+   "priceText": "285 جنيه",
+   "cat": "cups",
+   "date": "2026-12-01",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n589.jpg"
+   ],
+   "photo": "n589.jpg"
+  },
+  {
+   "id": "n623",
+   "name": "طقم معيار سيليكون",
+   "price": 200,
+   "priceText": "200 جنيه",
+   "cat": "other",
+   "date": "2026-11-24",
+   "new": false,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n623.jpg"
+   ],
+   "photo": "n623.jpg"
+  },
+  {
+   "id": "n542",
+   "name": "علبة تلاجة أكريليك بتايمر",
+   "price": 250,
+   "priceText": "250 جنيه",
+   "cat": "storage",
+   "date": "2026-12-03",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n542.jpg"
+   ],
+   "photo": "n542.jpg"
   }
  ]
 }
