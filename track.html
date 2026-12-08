@@ -43,59 +43,63 @@
 <div class="tracksteps" id="tracksteps"></div>
 </section>
 <p class="note">الأوردر بيظهر هنا أول ما يتسجل، وحالته بتتحدث لما نتأكد منه ونشحنه. لو محتاج تعدل حاجة كلمنا على واتساب.</p></main><script>
-(function(){
-  var ENDPOINT='https://fhxkxqmuhucsmydbicsn.supabase.co/functions/v1/place-order', WKEY='sb_publishable_U168ErbWs0fp0SvNoAPR3A_6TCQqtOL';
-  var STEPS=[['new','اتسجل'],['confirmed','اتأكد'],['shipped','في الشحن'],['delivered','اتسلم']];
-  var TITLES={new:'أوردرك اتسجل، وهنكلمك نأكده',confirmed:'أوردرك اتأكد وجاهز للشحن',shipped:'أوردرك في الشحن',delivered:'أوردرك اتسلم'};
-  var f=document.getElementById('trackform');
-  function err(m){var e=document.getElementById('trackerr'); if(e){e.textContent=m||''; e.hidden=!m}}
-  function money(n){return n+' جنيه'}
-  function paint(o){
-    var box=document.getElementById('trackres');
-    document.getElementById('tracktitle').textContent=TITLES[o.status]||'حالة الأوردر: '+o.status;
-    var d=new Date(o.date);
-    var when=isNaN(d)?'':d.toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'});
-    document.getElementById('trackmeta').textContent='أوردر رقم '+o.number+' — '+o.items+' منتج — '+money(o.total)+(when?' — '+when:'');
-    var idx=STEPS.map(function(s){return s[0]}).indexOf(o.status);
-    document.getElementById('tracksteps').innerHTML=STEPS.map(function(s,i){
-      var on=idx>=0&&i<=idx;
-      return '<span class="tstep'+(on?' on':'')+'"><i></i>'+s[1]+'</span>';
+(function () {
+  var STEPS = [['new', 'اتسجل'], ['confirmed', 'اتأكد'], ['shipped', 'في الشحن'], ['delivered', 'اتسلم']];
+  var TITLES = {new: 'أوردرك اتسجل، وهنكلمك نأكده', confirmed: 'أوردرك اتأكد وجاهز للشحن', shipped: 'أوردرك في الشحن', delivered: 'أوردرك اتسلم'};
+  var f = document.getElementById('trackform');
+  if (!f) return;
+  function err(m) { var e = document.getElementById('trackerr'); if (!e) return; e.textContent = m || ''; e.hidden = !m; }
+  function arNum(v) { try { return new Intl.NumberFormat('ar-EG').format(v); } catch (e) { return String(v); } }
+  function when(d) {
+    var t = new Date(d);
+    if (isNaN(t.getTime())) return '';
+    try { return new Intl.DateTimeFormat('ar-EG', {day: 'numeric', month: 'long', year: 'numeric'}).format(t); } catch (e) { return ''; }
+  }
+  function stageOf(v) {
+    v = String(v == null ? '' : v).trim();
+    for (var i = 0; i < STEPS.length; i++) { if (STEPS[i][0] === v || STEPS[i][1] === v) return i; }
+    return 0;
+  }
+  function paint(num, o) {
+    var idx = stageOf(o.stage);
+    document.getElementById('tracktitle').textContent = TITLES[STEPS[idx][0]];
+    var bits = ['أوردر رقم ' + num];
+    if (o.product) bits.push(o.product);
+    if (o.price !== undefined && o.price !== null && o.price !== '') bits.push(arNum(o.price) + ' جنيه');
+    var d = when(o.updated);
+    if (d) bits.push(d);
+    document.getElementById('trackmeta').textContent = bits.join(' — ');
+    document.getElementById('tracksteps').innerHTML = STEPS.map(function (st, i) {
+      return '<span class="tstep' + (i <= idx ? ' on' : '') + '"><i></i>' + st[1] + '</span>';
     }).join('');
-    box.hidden=false;
+    document.getElementById('trackres').hidden = false;
   }
-  function ask(num,last4){
-    err('');
-    var b=document.getElementById('trackbtn');
-    if(b){b.disabled=true; b.textContent='بندور…'}
-    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','apikey':WKEY},
-      body:JSON.stringify({action:'track',order_number:Number(num),last4:last4})})
-    .then(function(r){return r.text().then(function(txt){var j={}; try{j=JSON.parse(txt)}catch(e){} return {s:r.status,j:j}})},function(){return {s:0,j:{}}})
-    .then(function(res){
-      if(b){b.disabled=false; b.textContent='اعرف حالة الأوردر'}
-      var o=res.j&&res.j.order;
-      if(!o){
-        document.getElementById('trackres').hidden=true;
-        err(res.s===404?'مفيش أوردر بالرقم ده مع الأرقام دي. راجع رقم الأوردر وآخر ٤ أرقام من الموبايل.':'معلش، مش قادرين نجيب الأوردر دلوقتي. جرّب تاني بعد شوية.');
-        return;
-      }
-      paint(o);
-    }).catch(function(){
-      if(b){b.disabled=false; b.textContent='اعرف حالة الأوردر'}
-      err('معلش، مش قادرين نجيب الأوردر دلوقتي. جرّب تاني بعد شوية.');
-    });
-  }
-  f.addEventListener('submit',function(ev){
+  f.addEventListener('submit', function (ev) {
     ev.preventDefault();
-    var d=new FormData(f);
-    var num=(d.get('num')||'').trim(), last4=(d.get('last4')||'').replace(/\D/g,'');
-    if(!num||last4.length!==4){err('اكتب رقم الأوردر وآخر ٤ أرقام من موبايلك.');return}
-    ask(num,last4);
+    var numEl = f.elements['num'] || document.getElementById('ordernum');
+    var l4El = f.elements['last4'] || document.getElementById('orderlast4');
+    var num = (numEl ? numEl.value : '').trim();
+    var last4 = (l4El ? l4El.value : '').replace(/[^0-9]/g, '');
+    var box = document.getElementById('trackres');
+    if (box) box.hidden = true;
+    if (!num || last4.length !== 4) { err('اكتب رقم الأوردر وآخر ٤ أرقام من الموبايل.'); return; }
+    err('');
+    var btn = document.getElementById('trackbtn');
+    if (btn) { btn.disabled = true; btn.textContent = 'بندور…'; }
+    fetch('assets/orders.json?t=' + Date.now(), {cache: 'no-store'})
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (btn) { btn.disabled = false; btn.textContent = 'اعرف حالة الأوردر'; }
+        var orders = (j && j.orders) || {};
+        var o = orders[num.toUpperCase()] || orders[num];
+        if (!o || (o.phone4 !== undefined && String(o.phone4) !== last4)) { err('مفيش أوردر بالكود ده'); return; }
+        paint(num, o);
+      })
+      .catch(function () {
+        if (btn) { btn.disabled = false; btn.textContent = 'اعرف حالة الأوردر'; }
+        err('معلش، مش قادرين نجيب الأوردر دلوقتي. جرّب تاني بعد شوية.');
+      });
   });
-  var q=new URLSearchParams(location.search), qn=q.get('num'), ql=(q.get('last4')||'').replace(/\D/g,'');
-  if(qn&&ql.length===4){
-    f.querySelector('[name=num]').value=qn; f.querySelector('[name=last4]').value=ql;
-    ask(qn,ql);
-  }
-})()
+})();
 </script><footer class="foot"><div class="footgrid"><div><h3>مين إحنا</h3><p>ديفوري متجر مصري بيوفر أدوات البيت والمطبخ والعناية، والطلب من الموقع والدفع عند الاستلام.</p></div><div><h3>الاسترجاع</h3><p>في حالة وجود عيب بالمنتج لا تستلم ولا تدفع أي مصاريف <a href="shipping.html">التفاصيل</a></p></div><div><h3>تواصل معانا</h3><p><a href="https://wa.me/201157443823">واتساب</a> · <a href="https://instagram.com/devori.eg">إنستجرام</a> · <a href="https://tiktok.com/@devori.eg">تيك توك</a> · <a href="https://www.facebook.com/people/Devori/61596918406737/">فيسبوك</a></p></div></div><nav class="footcats" aria-label="الأقسام"><h3>الأقسام</h3><a href="c/ramadan.html">رمضان والفوانيس</a><a href="c/cups.html">أكواب وزجاجات</a><a href="c/serve.html">تقديم وسرفيس</a><a href="c/storage.html">التخزين والتنظيم</a><a href="c/clean.html">النظافة والغسيل</a><a href="c/bath.html">الحمام والعناية</a><a href="c/kitchen.html">أدوات المطبخ</a><a href="c/decor.html">البيت والديكور</a><a href="c/other.html">متفرقات</a></nav><nav class="footnav"><a href="index.html">كل المنتجات</a><a href="best.html">الأكثر مبيعًا</a><a href="new.html">وصل حديثًا</a><a href="index.html#faq">أسئلة شائعة</a><a href="sale.html">تخفيضات</a><a href="favourites.html">المفضلة</a><a href="cart.html">السلة</a><a href="track.html">تابع أوردرك</a><a href="shipping.html">الشحن والاسترجاع</a><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a></nav><p class="fine">ديفوري · الدفع عند الاستلام · التوصيل لكل محافظات مصر</p></footer>
 <nav class="botbar" aria-label="تنقل سريع"><a href="index.html"><span class="bi">⌂</span>الرئيسية</a><a href="#" data-searchopen><span class="bi">⌕</span>بحث</a><a href="favourites.html"><span class="bi">♡</span>المفضلة</a><a href="cart.html" data-cartopen><span class="bi">▤</span>السلة <b id="cartn2" hidden>0</b></a></nav>
