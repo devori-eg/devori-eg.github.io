@@ -2337,21 +2337,6 @@
    "photo": "n119.jpg"
   },
   {
-   "id": "n120",
-   "name": "زجاجة مياه كبيرة",
-   "price": 320,
-   "priceText": "320 جنيه",
-   "cat": "cups",
-   "date": "2026-11-26",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "n121",
    "name": "طقم صواني خشب بامبو",
    "price": 265,
@@ -2637,21 +2622,6 @@
    "photo": "n139.jpg"
   },
   {
-   "id": "n140",
-   "name": "صينية تقديم ذهبية",
-   "price": 390,
-   "priceText": "390 جنيه",
-   "cat": "serve",
-   "date": "2026-11-29",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "n141",
    "name": "طقم استكانة بالطبق",
    "price": 549,
@@ -2665,21 +2635,6 @@
     "n141.jpg"
    ],
    "photo": "n141.jpg"
-  },
-  {
-   "id": "n142",
-   "name": "أكياس شفط هواء للتخزين",
-   "price": 115,
-   "priceText": "115 جنيه",
-   "cat": "storage",
-   "date": "2026-11-30",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
   },
   {
    "id": "n143",
@@ -2815,21 +2770,6 @@
     "n151.jpg"
    ],
    "photo": "n151.jpg"
-  },
-  {
-   "id": "n152",
-   "name": "علبة مناديل أكريليك حجري بغطاء خشب",
-   "price": 225,
-   "priceText": "225 جنيه",
-   "cat": "storage",
-   "date": "2026-12-03",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
   },
   {
    "id": "n153",
@@ -3269,21 +3209,6 @@
    "photo": "n181.jpg"
   },
   {
-   "id": "n182",
-   "name": "صينية خشب بتقسيمات 4 خانات",
-   "price": 600,
-   "priceText": "600 جنيه",
-   "cat": "serve",
-   "date": "2026-11-24",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "n183",
    "name": "طقم ملاءة سرير للاستخدام مرة",
    "price": 105,
@@ -3405,21 +3330,6 @@
     "n190.jpg"
    ],
    "photo": "n190.jpg"
-  },
-  {
-   "id": "n191",
-   "name": "شواية فحم كورية",
-   "price": 375,
-   "priceText": "375 جنيه",
-   "cat": "kitchen",
-   "date": "2026-11-26",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
   },
   {
    "id": "n192",
@@ -3722,21 +3632,6 @@
    "photo": "n211.jpg"
   },
   {
-   "id": "n212",
-   "name": "كرسي ديكور تركي",
-   "price": 320,
-   "priceText": "320 جنيه",
-   "cat": "decor",
-   "date": "2026-11-30",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "n213",
    "name": "منظم ميكرويف حامل رف",
    "price": 700,
@@ -3977,21 +3872,6 @@
    "photo": "n229.jpg"
   },
   {
-   "id": "n230",
-   "name": "مساحة زجاج",
-   "price": 330,
-   "priceText": "330 جنيه",
-   "cat": "clean",
-   "date": "2026-12-03",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "n231",
    "name": "طقم معيار بورسلين بشكل ليمون",
    "price": 345,
@@ -4110,21 +3990,6 @@
     "n238.jpg"
    ],
    "photo": "n238.jpg"
-  },
-  {
-   "id": "n239",
-   "name": "مج إسبريسو سيراميك",
-   "price": 85,
-   "priceText": "85 جنيه",
-   "cat": "cups",
-   "date": "2026-12-05",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
   },
   {
    "id": "n240",
@@ -4382,21 +4247,6 @@
     "n256.jpg"
    ],
    "photo": "n256.jpg"
-  },
-  {
-   "id": "n257",
-   "name": "أكياس حفظ الطعام الحراري",
-   "price": 70,
-   "priceText": "70 جنيه",
-   "cat": "storage",
-   "date": "2026-11-10",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
   },
   {
    "id": "n258",
@@ -4699,21 +4549,6 @@
    "photo": "n278.jpg"
   },
   {
-   "id": "n279",
-   "name": "ممسحة أرضية",
-   "price": 115,
-   "priceText": "115 جنيه",
-   "cat": "clean",
-   "date": "2026-11-27",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "n280",
    "name": "مج جلدي",
    "price": 75,
@@ -4909,21 +4744,6 @@
    "photo": "n302.jpg"
   },
   {
-   "id": "n303",
-   "name": "درج منزلق للتخزين",
-   "price": 1400,
-   "priceText": "1400 جنيه",
-   "cat": "storage",
-   "date": "2026-10-06",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "n304",
    "name": "منظم في علبة بلاستيك",
    "price": 135,
@@ -5104,21 +4924,6 @@
     "n315.jpg"
    ],
    "photo": "n315.jpg"
-  },
-  {
-   "id": "n316",
-   "name": "كوب قياس متعدد الوظائف",
-   "price": 395,
-   "priceText": "395 جنيه",
-   "cat": "cups",
-   "date": "2026-11-06",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
   },
   {
    "id": "n317",
@@ -5346,21 +5151,6 @@
     "n331.jpg"
    ],
    "photo": "n331.jpg"
-  },
-  {
-   "id": "n332",
-   "name": "سلك فولاذ مقاوم للصدأ",
-   "price": 145,
-   "priceText": "145 جنيه",
-   "cat": "clean",
-   "date": "2026-12-01",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
   },
   {
    "id": "n333",
@@ -7201,21 +6991,6 @@
    "photo": "n456.jpg"
   },
   {
-   "id": "n457",
-   "name": "إطار بلاستيك شفاف",
-   "price": 85,
-   "priceText": "85 جنيه",
-   "cat": "other",
-   "date": "2026-11-26",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "n458",
    "name": "مجات قهوة بورسلين",
    "price": 90,
@@ -7486,21 +7261,6 @@
    "photo": "n475.jpg"
   },
   {
-   "id": "n476",
-   "name": "طقم صواني ميلامين 8 في 1",
-   "price": 550,
-   "priceText": "550 جنيه",
-   "cat": "serve",
-   "date": "2026-12-01",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "n477",
    "name": "فرشة شيش بيد ستانلس",
    "price": 100,
@@ -7741,21 +7501,6 @@
    "photo": "n492.jpg"
   },
   {
-   "id": "n493",
-   "name": "طقم شماعات فورجيه 6 قطع",
-   "price": 100,
-   "priceText": "100 جنيه",
-   "cat": "other",
-   "date": "2026-12-01",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "n494",
    "name": "مساحة أرضيات بعصارة",
    "price": 100,
@@ -7829,21 +7574,6 @@
     "n498.jpg"
    ],
    "photo": "n498.jpg"
-  },
-  {
-   "id": "n499",
-   "name": "مكواة بخار 3000 وات",
-   "price": 90,
-   "priceText": "90 جنيه",
-   "cat": "other",
-   "date": "2026-12-01",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
   },
   {
    "id": "n500",
@@ -8461,36 +8191,6 @@
    "photo": "n541.jpg"
   },
   {
-   "id": "n542",
-   "name": "علبة تلاجة أكريليك بتايمر",
-   "price": 285,
-   "priceText": "285 جنيه",
-   "cat": "storage",
-   "date": "2026-12-03",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
-   "id": "n543",
-   "name": "علبة مناديل بدبدوب متحرك",
-   "price": 245,
-   "priceText": "245 جنيه",
-   "cat": "storage",
-   "date": "2026-12-03",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "n544",
    "name": "زجاجة زجاج كريستال",
    "price": 125,
@@ -9001,21 +8701,6 @@
    "photo": "n578.jpg"
   },
   {
-   "id": "n579",
-   "name": "مساحة",
-   "price": 820,
-   "priceText": "820 جنيه",
-   "cat": "clean",
-   "date": "2026-11-29",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "n580",
    "name": "علبة إسبانيول",
    "price": 120,
@@ -9149,21 +8834,6 @@
     "n588.jpg"
    ],
    "photo": "n588.jpg"
-  },
-  {
-   "id": "n589",
-   "name": "زجاجة",
-   "price": 285,
-   "priceText": "285 جنيه",
-   "cat": "cups",
-   "date": "2026-12-01",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
   },
   {
    "id": "n590",
@@ -9511,21 +9181,6 @@
    "photo": "n612.jpg"
   },
   {
-   "id": "n613",
-   "name": "فرشة",
-   "price": 95,
-   "priceText": "95 جنيه",
-   "cat": "clean",
-   "date": "2026-12-07",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "n614",
    "name": "فرشة سيليكون",
    "price": 125,
@@ -9661,21 +9316,6 @@
     "n622.jpg"
    ],
    "photo": "n622.jpg"
-  },
-  {
-   "id": "n623",
-   "name": "طقم معيار سيليكون",
-   "price": 200,
-   "priceText": "200 جنيه",
-   "cat": "other",
-   "date": "2026-11-24",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
   },
   {
    "id": "n624",
@@ -10036,21 +9676,6 @@
     "n647.jpg"
    ],
    "photo": "n647.jpg"
-  },
-  {
-   "id": "n648",
-   "name": "طقم توابل 12 برطمان زجاج",
-   "price": 585,
-   "priceText": "585 جنيه",
-   "cat": "kitchen",
-   "date": "2026-12-02",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
   },
   {
    "id": "n649",
@@ -11405,21 +11030,6 @@
    "photo": "m078.jpg"
   },
   {
-   "id": "m079",
-   "name": "ترابيزة خشب برسومات ديزني",
-   "price": 249,
-   "priceText": "249 جنيه",
-   "cat": "decor",
-   "date": "2026-11-12",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "m080",
    "name": "طقم علب تلاجة بورسلين 3 قطع",
    "price": 300,
@@ -11508,21 +11118,6 @@
     "m085.jpg"
    ],
    "photo": "m085.jpg"
-  },
-  {
-   "id": "m086",
-   "name": "كرسي تقطيع",
-   "price": 270,
-   "priceText": "270 جنيه",
-   "cat": "kitchen",
-   "date": "2026-11-11",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
   },
   {
    "id": "m087",
@@ -11887,21 +11482,6 @@
    "photo": "m110.jpg"
   },
   {
-   "id": "m111",
-   "name": "شيالة حلويات ذهبية",
-   "price": 399,
-   "priceText": "399 جنيه",
-   "cat": "storage",
-   "date": "2026-11-05",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "m112",
    "name": "منظم شنط سفر 9 في 1",
    "price": 525,
@@ -12172,21 +11752,6 @@
    "photo": "m130.jpg"
   },
   {
-   "id": "set-clean",
-   "name": "سيت تنظيف الأرضيات",
-   "price": 430,
-   "priceText": "430 جنيه",
-   "cat": "clean",
-   "date": "2026-12-08",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
-  },
-  {
    "id": "set-breakfast",
    "name": "سيت فطار بورسلين",
    "price": 1045,
@@ -12200,21 +11765,6 @@
     "n252.jpg"
    ],
    "photo": "n252.jpg"
-  },
-  {
-   "id": "set-coffee",
-   "name": "سيت ركن القهوة",
-   "price": 690,
-   "priceText": "690 جنيه",
-   "cat": "kitchen",
-   "date": "2026-12-08",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "no-photo.jpg"
-   ],
-   "photo": "no-photo.jpg"
   },
   {
    "id": "n661",
