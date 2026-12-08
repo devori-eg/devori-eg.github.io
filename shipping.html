@@ -19,6 +19,14 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script defer src="assets/app.js?v=0f0c702b"></script>
 <script defer src="assets/ui.js?v=2d113db2"></script>
+<style>
+.trackbox{margin:18px 0 10px}
+.trackform label{display:block;font-size:14px;color:var(--ink-2);margin-bottom:6px}
+.trackform .addbtn.wide{margin-top:10px;width:100%}
+.trackres{margin-top:12px;font-size:15px;line-height:1.8}
+.trackres b{display:block;font-size:16px}
+.trackres .tdate{display:block;color:var(--ink-2);font-size:13px}
+</style>
 </head>
 <body class="product">
 <div class="annbar" role="region" aria-label="العروض"><div class="annbar-marquee"><div class="annbar-run"><span class="annbar-item first" data-until="2026-12-31T23:59:59+02:00">خصم ٢٠٪ حتى نهاية العام</span><span class="annbar-item">شحن مجاني للطلبات فوق 999 جنيه</span><span class="annbar-item">هدية ٥٠ جنيه على أول أوردر بكود DEVORI50</span></div></div></div>
@@ -48,15 +56,49 @@
 <p>مجاني لأي طلب فوق ٩٩٩ جنيه.</p>
 <h2>هدية أول أوردر</h2>
 <p>لو ده أول أوردر ليك، اكتب كود DEVORI50 وهتاخد هدية ٥٠ جنيه على أول أوردر.</p>
-<h2>الشحن ومدة التوصيل</h2>
-<p>مدة التوصيل من ١ لـ ٥ أيام لكل محافظات مصر.</p>
 <h2>لو المنتج فيه مشكلة</h2>
 <p>في حالة وجود عيب بالمنتج لا تستلم ولا تدفع أي مصاريف</p>
+<section id="order-track" class="trackbox">
 <h2>تتبع الأوردر</h2>
-<p>عايز تعرف الأوردر وصل فين؟ ابعت لنا وهنقولك على طول.</p>
-<a class="order" href="https://wa.me/201157443823">كلمنا على واتساب</a>
+<form class="trackform" id="trackform" novalidate>
+<label for="ordercode">كود الأوردر</label>
+<input id="ordercode" name="ordercode" type="text" autocomplete="off" autocapitalize="characters" placeholder="اكتب كود الأوردر">
+<button class="addbtn wide" type="submit">اعرف حالة الأوردر</button>
+</form>
+<p class="trackres" id="trackres" role="status" aria-live="polite"></p>
+</section>
+<script>
+(function () {
+  var f = document.getElementById('trackform');
+  if (!f) return;
+  var i = document.getElementById('ordercode'), r = document.getElementById('trackres');
+  var NONE = 'مفيش أوردر بالكود ده';
+  function esc(v) { return String(v == null ? '' : v).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function fmt(d) {
+    var t = new Date(d);
+    if (isNaN(t.getTime())) return esc(d);
+    try { return new Intl.DateTimeFormat('ar-EG', {day:'numeric', month:'long', year:'numeric'}).format(t); }
+    catch (e) { return esc(d); }
+  }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var code = (i.value || '').trim().toUpperCase();
+    if (!code) { r.textContent = NONE; return; }
+    r.textContent = 'بندور على الأوردر…';
+    fetch('assets/orders.json?t=' + Date.now(), {cache: 'no-store'})
+      .then(function (res) { return res.json(); })
+      .then(function (j) {
+        var orders = (j && j.orders) || {};
+        var o = orders[code];
+        if (!o) { r.textContent = NONE; return; }
+        r.innerHTML = '<b>' + esc(o.status || '') + '</b><span class="tdate">آخر تحديث: ' + fmt(o.updated) + '</span>';
+      })
+      .catch(function () { r.textContent = 'مش قادرين نجيب حالة الأوردر دلوقتي، جرب تاني.'; });
+  });
+})();
+</script>
 </main>
-<footer class="foot"><div class="footgrid"><div><h3>مين إحنا</h3><p>ديفوري متجر مصري بيوفر أدوات البيت والمطبخ والعناية، والطلب من الموقع والدفع عند الاستلام.</p></div><div><h3>الاسترجاع</h3><p>في حالة وجود عيب بالمنتج لا تستلم ولا تدفع أي مصاريف <a href="shipping.html">التفاصيل</a></p></div><div><h3>تواصل معانا</h3><p><a href="https://wa.me/201157443823">واتساب</a> · <a href="https://instagram.com/devori.eg">إنستجرام</a> · <a href="https://tiktok.com/@devori.eg">تيك توك</a> · <a href="https://www.facebook.com/people/Devori/61596918406737/">فيسبوك</a></p></div></div><nav class="footcats" aria-label="الأقسام"><h3>الأقسام</h3><a href="c/ramadan.html">رمضان والفوانيس</a><a href="c/cups.html">أكواب وزجاجات</a><a href="c/serve.html">تقديم وسرفيس</a><a href="c/storage.html">التخزين والتنظيم</a><a href="c/clean.html">النظافة والغسيل</a><a href="c/bath.html">الحمام والعناية</a><a href="c/kitchen.html">أدوات المطبخ</a><a href="c/decor.html">البيت والديكور</a><a href="c/other.html">متفرقات</a></nav><nav class="footnav"><a href="index.html">كل المنتجات</a><a href="best.html">الأكثر مبيعًا</a><a href="new.html">وصل حديثًا</a><a href="index.html#faq">أسئلة شائعة</a><a href="sale.html">تخفيضات</a><a href="favourites.html">المفضلة</a><a href="cart.html">السلة</a><a href="track.html">تابع أوردرك</a><a href="shipping.html">الشحن والاسترجاع</a><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a></nav><p class="fine">ديفوري · الدفع عند الاستلام · التوصيل لكل محافظات مصر</p></footer>
+<footer class="foot"><div class="footgrid"><div><h3>مين إحنا</h3><p>ديفوري متجر مصري بيوفر أدوات البيت والمطبخ والعناية، والطلب من الموقع والدفع عند الاستلام.</p></div><div><h3>الاسترجاع</h3><p>في حالة وجود عيب بالمنتج لا تستلم ولا تدفع أي مصاريف <a href="shipping.html">التفاصيل</a></p></div><div><h3>تواصل معانا</h3><p><a href="https://wa.me/201157443823">واتساب</a> · <a href="https://instagram.com/devori.eg">إنستجرام</a> · <a href="https://tiktok.com/@devori.eg">تيك توك</a> · <a href="https://www.facebook.com/people/Devori/61596918406737/">فيسبوك</a></p></div></div><nav class="footcats" aria-label="الأقسام"><h3>الأقسام</h3><a href="c/ramadan.html">رمضان والفوانيس</a><a href="c/cups.html">أكواب وزجاجات</a><a href="c/serve.html">تقديم وسرفيس</a><a href="c/storage.html">التخزين والتنظيم</a><a href="c/clean.html">النظافة والغسيل</a><a href="c/bath.html">الحمام والعناية</a><a href="c/kitchen.html">أدوات المطبخ</a><a href="c/decor.html">البيت والديكور</a><a href="c/other.html">متفرقات</a></nav><nav class="footnav"><a href="index.html">كل المنتجات</a><a href="best.html">الأكثر مبيعًا</a><a href="new.html">وصل حديثًا</a><a href="index.html#faq">أسئلة شائعة</a><a href="sale.html">تخفيضات</a><a href="favourites.html">المفضلة</a><a href="cart.html">السلة</a><a href="shipping.html#order-track">تابع أوردرك</a><a href="shipping.html">الشحن والاسترجاع</a><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a></nav><p class="fine">ديفوري · الدفع عند الاستلام · التوصيل لكل محافظات مصر</p></footer>
 <nav class="botbar" aria-label="تنقل سريع"><a href="index.html"><span class="bi">⌂</span>الرئيسية</a><a href="#" data-searchopen><span class="bi">⌕</span>بحث</a><a href="favourites.html"><span class="bi">♡</span>المفضلة</a><a href="cart.html" data-cartopen><span class="bi">▤</span>السلة <b id="cartn2" hidden>0</b></a></nav>
 <script>
 (function () {
