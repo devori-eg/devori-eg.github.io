@@ -12020,6 +12020,111 @@
     "n493.jpg"
    ],
    "photo": "n493.jpg"
+  },
+  {
+   "id": "uakeen-kettle",
+   "name": "غلاية كهربا UAKEEN ستانلس 2200 وات 2 لتر",
+   "price": 1750,
+   "priceText": "1750 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "uakeen-kettle.jpg"
+   ],
+   "photo": "uakeen-kettle.jpg"
+  },
+  {
+   "id": "commode-gray-3d",
+   "name": "كومودينو 3 درج رمادي",
+   "price": 1250,
+   "priceText": "1250 جنيه",
+   "cat": "storage",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "commode-gray-3d.jpg"
+   ],
+   "photo": "commode-gray-3d.jpg"
+  },
+  {
+   "id": "salad-dryer",
+   "name": "مجفف الخضار غسيل وتجفيف بزرار stop",
+   "price": 375,
+   "priceText": "375 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "salad-dryer.jpg"
+   ],
+   "photo": "salad-dryer.jpg"
+  },
+  {
+   "id": "oven-trays-3",
+   "name": "طقم طواجن فرن فلوري بورسلين حراري 3 قطع مستطيل",
+   "price": 1350,
+   "priceText": "1350 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "oven-trays-3.jpg"
+   ],
+   "photo": "oven-trays-3.jpg"
+  },
+  {
+   "id": "dish-drying-mat",
+   "name": "سجادة تنشيف المواعين",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "dish-drying-mat.jpg"
+   ],
+   "photo": "dish-drying-mat.jpg"
+  },
+  {
+   "id": "chopper-3l",
+   "name": "كبة كهربائية SLIVER CORLEST 3 لتر",
+   "price": 550,
+   "priceText": "550 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "chopper-3l.jpg"
+   ],
+   "photo": "chopper-3l.jpg"
+  },
+  {
+   "id": "chopper-5l",
+   "name": "كبة كهربائية SLIVER CORLEST 5 لتر",
+   "price": 625,
+   "priceText": "625 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "chopper-5l.jpg"
+   ],
+   "photo": "chopper-5l.jpg"
   }
  ]
 }
