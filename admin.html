@@ -27,6 +27,9 @@
   button{font-family:inherit;font-size:15px;cursor:pointer}
   input,textarea,select{font-family:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--hair);border-radius:12px;padding:12px 14px;width:100%}
   input:focus,textarea:focus,select:focus{outline:2px solid rgba(168,92,60,.35);outline-offset:1px}
+  select{appearance:none;-webkit-appearance:none;padding-left:38px;
+    background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%232A2422' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:left 14px center;background-size:12px 8px}
   label{display:block;font-size:13px;font-weight:600;color:var(--ink2);margin:0 0 6px}
   .field{margin-bottom:16px}
   .btn{background:var(--accent);color:#fff;border:0;border-radius:12px;padding:14px 18px;font-weight:600;width:100%}
@@ -157,20 +160,20 @@
       <textarea id="f_desc" rows="4"></textarea>
     </div>
     <div class="field">
-      <label>الصور</label>
-      <div class="thumbs" id="thumbs"></div>
-      <label class="filebtn" for="f_file">+ ضيف صورة
-        <input id="f_file" type="file" accept="image/*" multiple>
-      </label>
-      <p class="hint">الصورة بتتصغّر لوحدها قبل الرفع. أول صورة هي اللي بتظهر في القوائم.</p>
-    </div>
-    <div class="field">
       <label>الظهور</label>
       <label class="switch" for="f_live">
         <input id="f_live" type="checkbox">
         <span>ظاهر على الموقع</span>
       </label>
       <p class="hint">لو قفلتها، المنتج يختفي من الموقع وصفحته تكتب «غير متاح».</p>
+    </div>
+    <div class="field">
+      <label>الصور</label>
+      <div class="thumbs" id="thumbs"></div>
+      <label class="filebtn" for="f_file">+ ضيف صورة
+        <input id="f_file" type="file" accept="image/*" multiple>
+      </label>
+      <p class="hint">الصورة بتتصغّر لوحدها قبل الرفع. أول صورة هي اللي بتظهر في القوائم.</p>
     </div>
     <p class="muted" id="f_meta"></p>
   </div>
