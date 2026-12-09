@@ -11,7 +11,7 @@
 
   var API = 'https://fhxkxqmuhucsmydbicsn.supabase.co';
   var KEY = 'sb_publishable_U168ErbWs0fp0SvNoAPR3A_6TCQqtOL';
-  var SEL = 'id,name,price,cat,description,photos,photo,specs,is_new,is_best,live,sort';
+  var SEL = 'id,name,price,cat,description,photos,photo,specs,is_new,is_best,live,sort,has_page';
   var CACHE = 'devori_live_v2';
   var BASE = /\/(p|c)\//.test(location.pathname) ? '../' : '';
 
@@ -27,6 +27,14 @@
   var origFetch = window.fetch ? window.fetch.bind(window) : null;
   var baseJson = null, basePromise = null;
   var applying = false;
+
+  /* one rule for the whole catalogue: the struck price is the sell price ÷ 0.8,
+     rounded to the nearest pound and nothing more (David, 9 Dec) */
+  window.dvOld = function (n) {
+    n = +n || 0;
+    if (!n) { return n; }
+    return Math.round(n / 0.8);
+  };
 
   /* ---------- helpers ---------- */
   function esc(s) {
@@ -45,9 +53,9 @@
     if (isNaN(p)) { return existing; }
     var txt = p + ' جنيه';
     if (!existing) { return txt; }
-    /* keep whatever "before" price the page already shows, only swap the price itself */
+    /* keep showing a struck price wherever the page shows one, but on the one rule */
     var m = /<s>([^<]*)<\/s>/.exec(existing);
-    if (m) { return '<s>' + m[1] + '</s> ' + txt; }
+    if (m) { return '<s>' + Math.round(p / 0.8) + ' جنيه</s> ' + txt; }
     return txt;
   }
   function index() {
@@ -178,6 +186,11 @@
         img.setAttribute('src', src);
       }
     }
+    var link = card.querySelector('a.tile');
+    if (link && r.has_page === false) {
+      var href = BASE + 'p.html?id=' + encodeURIComponent(r.id);
+      if (link.getAttribute('href') !== href) { link.setAttribute('href', href); }
+    }
     var btn = card.querySelector('[data-add]');
     if (btn) {
       if (r.name) { btn.setAttribute('data-name', r.name); }
@@ -194,6 +207,54 @@
   function patchGrids() {
     var cards = document.querySelectorAll('.card[data-id]');
     for (var i = 0; i < cards.length; i++) { patchCard(cards[i]); }
+  }
+
+  function pageCat() {
+    var m = /\/c\/([a-z]+)\.html$/.exec(location.pathname);
+    return m ? m[1] : '';
+  }
+  function cardHTML(r) {
+    var href = (r.has_page === false)
+      ? BASE + 'p.html?id=' + encodeURIComponent(r.id)
+      : BASE + 'p/' + r.id + '.html';
+    var ph = imgSrc(r.photo || (r.photos && r.photos[0]));
+    var price = (r.price == null ? 0 : r.price);
+    var old = '<s>' + Math.round(price / 0.8) + ' جنيه</s> ';
+    return '<li class="card" data-id="' + r.id + '" data-live-new="1">'
+      + (r.is_new ? '<span class="newtag">جديد</span>' : '')
+      + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(r.name) + '" loading="lazy" decoding="async"></span>'
+      + '<span class="name">' + esc(r.name) + '</span><span class="price">' + old + price + ' جنيه</span></a>'
+      + '<button class="fav" type="button" data-fav="' + r.id + '" aria-label="ضيف للمفضلة">♡</button>'
+      + '<button class="addbtn" type="button" data-add="' + r.id + '" data-name="' + esc(r.name) + '" data-price="' + price
+      + '" data-pricetext="' + price + ' جنيه" data-photo="' + ph + '">أضف للسلة</button></li>';
+  }
+
+  /* category pages are prebuilt: show products added in the panel, and drop
+     products that have been moved to another category */
+  function injectCategory() {
+    var cat = pageCat();
+    if (!cat) { return; }
+    var grid = document.getElementById('grid');
+    if (!grid) { return; }
+    var cards = grid.querySelectorAll('.card[data-id]');
+    var have = {};
+    for (var i = 0; i < cards.length; i++) {
+      var cid = cards[i].getAttribute('data-id');
+      have[cid] = 1;
+      var r0 = byId[cid];
+      if (r0 && r0.cat && r0.cat !== cat && r0.live !== false && cards[i].parentNode) {
+        cards[i].parentNode.removeChild(cards[i]);
+      }
+    }
+    var add = [];
+    for (var k = 0; k < rows.length; k++) {
+      var r = rows[k];
+      if (r.live === false || r.cat !== cat || have[r.id]) { continue; }
+      add.push(r);
+    }
+    if (!add.length) { return; }
+    add.sort(function (a, b) { return (a.sort || 0) - (b.sort || 0); });
+    grid.insertAdjacentHTML('afterbegin', add.map(cardHTML).join(''));
   }
 
   function syncPhotos(r, pid) {
@@ -313,6 +374,7 @@
     applying = true;
     try {
       patchGrids();
+      injectCategory();
       if (document.body.classList.contains('product')) { patchProduct(); }
     } catch (e) {
     } finally {

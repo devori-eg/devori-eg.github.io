@@ -90,6 +90,7 @@
   <div class="topin">
     <div class="brand">ديفوري<small>لوحة الإدارة</small></div>
     <div class="grow"></div>
+    <button class="btn ghost" id="newprod" type="button">+ منتج</button>
     <button class="btn ghost" id="logout" type="button">خروج</button>
   </div>
 </div>
@@ -133,6 +134,14 @@
     <h2 id="etitle">تعديل منتج</h2>
   </div>
   <div class="card">
+    <div class="field" id="codefield" hidden>
+      <label for="f_code">كود المنتج</label>
+      <div style="display:flex;gap:8px">
+        <input id="f_code" type="text" dir="ltr" placeholder="d1a2b3" autocomplete="off">
+        <button class="btn ghost" id="gencode" type="button">ولّد</button>
+      </div>
+      <p class="hint">الكود هو رابط المنتج، ولازم يكون مختلف عن كل المنتجات. سيبته فاضي؟ دوس «ولّد».</p>
+    </div>
     <div class="field">
       <label for="f_name">اسم المنتج</label>
       <input id="f_name" type="text">
@@ -177,6 +186,16 @@
     </div>
     <p class="muted" id="f_meta"></p>
   </div>
+  <div class="card" id="actions" hidden style="margin-top:16px">
+    <p class="muted" id="actnote" style="margin:0 0 12px"></p>
+    <button class="btn ghost" id="delbtn" type="button" style="color:#B23B3B;border-color:#B23B3B" hidden>حذف نهائي</button>
+  </div>
+  <div class="card" id="delcard" hidden style="margin-top:16px;border-color:#B23B3B">
+    <p style="margin:0 0 8px;font-weight:600">حذف نهائي</p>
+    <p class="muted" style="margin:0 0 10px">ده بيمسح المنتج خالص ومش ممكن ترجعه. لو متأكد، اكتب الكود <b id="delcode" dir="ltr"></b> تحت.</p>
+    <input id="delinput" type="text" dir="ltr" autocomplete="off">
+    <button class="btn" id="delgo" type="button" style="margin-top:10px;background:#B23B3B" disabled>احذف نهائي</button>
+  </div>
 </div>
 
 <div class="savebar" id="savebar" hidden>
@@ -197,7 +216,7 @@
   var PAGE = 30;
 
   var $ = function (id) { return document.getElementById(id); };
-  var state = { rows: [], offset: 0, q: '', total: 0, cur: null, photos: [] };
+  var state = { rows: [], offset: 0, q: '', total: 0, cur: null, photos: [], mode: 'edit' };
 
   /* ---------- session ---------- */
   function session() {
@@ -356,15 +375,59 @@
   $('logout').addEventListener('click', logout);
 
   /* ---------- editor ---------- */
+  function showEditorShell(title) {
+    $('etitle').textContent = title;
+    renderThumbs();
+    $('listview').hidden = true;
+    $('top').hidden = true;
+    $('editor').classList.add('on');
+    $('savebar').hidden = false;
+    $('delcard').hidden = true;
+    window.scrollTo(0, 0);
+  }
+  function showActions(p) {
+    $('actions').hidden = false;
+    $('codefield').hidden = true;
+    var hasPage = p.has_page !== false;
+    $('actnote').textContent = hasPage
+      ? 'المنتج ده من منتجات الموقع الأصلية: مفتاح «ظاهر على الموقع» بيخفيه ويقدر يرجّعه في أي وقت. مفيش حذف نهائي ليه.'
+      : 'المنتج ده اتعمل من اللوحة: تقدر تخفيه، أو تحذفه نهائي من تحت.';
+    $('delbtn').hidden = hasPage;
+    $('delcode').textContent = p.id;
+  }
+  function genCode() {
+    return 'd' + Date.now().toString(36).slice(-5) + Math.random().toString(36).slice(2, 5);
+  }
+  function openCreate() {
+    state.mode = 'create';
+    state.cur = null;
+    state.photos = [];
+    $('f_code').value = genCode();
+    $('f_name').value = '';
+    $('f_price').value = '';
+    $('f_cat').value = 'kitchen';
+    $('f_desc').value = '';
+    $('f_live').checked = true;
+    $('f_meta').textContent = 'لسه متحفظش.';
+    $('codefield').hidden = false;
+    $('actions').hidden = true;
+    $('save').textContent = 'أضف المنتج';
+    showEditorShell('منتج جديد');
+  }
+  $('newprod').addEventListener('click', openCreate);
+  $('gencode').addEventListener('click', function () { $('f_code').value = genCode(); });
+
   function openEditor(id) {
-    api('/rest/v1/products?select=id,name,price,cat,description,photos,photo,specs,is_new,is_best,live,updated_at&id=eq.' + encodeURIComponent(id))
+    api('/rest/v1/products?select=id,name,price,cat,description,photos,photo,specs,is_new,is_best,live,has_page,updated_at&id=eq.' + encodeURIComponent(id))
       .then(function (r) { return r.json(); })
       .then(function (list) {
         var p = list && list[0];
         if (!p) { toast('المنتج مش موجود.'); return; }
         state.cur = p;
+        state.mode = 'edit';
         state.photos = (p.photos || []).slice();
         if (!state.photos.length && p.photo) { state.photos = [p.photo]; }
+        $('save').textContent = 'حفظ التغيير';
         $('etitle').textContent = p.name;
         $('f_name').value = p.name || '';
         $('f_price').value = p.price == null ? '' : p.price;
@@ -373,11 +436,8 @@
         $('f_live').checked = p.live !== false;
         $('f_meta').textContent = 'الكود: ' + p.id + (p.updated_at ? ' · آخر تعديل: ' + new Date(p.updated_at).toLocaleString('ar-EG') : '');
         renderThumbs();
-        $('listview').hidden = true;
-        $('top').hidden = true;
-        $('editor').classList.add('on');
-        $('savebar').hidden = false;
-        window.scrollTo(0, 0);
+        showActions(p);
+        showEditorShell(p.name);
       })
       .catch(function () { toast('مش عارف أفتح المنتج.'); });
   }
@@ -400,7 +460,10 @@
     $('savebar').hidden = true;
     $('top').hidden = false;
     $('listview').hidden = false;
+    $('delcard').hidden = true;
+    $('save').textContent = 'حفظ التغيير';
     state.cur = null;
+    state.mode = 'edit';
     loadList(false);
     window.scrollTo(0, 0);
   }
@@ -446,8 +509,9 @@
   }
   $('f_file').addEventListener('change', function (ev) {
     var files = [].slice.call(ev.target.files || []);
-    if (!files.length || !state.cur) { return; }
-    var id = state.cur.id;
+    if (!files.length) { return; }
+    var id = state.cur ? state.cur.id : ($('f_code').value.trim().toLowerCase() || '');
+    if (!id) { toast('اكتب الكود الأول.'); return; }
     $('f_file').disabled = true;
     var chain = Promise.resolve();
     files.forEach(function (f) {
@@ -471,7 +535,6 @@
 
   /* ---------- save ---------- */
   $('save').addEventListener('click', function () {
-    if (!state.cur) { return; }
     var name = $('f_name').value.trim();
     var price = parseInt($('f_price').value, 10);
     var cat = $('f_cat').value;
@@ -479,7 +542,7 @@
     var live = $('f_live').checked;
     if (!name) { toast('اسم المنتج مينفعش يبقى فاضي.'); return; }
     if (isNaN(price) || price <= 0) { toast('اكتب سعر صحيح.'); return; }
-    var patch = {
+    var fields = {
       name: name,
       price: price,
       cat: cat,
@@ -492,24 +555,93 @@
     var b = $('save');
     b.disabled = true;
     b.innerHTML = '<span class="spin"></span>';
-    api('/rest/v1/products?id=eq.' + encodeURIComponent(state.cur.id), {
-      method: 'PATCH',
-      headers: { Prefer: 'return=representation' },
-      body: JSON.stringify(patch)
-    }).then(function (r) {
-      if (!r.ok) { return r.text().then(function (t) { throw new Error(t.slice(0, 200)); }); }
-      return r.json();
-    }).then(function (rows) {
-      if (!rows || !rows.length) { throw new Error('مفيش صف اتحدّث'); }
-      state.cur = rows[0];
-      toast('اتحفظ، والتغيير ظاهر على الموقع.');
-      $('f_meta').textContent = 'الكود: ' + state.cur.id + ' · آخر تعديل: ' + new Date(state.cur.updated_at).toLocaleString('ar-EG');
-    }).catch(function (e) {
+
+    var run;
+    if (state.mode === 'create') {
+      var code = $('f_code').value.trim().toLowerCase();
+      if (!/^[a-z0-9-]{2,40}$/.test(code)) {
+        toast('الكود لازم حروف إنجليزي وأرقام من غير مسافات.');
+        b.disabled = false; b.textContent = 'أضف المنتج';
+        return;
+      }
+      fields.id = code;
+      fields.specs = {};
+      fields.is_new = true;
+      fields.is_best = false;
+      fields.has_page = false;
+      fields.sort = 100000 + Math.floor(Date.now() / 1000);
+      run = api('/rest/v1/products?select=id&id=eq.' + encodeURIComponent(code))
+        .then(function (r) { return r.json(); })
+        .then(function (list) {
+          if (list && list.length) { throw new Error('الكود ده مستخدم في منتج تاني.'); }
+          return api('/rest/v1/products', {
+            method: 'POST',
+            headers: { Prefer: 'return=representation' },
+            body: JSON.stringify(fields)
+          });
+        })
+        .then(function (r) {
+          if (!r.ok) {
+            return r.text().then(function (t) {
+              throw new Error(r.status === 409 || t.indexOf('23505') !== -1 ? 'الكود ده مستخدم في منتج تاني.' : 'الحفظ فشل');
+            });
+          }
+          return r.json();
+        })
+        .then(function (rows) {
+          var p = rows && rows[0];
+          if (!p) { throw new Error('مفيش منتج اتضاف'); }
+          state.mode = 'edit';
+          state.cur = p;
+          $('save').textContent = 'حفظ التغيير';
+          $('etitle').textContent = p.name;
+          showActions(p);
+          toast('اتضاف، وهو على الموقع دلوقتي.');
+        });
+    } else {
+      if (!state.cur) { b.disabled = false; b.textContent = 'حفظ التغيير'; return; }
+      run = api('/rest/v1/products?id=eq.' + encodeURIComponent(state.cur.id), {
+        method: 'PATCH',
+        headers: { Prefer: 'return=representation' },
+        body: JSON.stringify(fields)
+      }).then(function (r) {
+        if (!r.ok) { return r.text().then(function (t) { throw new Error(t.slice(0, 200)); }); }
+        return r.json();
+      }).then(function (rows) {
+        if (!rows || !rows.length) { throw new Error('مفيش صف اتحدّث'); }
+        state.cur = rows[0];
+        toast('اتحفظ، والتغيير ظاهر على الموقع.');
+        $('f_meta').textContent = 'الكود: ' + state.cur.id + ' · آخر تعديل: ' + new Date(state.cur.updated_at).toLocaleString('ar-EG');
+      });
+    }
+
+    run.catch(function (e) {
       toast('الحفظ فشل: ' + (e.message || '').slice(0, 60));
     }).then(function () {
       b.disabled = false;
-      b.textContent = 'حفظ التغيير';
+      b.textContent = state.mode === 'create' ? 'أضف المنتج' : 'حفظ التغيير';
     });
+  });
+
+  /* ---------- delete (only for products made in the panel) ---------- */
+  $('delbtn').addEventListener('click', function () {
+    $('delcard').hidden = false;
+    $('delinput').value = '';
+    $('delgo').disabled = true;
+    $('delinput').focus();
+  });
+  $('delinput').addEventListener('input', function () {
+    var ok = $('delinput').value.trim() === $('delcode').textContent;
+    $('delgo').disabled = !ok;
+  });
+  $('delgo').addEventListener('click', function () {
+    if (!state.cur) { return; }
+    var id = state.cur.id;
+    $('delgo').disabled = true;
+    api('/rest/v1/products?id=eq.' + encodeURIComponent(id), { method: 'DELETE' })
+      .then(function (r) { if (!r.ok) { throw new Error('delete ' + r.status); } })
+      .then(function () { toast('اتحذف نهائي.'); closeEditor(); })
+      .catch(function () { toast('الحذف فشل.'); $('delgo').disabled = false; });
   });
 
   /* ---------- boot ---------- */
