@@ -1,0 +1,360 @@
+/* Devori — live catalogue overlay.
+
+   Product edits made in the admin panel live in Supabase. This file reads them
+   and applies them on top of the prebuilt pages, so a changed price, name,
+   description, category, photo or visibility shows up without a rebuild.
+
+   It never blocks the page: if Supabase cannot be reached, or returns nothing,
+   the pages stay exactly as they are and products.json keeps working. */
+(function () {
+  'use strict';
+
+  var API = 'https://fhxkxqmuhucsmydbicsn.supabase.co';
+  var KEY = 'sb_publishable_U168ErbWs0fp0SvNoAPR3A_6TCQqtOL';
+  var SEL = 'id,name,price,cat,description,photos,photo,specs,is_new,is_best,live,sort';
+  var CACHE = 'devori_live_v2';
+  var BASE = /\/(p|c)\//.test(location.pathname) ? '../' : '';
+
+  var CATNAME = {
+    kitchen: 'أدوات المطبخ', cups: 'أكواب وزجاجات', serve: 'تقديم وسرفيس',
+    storage: 'التخزين والتنظيم', clean: 'النظافة والغسيل', bath: 'الحمام والعناية',
+    decor: 'البيت والديكور', other: 'متفرقات', ramadan: 'رمضان والفوانيس'
+  };
+
+  var rows = null;          // live rows from Supabase
+  var byId = {};            // id -> row
+  var ready = null;         // promise of rows (or null on failure)
+  var origFetch = window.fetch ? window.fetch.bind(window) : null;
+  var baseJson = null, basePromise = null;
+  var applying = false;
+
+  /* ---------- helpers ---------- */
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c];
+    });
+  }
+  function isUrl(p) { return /^https?:\/\//.test(p || ''); }
+  function imgSrc(p) {
+    if (!p) { return ''; }
+    if (isUrl(p)) { return p; }
+    return BASE + 'assets/photos/' + p;
+  }
+  function priceHTML(existing, price) {
+    var p = parseInt(price, 10);
+    if (isNaN(p)) { return existing; }
+    var txt = p + ' جنيه';
+    if (!existing) { return txt; }
+    /* keep whatever "before" price the page already shows, only swap the price itself */
+    var m = /<s>([^<]*)<\/s>/.exec(existing);
+    if (m) { return '<s>' + m[1] + '</s> ' + txt; }
+    return txt;
+  }
+  function index() {
+    byId = {};
+    for (var i = 0; i < rows.length; i++) { byId[rows[i].id] = rows[i]; }
+  }
+
+  /* ---------- data ---------- */
+  function readCache() {
+    try {
+      var c = JSON.parse(localStorage.getItem(CACHE) || 'null');
+      return (c && c.rows && c.rows.length) ? c.rows : null;
+    } catch (e) { return null; }
+  }
+  function writeCache(list) {
+    try { localStorage.setItem(CACHE, JSON.stringify({ t: Date.now(), rows: list })); } catch (e) {}
+  }
+  function fetchRows() {
+    var url = API + '/rest/v1/products?select=' + SEL + '&order=sort.asc&limit=3000';
+    return origFetch(url, { headers: { apikey: KEY, Accept: 'application/json' } })
+      .then(function (r) { if (!r.ok) { throw new Error('http ' + r.status); } return r.json(); })
+      .then(function (list) {
+        if (!list || !list.length) { throw new Error('empty'); }
+        return list;
+      });
+  }
+  function catalog() {
+    if (ready) { return ready; }
+    var cached = readCache();
+    if (cached) { rows = cached; index(); applySoon(); }
+    ready = fetchRows().then(function (list) {
+      rows = list; index(); writeCache(list); applySoon(); return list;
+    }).catch(function () { return rows; });
+    return ready;
+  }
+  function base() {
+    if (baseJson) { return Promise.resolve(baseJson); }
+    if (!basePromise) {
+      basePromise = origFetch(BASE + 'assets/products.json')
+        .then(function (r) { return r.json(); })
+        .then(function (j) { baseJson = j; return j; });
+    }
+    return basePromise;
+  }
+  function overlay(p, r) {
+    var q = {};
+    for (var k in p) { if (Object.prototype.hasOwnProperty.call(p, k)) { q[k] = p[k]; } }
+    if (r.name) { q.name = r.name; }
+    if (r.price != null) { q.price = r.price; q.priceText = r.price + ' جنيه'; }
+    if (r.cat) { q.cat = r.cat; }
+    if (r.photos && r.photos.length) {
+      q.photos = r.photos;
+      q.photo = r.photo || r.photos[0];
+    }
+    if (r.specs && Object.keys(r.specs).length) { q.specs = r.specs; }
+    q.new = !!r.is_new;
+    q.best = !!r.is_best;
+    if (r.description) { q.desc = r.description; }
+    return q;
+  }
+  function fromRow(r) {
+    return {
+      id: r.id, name: r.name, price: r.price, priceText: r.price + ' جنيه',
+      cat: r.cat, date: '', new: !!r.is_new, best: !!r.is_best,
+      specs: r.specs || {}, photos: r.photos || [],
+      photo: r.photo || (r.photos && r.photos[0]) || ''
+    };
+  }
+  function mergedCatalog() {
+    return Promise.all([catalog(), base()]).then(function (res) {
+      var list = res[0], j = res[1];
+      if (!list) { return j; }
+      var baseList = (j && j.products) || [];
+      var inBase = {};
+      var out = [];
+      baseList.forEach(function (p) {
+        inBase[p.id] = 1;
+        var r = byId[p.id];
+        if (!r) { out.push(p); return; }
+        if (r.live === false) { return; }
+        out.push(overlay(p, r));
+      });
+      list.forEach(function (r) {
+        if (inBase[r.id] || r.live === false) { return; }
+        out.push(fromRow(r));
+      });
+      return { products: out };
+    });
+  }
+
+  /* ---------- fetch bridge: app.js and ui.js get the live catalogue ---------- */
+  if (origFetch) {
+    window.fetch = function (input, init) {
+      var url = (typeof input === 'string') ? input : ((input && input.url) || '');
+      if (/assets\/products\.json(\?|$)/.test(url)) {
+        return mergedCatalog().then(function (j) {
+          return new Response(JSON.stringify(j), {
+            status: 200, headers: { 'Content-Type': 'application/json' }
+          });
+        }).catch(function () { return origFetch(input, init); });
+      }
+      return origFetch(input, init);
+    };
+  }
+
+  /* ---------- DOM ---------- */
+  function patchCard(card) {
+    var id = card.getAttribute('data-id');
+    var r = byId[id];
+    if (!r) { return; }
+    if (r.live === false) {
+      if (card.parentNode) { card.parentNode.removeChild(card); }
+      return;
+    }
+    card.setAttribute('data-live-done', '1');
+    var nm = card.querySelector('.name');
+    if (nm && r.name && nm.textContent !== r.name) { nm.textContent = r.name; }
+    var pr = card.querySelector('.price');
+    if (pr) {
+      var h = priceHTML(pr.innerHTML, r.price);
+      if (pr.innerHTML !== h) { pr.innerHTML = h; }
+    }
+    var img = card.querySelector('.thumb img');
+    if (img && (r.photo || (r.photos && r.photos[0]))) {
+      var src = imgSrc(r.photo || r.photos[0]);
+      if (img.getAttribute('src') !== src) {
+        img.removeAttribute('srcset');
+        img.setAttribute('src', src);
+      }
+    }
+    var btn = card.querySelector('[data-add]');
+    if (btn) {
+      if (r.name) { btn.setAttribute('data-name', r.name); }
+      if (r.price != null) {
+        btn.setAttribute('data-price', r.price);
+        btn.setAttribute('data-pricetext', r.price + ' جنيه');
+      }
+      if (r.photo || (r.photos && r.photos[0])) {
+        btn.setAttribute('data-photo', imgSrc(r.photo || r.photos[0]));
+      }
+    }
+  }
+
+  function patchGrids() {
+    var cards = document.querySelectorAll('.card[data-id]');
+    for (var i = 0; i < cards.length; i++) { patchCard(cards[i]); }
+  }
+
+  function syncPhotos(r, pid) {
+    var slider = document.getElementById('pslider');
+    if (!slider) { return; }
+    var slides = slider.querySelectorAll('img.photo');
+    var want = r.photos.map(imgSrc);
+    var cur = [];
+    for (var i = 0; i < slides.length; i++) { cur.push(slides[i].getAttribute('src')); }
+    if (cur.join('|') === want.join('|')) { return; }
+
+    var chips = document.querySelectorAll('.colourpick .cchip');
+    var dots = document.querySelectorAll('.pdots .pdot');
+    if (slides.length === want.length) {
+      /* same number of photos: swap in place so the existing slider keeps working */
+      for (var k = 0; k < slides.length; k++) { slides[k].setAttribute('src', want[k]); }
+      for (var c = 0; c < chips.length; c++) {
+        if (want[c]) { chips[c].setAttribute('data-photo', want[c]); }
+      }
+      var adders = document.querySelectorAll('[data-add="' + pid + '"]');
+      for (var a = 0; a < adders.length; a++) { adders[a].setAttribute('data-photo', want[0]); }
+      return;
+    }
+
+    /* different number of photos: rebuild the gallery, drop the colour chips */
+    var name = r.name || '';
+    slider.innerHTML = want.map(function (s) {
+      return '<figure class="pslide"><img class="photo" src="' + s + '" alt="' + esc(name) + '" data-zoom></figure>';
+    }).join('');
+    if (dots.length) {
+      var dotsWrap = dots[0].parentNode;
+      dotsWrap.innerHTML = want.map(function (_, n) {
+        return '<button class="pdot' + (n === 0 ? ' is-on' : '') + '" type="button" aria-label="صورة ' + (n + 1) + '"></button>';
+      }).join('');
+      dotsWrap.onclick = function (ev) {
+        var b = ev.target.closest ? ev.target.closest('.pdot') : null;
+        if (!b) { return; }
+        var all = dotsWrap.querySelectorAll('.pdot');
+        for (var n = 0; n < all.length; n++) {
+          if (all[n] === b && slider.children[n]) {
+            slider.children[n].scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+          }
+        }
+      };
+    }
+    var pick = document.querySelector('.colourpick');
+    if (pick) { pick.hidden = true; }
+    var add2 = document.querySelectorAll('[data-add="' + pid + '"]');
+    for (var a2 = 0; a2 < add2.length; a2++) { add2[a2].setAttribute('data-photo', want[0]); }
+  }
+
+  function patchProduct() {
+    var pid = document.body.getAttribute('data-pid');
+    if (!pid) { return; }
+    var r = byId[pid];
+    if (!r) { return; }
+    var name = r.name || '';
+
+    if (name) {
+      var h1 = document.querySelector('main h1');
+      if (h1 && h1.textContent.trim() !== name) { h1.textContent = name; }
+      if (document.title.indexOf(name) !== 0) { document.title = name + ' — ديفوري'; }
+    }
+    var pr = document.querySelector('.price');
+    if (pr) {
+      var h = priceHTML(pr.innerHTML, r.price);
+      if (pr.innerHTML !== h) { pr.innerHTML = h; }
+    }
+    var bp = document.querySelector('.barprice');
+    if (bp) {
+      var hb = priceHTML(bp.innerHTML, r.price);
+      if (bp.innerHTML !== hb) { bp.innerHTML = hb; }
+    }
+    if (r.description) {
+      var d = document.querySelector('.desc');
+      if (d && d.textContent.trim() !== r.description.trim()) { d.textContent = r.description; }
+      var meta = document.querySelector('meta[name="description"]');
+      if (meta) { meta.setAttribute('content', (name ? name + ' — ' : '') + r.description); }
+    }
+    if (r.photos && r.photos.length) { syncPhotos(r, pid); }
+
+    var adders = document.querySelectorAll('[data-add="' + pid + '"]');
+    for (var i = 0; i < adders.length; i++) {
+      if (name) { adders[i].setAttribute('data-name', name); }
+      if (r.price != null) {
+        adders[i].setAttribute('data-price', r.price);
+        adders[i].setAttribute('data-pricetext', r.price + ' جنيه');
+      }
+    }
+
+    if (r.cat) {
+      var crumb = document.querySelector('.crumb a');
+      if (crumb) {
+        var m = /c\/([a-z]+)\.html/.exec(crumb.getAttribute('href') || '');
+        if (m && m[1] !== r.cat) {
+          crumb.setAttribute('href', BASE + 'c/' + r.cat + '.html');
+          if (CATNAME[r.cat]) { crumb.textContent = CATNAME[r.cat]; }
+        }
+      }
+    }
+
+    if (r.live === false) {
+      var stock = document.querySelector('.stock');
+      if (stock) { stock.innerHTML = '<span class="dot"></span>غير متاح دلوقتي'; }
+      for (var j = 0; j < adders.length; j++) {
+        adders[j].setAttribute('disabled', 'disabled');
+        adders[j].textContent = 'غير متاح';
+        adders[j].style.opacity = '0.5';
+        adders[j].style.pointerEvents = 'none';
+      }
+    }
+  }
+
+  function apply() {
+    if (!rows || applying) { return; }
+    if (!document.body) { return; }
+    applying = true;
+    try {
+      patchGrids();
+      if (document.body.classList.contains('product')) { patchProduct(); }
+    } catch (e) {
+    } finally {
+      applying = false;
+    }
+  }
+
+  var pending = null;
+  function applySoon() {
+    if (!document.body) {
+      document.addEventListener('DOMContentLoaded', applySoon);
+      return;
+    }
+    if (pending) { return; }
+    pending = setTimeout(function () { pending = null; apply(); }, 30);
+  }
+
+  /* grids re-render on search and sort: patch the new cards as they appear */
+  function watch() {
+    if (!window.MutationObserver || !document.body) { return; }
+    var t = null;
+    var mo = new MutationObserver(function (muts) {
+      var relevant = false;
+      for (var i = 0; i < muts.length; i++) {
+        if (muts[i].addedNodes && muts[i].addedNodes.length) { relevant = true; break; }
+      }
+      if (!relevant) { return; }
+      if (t) { clearTimeout(t); }
+      t = setTimeout(function () { t = null; apply(); }, 120);
+    });
+    mo.observe(document.body, { childList: true, subtree: true });
+  }
+
+  function start() {
+    applySoon();
+    watch();
+    catalog();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', start);
+  } else {
+    start();
+  }
+})();
