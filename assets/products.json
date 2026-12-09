@@ -1,6 +1,43 @@
 {
  "products": [
   {
+   "id": "n673",
+   "name": "طقم توزيع خشب طبيعي ٧ قطع بحامل",
+   "price": 649,
+   "priceText": "649 جنيه",
+   "cat": "serve",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n673-1.jpg",
+    "n673-2.jpg",
+    "n673-3.jpg",
+    "n673-4.jpg",
+    "n673-5.jpg",
+    "n673-6.jpg"
+   ],
+   "photo": "n673-1.jpg"
+  },
+  {
+   "id": "n672",
+   "name": "طقم عشاء وفطار بورسلين ١٢ قطعة أزرق",
+   "price": 775,
+   "priceText": "775 جنيه",
+   "cat": "serve",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n672-1.jpg",
+    "n672-2.jpg",
+    "n672-3.jpg"
+   ],
+   "photo": "n672-1.jpg"
+  },
+  {
    "id": "n671",
    "name": "طقم علب ثلاجة سيليكون ٤ قطع قابلة للطي",
    "price": 390,
