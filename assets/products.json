@@ -1,6 +1,27 @@
 {
  "products": [
   {
+   "id": "n671",
+   "name": "طقم علب ثلاجة سيليكون ٤ قطع قابلة للطي",
+   "price": 390,
+   "priceText": "390 جنيه",
+   "cat": "storage",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n671-1.jpg",
+    "n671-2.jpg",
+    "n671-3.jpg",
+    "n671-4.jpg",
+    "n671-5.jpg",
+    "n671-6.jpg",
+    "n671-7.jpg"
+   ],
+   "photo": "n671-1.jpg"
+  },
+  {
    "id": "n669",
    "name": "حافظة تورتة مستطيلة تركي بغطاء",
    "price": 305,
