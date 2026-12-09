@@ -408,10 +408,65 @@
     mo.observe(document.body, { childList: true, subtree: true });
   }
 
+  /* ---------- cart: a saved line must not keep a price the panel changed ---- */
+  var CART = 'devori_cart_v1', CARTNOTE = 'devori_cart_note', CARTSYNC = 'devori_cart_sync';
+  function readCart() { try { return JSON.parse(localStorage.getItem(CART) || '[]'); } catch (e) { return []; } }
+  function writeCart(v) { try { localStorage.setItem(CART, JSON.stringify(v)); } catch (e) {} }
+  function onBuyingPage() {
+    return /\/(cart|order)\.html$/.test(location.pathname);
+  }
+  function cartNote() {
+    var raw = null;
+    try { raw = sessionStorage.getItem(CARTNOTE); sessionStorage.removeItem(CARTNOTE); } catch (e) { return; }
+    if (!raw) { return; }
+    var gone = [];
+    try { gone = JSON.parse(raw) || []; } catch (e) { return; }
+    if (!gone.length) { return; }
+    var p = document.createElement('p');
+    p.className = 'note';
+    p.setAttribute('data-cartnote', '1');
+    p.textContent = 'شيلنا من سلتك: ' + gone.join('، ') + ' — مش متاح على الموقع دلوقتي.';
+    var wrap = document.getElementById('cartwrap');
+    if (wrap && wrap.parentNode) { wrap.parentNode.insertBefore(p, wrap); }
+    else if (document.body) { document.body.insertBefore(p, document.body.firstChild); }
+  }
+  function syncCart() {
+    if (!onBuyingPage()) { return; }
+    cartNote();
+    var cart = readCart();
+    if (!cart.length) { return; }
+    var tries = 0;
+    try { tries = +(sessionStorage.getItem(CARTSYNC) || 0); } catch (e) {}
+    if (tries > 2) { return; }
+    catalog().then(function (list) {
+      if (!list) { return; }
+      var live = {};
+      list.forEach(function (r) { if (r.live !== false) { live[r.id] = r; } });
+      var changed = false, gone = [], next = [];
+      cart.forEach(function (it) {
+        var r = live[it.id];
+        if (!r) { changed = true; gone.push(it.name || it.id); return; }
+        if (Number(r.price) !== Number(it.price)) {
+          it.price = Number(r.price);
+          it.priceText = r.price + ' جنيه';
+          changed = true;
+        }
+        if (r.name && r.name !== it.name) { it.name = r.name; changed = true; }
+        next.push(it);
+      });
+      try { sessionStorage.setItem(CARTSYNC, changed ? String(tries + 1) : '0'); } catch (e) {}
+      if (!changed) { return; }
+      writeCart(next);
+      try { sessionStorage.setItem(CARTNOTE, JSON.stringify(gone)); } catch (e) {}
+      location.reload();
+    }).catch(function () {});
+  }
+
   function start() {
     applySoon();
     watch();
     catalog();
+    syncCart();
   }
 
   if (document.readyState === 'loading') {
