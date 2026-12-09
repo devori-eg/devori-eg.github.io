@@ -1,6 +1,43 @@
 {
  "products": [
   {
+   "id": "n669",
+   "name": "حافظة تورتة مستطيلة تركي بغطاء",
+   "price": 305,
+   "priceText": "305 جنيه",
+   "cat": "serve",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n669-1.jpg",
+    "n669-2.jpg",
+    "n669-3.jpg",
+    "n669-4.jpg",
+    "n669-5.jpg",
+    "n669-6.jpg"
+   ],
+   "photo": "n669-1.jpg"
+  },
+  {
+   "id": "n668",
+   "name": "حافظة تورتة مربعة تركي ٣٥×٣٥ بغطاء",
+   "price": 295,
+   "priceText": "295 جنيه",
+   "cat": "serve",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n668-1.jpg",
+    "n668-2.jpg",
+    "n668-3.jpg"
+   ],
+   "photo": "n668-1.jpg"
+  },
+  {
    "id": "n667",
    "name": "منشر غسيل عملاق ٣ دور بعجل",
    "price": 570,
