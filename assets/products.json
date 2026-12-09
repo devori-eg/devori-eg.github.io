@@ -1,6 +1,25 @@
 {
  "products": [
   {
+   "id": "n667",
+   "name": "منشر غسيل عملاق ٣ دور بعجل",
+   "price": 570,
+   "priceText": "570 جنيه",
+   "cat": "storage",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n667-1.jpg",
+    "n667-2.jpg",
+    "n667-3.jpg",
+    "n667-4.jpg",
+    "n667-5.jpg"
+   ],
+   "photo": "n667-1.jpg"
+  },
+  {
    "id": "n666",
    "name": "ديسبنر عصير ثلاثي 3 حنفية 6 لتر بحامل خشب",
    "price": 925,
