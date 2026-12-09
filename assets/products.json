@@ -1,6 +1,25 @@
 {
  "products": [
   {
+   "id": "n677",
+   "name": "قطاعة ومشكل أقراص البرجر",
+   "price": 499,
+   "priceText": "499 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n677-1.jpg",
+    "n677-2.jpg",
+    "n677-3.jpg",
+    "n677-4.jpg",
+    "n677-5.jpg"
+   ],
+   "photo": "n677-1.jpg"
+  },
+  {
    "id": "n674",
    "name": "ترمس الحرم ٢.٣ لتر مع ٦ أكواب",
    "price": 500,
