@@ -99,6 +99,7 @@
     <div class="brand">ديفوري<small>لوحة الإدارة</small></div>
     <div class="grow"></div>
     <button class="btn ghost" id="cats" type="button">الأقسام</button>
+    <button class="btn ghost" id="home" type="button">الرئيسية</button>
     <button class="btn ghost" id="newprod" type="button">+ منتج</button>
     <button class="btn ghost" id="logout" type="button">خروج</button>
   </div>
@@ -157,6 +158,46 @@
     <button class="btn" id="nc_add" type="button">أضف القسم</button>
     <p class="hint">القسم الجديد يظهر في القائمة على طول. عشان يبقى ليه صفحة وصور في الرئيسية، لازم يبقى فيه منتجات فيه، وده الخطوة اللي بعد كده.</p>
   </div>
+</div>
+
+<!-- home banner and fixed text -->
+<div class="wrap" id="homeview" hidden>
+  <div class="backrow">
+    <button class="back" id="homeback" type="button" aria-label="رجوع">›</button>
+    <h2>الصفحة الرئيسية</h2>
+  </div>
+  <div class="card">
+    <p style="margin:0 0 12px;font-weight:600">البانر اللي فوق</p>
+    <div class="thumbs" id="hb_thumbs"></div>
+    <label class="filebtn" for="hb_file">+ غيّر صورة البانر
+      <input id="hb_file" type="file" accept="image/*">
+    </label>
+    <div class="field" style="margin-top:14px">
+      <label for="hb_code">المنتج اللي يفتح من الصورة (كود المنتج)</label>
+      <input id="hb_code" type="text" dir="ltr" placeholder="n505" autocomplete="off">
+      <p class="hint">سيبها فاضية لو عايز الصورة تفتح صفحة المنتجات.</p>
+    </div>
+    <div class="field">
+      <label for="hb_title">العنوان الكبير</label>
+      <input id="hb_title" type="text">
+    </div>
+    <div class="field">
+      <label for="hb_lede">الجملة اللي تحته</label>
+      <textarea id="hb_lede" rows="2"></textarea>
+    </div>
+    <div class="field" style="margin-bottom:0">
+      <label for="hb_cta">نص الزرار</label>
+      <input id="hb_cta" type="text">
+    </div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <p style="margin:0 0 12px;font-weight:600">النص الثابت في الفوتر</p>
+    <div class="field" style="margin-bottom:0">
+      <label for="tx_about">«مين إحنا»</label>
+      <textarea id="tx_about" rows="3"></textarea>
+    </div>
+  </div>
+  <button class="btn" id="home_save" type="button" style="margin-top:14px">حفظ</button>
 </div>
 
 <!-- editor -->
@@ -825,6 +866,79 @@
     }).then(function (r) { if (!r.ok) { throw new Error('post ' + r.status); } })
       .then(function () { $('nc_name').value = ''; $('nc_tag').value = ''; toast('اتضاف القسم.'); loadCats(); })
       .catch(function () { toast('مش عارف أضيف.'); })
+      .then(function () { b.disabled = false; });
+  });
+
+  /* ---------- home banner and fixed text ---------- */
+  var home = { hero: {}, text: {} };
+  function openHome() {
+    $('listview').hidden = true;
+    $('homeview').hidden = false;
+    window.scrollTo(0, 0);
+    loadHome();
+  }
+  function closeHome() { $('homeview').hidden = true; $('listview').hidden = false; }
+  $('home').addEventListener('click', openHome);
+  $('homeback').addEventListener('click', closeHome);
+  function renderHeroThumb() {
+    var img = home.hero.img || '';
+    $('hb_thumbs').innerHTML = img
+      ? '<div class="thumb" style="width:120px"><img src="' + (/^https?:/.test(img) ? img : img) + '" alt="" style="width:120px;height:120px" loading="lazy"></div>'
+      : '';
+  }
+  function loadHome() {
+    api('/rest/v1/site?select=key,value')
+      .then(function (r) { return r.json(); })
+      .then(function (rows) {
+        home = { hero: {}, text: {} };
+        (rows || []).forEach(function (row) {
+          if (row.key === 'hero' && row.value) { home.hero = row.value; }
+          if (row.key === 'text' && row.value) { home.text = row.value; }
+        });
+        $('hb_code').value = home.hero.code || '';
+        $('hb_title').value = home.hero.title || '';
+        $('hb_lede').value = home.hero.lede || '';
+        $('hb_cta').value = home.hero.cta || '';
+        $('tx_about').value = home.text.about || '';
+        renderHeroThumb();
+      })
+      .catch(function () { toast('مش عارف أجيب بيانات الصفحة.'); });
+  }
+  $('hb_file').addEventListener('change', function () {
+    var f = this.files && this.files[0];
+    if (!f) { return; }
+    var el = $('hb_file');
+    toast('برفع الصورة...');
+    shrink(f).then(function (res) {
+      if (!res) { throw new Error('img'); }
+      return uploadOne(res.blob, 'hero');
+    }).then(function (url) {
+      home.hero.img = url;
+      renderHeroThumb();
+      toast('الصورة اتجهزت. دوس حفظ.');
+    }).catch(function () { toast('مش عارف أرفع الصورة.'); })
+      .then(function () { el.value = ''; });
+  });
+  function saveSite(key, value) {
+    return api('/rest/v1/site', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Prefer: 'resolution=merge-duplicates,return=minimal' },
+      body: JSON.stringify([{ key: key, value: value, updated_by: (session() || {}).email || '' }])
+    }).then(function (r) { if (!r.ok) { throw new Error('save ' + r.status); } });
+  }
+  $('home_save').addEventListener('click', function () {
+    var b = $('home_save'); b.disabled = true;
+    var hero = {
+      code: $('hb_code').value.trim(),
+      title: $('hb_title').value.trim(),
+      lede: $('hb_lede').value.trim(),
+      cta: $('hb_cta').value.trim(),
+      img: home.hero.img || ''
+    };
+    var text = { about: $('tx_about').value.trim() };
+    Promise.all([saveSite('hero', hero), saveSite('text', text)])
+      .then(function () { toast('اتحفظ على الموقع.'); home.hero = hero; home.text = text; })
+      .catch(function () { toast('مش عارف أحفظ.'); })
       .then(function () { b.disabled = false; });
   });
 
