@@ -326,13 +326,18 @@
     if (bar) { bar.hidden = true; }
   }
 
-  var pid = id();
-  if (!pid) { missing(); return; }
-  fetch('assets/products.json').then(function (r) { return r.json(); }).then(function (j) {
-    var p = (j.products || []).filter(function (x) { return x.id === pid; })[0];
-    if (!p) { missing(); return; }
-    paint(p);
-  }).catch(function () { missing(); });
+  function start() {
+    var pid = id();
+    if (!pid) { missing(); return; }
+    fetch('assets/products.json').then(function (r) { return r.json(); }).then(function (j) {
+      var p = (j.products || []).filter(function (x) { return x.id === pid; })[0];
+      if (!p) { missing(); return; }
+      paint(p);
+    }).catch(function () { missing(); });
+  }
+  /* wait for the deferred scripts: live.js has to be in place before we read
+     the catalogue, otherwise a product added in the panel looks missing */
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', start); } else { start(); }
 })();
 </script>
 
