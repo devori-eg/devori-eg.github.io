@@ -1,6 +1,178 @@
 {
  "products": [
   {
+   "id": "n663",
+   "name": "طقم مج قهوة بورسلين 6 قطع",
+   "price": 385,
+   "priceText": "385 جنيه",
+   "cat": "cups",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n663-1.jpg",
+    "n663-2.jpg",
+    "n663-3.jpg",
+    "n663-4.jpg"
+   ],
+   "photo": "n663-1.jpg"
+  },
+  {
+   "id": "n662",
+   "name": "طاسة بورسلين 18 سم بيد",
+   "price": 135,
+   "priceText": "135 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n662-1.jpg",
+    "n662-2.jpg",
+    "n662-3.jpg",
+    "n662-4.jpg"
+   ],
+   "photo": "n662-1.jpg"
+  },
+  {
+   "id": "n579",
+   "name": "اورجانيزر خزانة 3 درج / 4 درج",
+   "price": 820,
+   "priceText": "820 جنيه",
+   "cat": "storage",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n579-1.jpg",
+    "n579-2.jpg"
+   ],
+   "photo": "n579-1.jpg"
+  },
+  {
+   "id": "n499",
+   "name": "بخاخة مكواة 4 ألوان",
+   "price": 90,
+   "priceText": "90 جنيه",
+   "cat": "other",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n499-1.jpg",
+    "n499-2.jpg",
+    "n499-3.jpg",
+    "n499-4.jpg",
+    "n499-5.jpg"
+   ],
+   "photo": "n499-1.jpg"
+  },
+  {
+   "id": "n316",
+   "name": "ماكينة فيشار كهربائية 1200 وات",
+   "price": 395,
+   "priceText": "395 جنيه",
+   "cat": "other",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n316-1.jpg",
+    "n316-2.jpg"
+   ],
+   "photo": "n316-1.jpg"
+  },
+  {
+   "id": "n303",
+   "name": "توستر FLANEK ريترو 2 شريحة",
+   "price": 1400,
+   "priceText": "1400 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n303-1.jpg",
+    "n303-2.jpg",
+    "n303-3.jpg"
+   ],
+   "photo": "n303-1.jpg"
+  },
+  {
+   "id": "n279",
+   "name": "مناديل تنظيف الأرضيات 10 قطع 40×60 ليمون",
+   "price": 115,
+   "priceText": "115 جنيه",
+   "cat": "clean",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n279-1.jpg",
+    "n279-2.jpg",
+    "n279-3.jpg"
+   ],
+   "photo": "n279-1.jpg"
+  },
+  {
+   "id": "n230",
+   "name": "رف مايكروويف 55×35×35",
+   "price": 330,
+   "priceText": "330 جنيه",
+   "cat": "storage",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n230-1.jpg",
+    "n230-2.jpg",
+    "n230-3.jpg"
+   ],
+   "photo": "n230-1.jpg"
+  },
+  {
+   "id": "n212",
+   "name": "كرسي ديكور استايل تركي / بلانشة تقطيع",
+   "price": 320,
+   "priceText": "320 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n212-1.jpg",
+    "n212-2.jpg",
+    "n212-3.jpg",
+    "n212-4.jpg"
+   ],
+   "photo": "n212-1.jpg"
+  },
+  {
+   "id": "n120",
+   "name": "ماكينة تقشير ثوم وعنب",
+   "price": 320,
+   "priceText": "320 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n120-1.jpg",
+    "n120-2.jpg"
+   ],
+   "photo": "n120-1.jpg"
+  },
+  {
    "id": "m189",
    "name": "جردل موب بعجل مع 2 غيار مساحة",
    "price": 870,
