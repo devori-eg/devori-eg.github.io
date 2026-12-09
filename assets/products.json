@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": "m151",
+   "name": "طقم بولات زجاج كناري ساده 3 قطع",
+   "price": 260,
+   "priceText": "260 جنيه",
+   "cat": "serve",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m151-1.jpg",
+    "m151-2.jpg"
+   ],
+   "photo": "m151-1.jpg"
+  },
+  {
+   "id": "m150",
+   "name": "طقم علب ثلاجة بورسلين 3 قطع كريز",
+   "price": 320,
+   "priceText": "320 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m150-1.jpg",
+    "m150-2.jpg"
+   ],
+   "photo": "m150-1.jpg"
+  },
+  {
+   "id": "m149",
+   "name": "طبق فاكهة معدن مجلفن بيد بامبو",
+   "price": 295,
+   "priceText": "295 جنيه",
+   "cat": "serve",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m149-1.jpg",
+    "m149-2.jpg"
+   ],
+   "photo": "m149-1.jpg"
+  },
+  {
    "id": "m148",
    "name": "راديو GOLOEN أصلي 5 باند",
    "price": 375,
