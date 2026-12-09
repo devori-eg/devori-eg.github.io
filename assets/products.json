@@ -1,6 +1,23 @@
 {
  "products": [
   {
+   "id": "n674",
+   "name": "ترمس الحرم ٢.٣ لتر مع ٦ أكواب",
+   "price": 500,
+   "priceText": "500 جنيه",
+   "cat": "serve",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n674-1.jpg",
+    "n674-2.jpg",
+    "n674-3.jpg"
+   ],
+   "photo": "n674-1.jpg"
+  },
+  {
    "id": "n673",
    "name": "طقم توزيع خشب طبيعي ٧ قطع بحامل",
    "price": 649,
