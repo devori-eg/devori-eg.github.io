@@ -517,6 +517,13 @@
         $('f_name').value = p.name || '';
         $('f_price').value = p.price == null ? '' : p.price;
         $('f_cat').value = p.cat || 'other';
+        if ($('f_cat').value !== (p.cat || 'other') && p.cat) {
+          var opt = document.createElement('option');
+          opt.value = p.cat;
+          opt.textContent = p.cat;
+          $('f_cat').appendChild(opt);
+          $('f_cat').value = p.cat;
+        }
         $('f_desc').value = p.description || '';
         $('f_live').checked = p.live !== false;
         $('f_old').value = (p.specs && p.specs.old_price) ? p.specs.old_price : '';
@@ -803,7 +810,17 @@
       .then(function (list) { cats = list || []; renderCats(); })
       .catch(function () { toast('مش عارف أجيب الأقسام.'); });
   }
+  function fillCatSelect() {
+    var sel = $('f_cat');
+    if (!sel || !cats.length) { return; }
+    var cur = sel.value;
+    sel.innerHTML = cats.map(function (c) {
+      return '<option value="' + escapeHtml(c.id) + '">' + escapeHtml(c.name) + (c.live === false ? ' (مخفي)' : '') + '</option>';
+    }).join('');
+    if (cur) { sel.value = cur; }
+  }
   function renderCats() {
+    fillCatSelect();
     $('catlist').innerHTML = cats.map(function (c, i) {
       return '<li class="catrow" data-id="' + c.id + '">'
         + '<div class="field" style="margin:0 0 6px"><input data-f="name" value="' + escapeHtml(c.name) + '" aria-label="اسم القسم"></div>'
@@ -947,6 +964,7 @@
     $('loginview').hidden = true;
     $('top').hidden = false;
     $('listview').hidden = false;
+    loadCats();
     loadList(false);
   }
   function boot() {
