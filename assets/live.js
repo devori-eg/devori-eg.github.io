@@ -30,10 +30,12 @@
 
   /* the struck price always comes from the page's own rule (sell ÷ 0.8), so a
      price edited in the panel never leaves a stale "before" price behind */
-  function struck(n) {
+  function struck(n, r) {
     n = +n || 0;
     if (!n) { return n; }
-    return window.dvOld ? window.dvOld(n) : Math.round(n / 0.8);
+    var o = r && r.specs ? +r.specs.old_price : 0;
+    if (o && o > n) { return o; }
+    return window.dvOld ? window.dvOld(n, r && r.id) : Math.round(n / 0.8);
   }
 
   /* ---------- helpers ---------- */
@@ -48,14 +50,14 @@
     if (isUrl(p)) { return p; }
     return BASE + 'assets/photos/' + p;
   }
-  function priceHTML(existing, price) {
+  function priceHTML(existing, price, r) {
     var p = parseInt(price, 10);
     if (isNaN(p)) { return existing; }
     var txt = p + ' جنيه';
     if (!existing) { return txt; }
     /* keep showing a struck price wherever the page shows one, on the site's rule */
     var m = /<s>([^<]*)<\/s>/.exec(existing);
-    if (m) { return '<s>' + struck(p) + ' جنيه</s> ' + txt; }
+    if (m) { return '<s>' + struck(p, r) + ' جنيه</s> ' + txt; }
     return txt;
   }
   function index() {
@@ -175,7 +177,7 @@
     if (nm && r.name && nm.textContent !== r.name) { nm.textContent = r.name; }
     var pr = card.querySelector('.price');
     if (pr) {
-      var h = priceHTML(pr.innerHTML, r.price);
+      var h = priceHTML(pr.innerHTML, r.price, r);
       if (pr.innerHTML !== h) { pr.innerHTML = h; }
     }
     var img = card.querySelector('.thumb img');
@@ -219,7 +221,7 @@
       : BASE + 'p/' + r.id + '.html';
     var ph = imgSrc(r.photo || (r.photos && r.photos[0]));
     var price = (r.price == null ? 0 : r.price);
-    var old = '<s>' + struck(price) + ' جنيه</s> ';
+    var old = '<s>' + struck(price, r) + ' جنيه</s> ';
     return '<li class="card" data-id="' + r.id + '" data-live-new="1">'
       + (r.is_new ? '<span class="newtag">جديد</span>' : '')
       + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(r.name) + '" loading="lazy" decoding="async"></span>'
@@ -320,12 +322,12 @@
     }
     var pr = document.querySelector('.price');
     if (pr) {
-      var h = priceHTML(pr.innerHTML, r.price);
+      var h = priceHTML(pr.innerHTML, r.price, r);
       if (pr.innerHTML !== h) { pr.innerHTML = h; }
     }
     var bp = document.querySelector('.barprice');
     if (bp) {
-      var hb = priceHTML(bp.innerHTML, r.price);
+      var hb = priceHTML(bp.innerHTML, r.price, r);
       if (bp.innerHTML !== hb) { bp.innerHTML = hb; }
     }
     if (r.description) {
