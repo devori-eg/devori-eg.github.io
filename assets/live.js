@@ -477,3 +477,84 @@
     start();
   }
 })();
+
+/* ---------- categories: names, order and hidden, from the panel ---------- */
+(function () {
+  var CAT_API = 'https://fhxkxqmuhucsmydbicsn.supabase.co';
+  var CAT_KEY = 'sb_publishable_U168ErbWs0fp0SvNoAPR3A_6TCQqtOL';
+  var CAT_CACHE = 'devori_cats_v1';
+  var cats = null;
+
+  function catRead() {
+    try { var c = JSON.parse(localStorage.getItem(CAT_CACHE) || 'null'); return (c && c.length) ? c : null; } catch (e) { return null; }
+  }
+  function catSave(l) { try { localStorage.setItem(CAT_CACHE, JSON.stringify(l)); } catch (e) {} }
+  function catId(href) { var m = /(?:^|\/)c\/([A-Za-z0-9_-]+)\.html/.exec(href || ''); return m ? m[1] : ''; }
+  function firstText(el, val) {
+    for (var n = el.firstChild; n; n = n.nextSibling) {
+      if (n.nodeType === 3 && /\S/.test(n.textContent)) { n.textContent = val; return true; }
+    }
+    return false;
+  }
+  function catApply() {
+    if (!cats || !cats.length) { return; }
+    var name = {}, live = {}, tag = {};
+    for (var i = 0; i < cats.length; i++) {
+      name[cats[i].id] = cats[i].name;
+      live[cats[i].id] = cats[i].live !== false;
+      tag[cats[i].id] = cats[i].tagline || '';
+    }
+    window.__dvCatName = function (id) { return name[id] || ''; };
+
+    var links = document.querySelectorAll('.menulist a, .chip, .footcats a');
+    for (var j = 0; j < links.length; j++) {
+      var a = links[j], id = catId(a.getAttribute('href'));
+      if (!id || name[id] === undefined) { continue; }
+      if (live[id] === false) { if (a.parentNode) { a.parentNode.removeChild(a); } continue; }
+      var sp = a.querySelector('span'), b = a.querySelector('b');
+      if (a.classList.contains('chip') && sp && !b) {
+        firstText(a, name[id] + ' ');
+      } else if (sp) {
+        firstText(sp, name[id]);
+      } else {
+        a.textContent = name[id];
+      }
+    }
+
+    var ul = document.querySelector('.cattiles');
+    if (!ul) { return; }
+    var lis = [].slice.call(ul.children), map = {};
+    for (var k = 0; k < lis.length; k++) {
+      var la = lis[k].querySelector('a'), lid = catId(la && la.getAttribute('href'));
+      if (lid) { map[lid] = lis[k]; }
+    }
+    for (var m = 0; m < cats.length; m++) {
+      if (map[cats[m].id]) { ul.appendChild(map[cats[m].id]); }
+    }
+    for (var q = 0; q < lis.length; q++) {
+      var li = lis[q], a2 = li.querySelector('a'), cid = catId(a2 && a2.getAttribute('href'));
+      if (!cid || name[cid] === undefined) { continue; }
+      if (live[cid] === false) { if (li.parentNode) { li.parentNode.removeChild(li); } continue; }
+      var span = li.querySelector('span');
+      if (span) { firstText(span, name[cid]); }
+      var d = li.querySelector('em.d');
+      if (d && tag[cid]) { d.textContent = tag[cid]; }
+      var img = li.querySelector('img');
+      if (img) { img.alt = name[cid]; }
+    }
+  }
+  function catLoad() {
+    var cached = catRead();
+    if (cached) { cats = cached; catApply(); }
+    if (!window.fetch) { return; }
+    window.fetch(CAT_API + '/rest/v1/categories?select=id,name,tagline,image,sort,live&order=sort.asc', { headers: { apikey: CAT_KEY, Accept: 'application/json' } })
+      .then(function (r) { if (!r.ok) { throw new Error('http ' + r.status); } return r.json(); })
+      .then(function (l) { if (!l || !l.length) { return; } cats = l; catSave(l); catApply(); })
+      .catch(function () {});
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', catLoad);
+  } else {
+    catLoad();
+  }
+})();
