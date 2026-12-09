@@ -1,6 +1,99 @@
 {
  "products": [
   {
+   "id": "m174",
+   "name": "صينية سرفيس نحاسي بغطاء عربي 40 سم",
+   "price": 700,
+   "priceText": "700 جنيه",
+   "cat": "serve",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m174-1.jpg"
+   ],
+   "photo": "m174-1.jpg"
+  },
+  {
+   "id": "m173",
+   "name": "طقم تمرية ريزن 2 قطعة لتمر وسمبوسة",
+   "price": 775,
+   "priceText": "775 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m173-1.jpg",
+    "m173-2.jpg"
+   ],
+   "photo": "m173-1.jpg"
+  },
+  {
+   "id": "m172",
+   "name": "غسالة صغيرة محمولة بحوضين",
+   "price": 1400,
+   "priceText": "1400 جنيه",
+   "cat": "other",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m172-1.jpg",
+    "m172-2.jpg"
+   ],
+   "photo": "m172-1.jpg"
+  },
+  {
+   "id": "m171",
+   "name": "جزامة دابل بعجلات 5 أرفف",
+   "price": 525,
+   "priceText": "525 جنيه",
+   "cat": "storage",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m171-1.jpg"
+   ],
+   "photo": "m171-1.jpg"
+  },
+  {
+   "id": "m170",
+   "name": "طاولة جانبية دائرية بخوص وقاعدة حديد",
+   "price": 375,
+   "priceText": "375 جنيه",
+   "cat": "decor",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m170-1.jpg",
+    "m170-2.jpg"
+   ],
+   "photo": "m170-1.jpg"
+  },
+  {
+   "id": "m169",
+   "name": "طقم تمرية ريزن 2 قطعة بأغطية قباب",
+   "price": 875,
+   "priceText": "875 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m169-1.jpg"
+   ],
+   "photo": "m169-1.jpg"
+  },
+  {
    "id": "m168",
    "name": "طقم سجادة تنشيف ميكروفايبر 2 قطعة",
    "price": 285,
