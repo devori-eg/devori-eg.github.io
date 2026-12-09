@@ -1,6 +1,38 @@
 {
  "products": [
   {
+   "id": "n666",
+   "name": "ديسبنر عصير ثلاثي 3 حنفية 6 لتر بحامل خشب",
+   "price": 925,
+   "priceText": "925 جنيه",
+   "cat": "serve",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n666-1.jpg",
+    "n666-2.jpg",
+    "n666-3.jpg"
+   ],
+   "photo": "n666-1.jpg"
+  },
+  {
+   "id": "n665",
+   "name": "علبة مناديل أكريليك حجري بغطاء خشب",
+   "price": 225,
+   "priceText": "225 جنيه",
+   "cat": "storage",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n665-1.jpg"
+   ],
+   "photo": "n665-1.jpg"
+  },
+  {
    "id": "n663",
    "name": "طقم مج قهوة بورسلين 6 قطع",
    "price": 385,
