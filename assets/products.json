@@ -1,6 +1,84 @@
 {
  "products": [
   {
+   "id": "m189",
+   "name": "جردل موب بعجل مع 2 غيار مساحة",
+   "price": 870,
+   "priceText": "870 جنيه",
+   "cat": "clean",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m189-1.jpg",
+    "m189-2.jpg"
+   ],
+   "photo": "m189-1.jpg"
+  },
+  {
+   "id": "m188",
+   "name": "جردل شرشوبة دوار أوتوماتيك بعجل",
+   "price": 1399,
+   "priceText": "1399 جنيه",
+   "cat": "clean",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m188-1.jpg"
+   ],
+   "photo": "m188-1.jpg"
+  },
+  {
+   "id": "m187",
+   "name": "شنطة كروس رجالي بقفل و USB",
+   "price": 350,
+   "priceText": "350 جنيه",
+   "cat": "other",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m187-1.jpg",
+    "m187-2.jpg"
+   ],
+   "photo": "m187-1.jpg"
+  },
+  {
+   "id": "m186",
+   "name": "مكنسة شفط ميني 3×1 بلاور",
+   "price": 149,
+   "priceText": "149 جنيه",
+   "cat": "other",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m186-1.jpg",
+    "m186-2.jpg"
+   ],
+   "photo": "m186-1.jpg"
+  },
+  {
+   "id": "m185",
+   "name": "طقم حمام أسود بلمسات خشبية",
+   "price": 800,
+   "priceText": "800 جنيه",
+   "cat": "bath",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m185-1.jpg"
+   ],
+   "photo": "m185-1.jpg"
+  },
+  {
    "id": "m184",
    "name": "فانوس مآذن صغير",
    "price": 500,
