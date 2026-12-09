@@ -3914,9 +3914,10 @@
    "best": false,
    "specs": {},
    "photos": [
+    "n195-2.jpg",
     "n195.jpg"
    ],
-   "photo": "n195.jpg"
+   "photo": "n195-2.jpg"
   },
   {
    "id": "n196",
@@ -11530,11 +11531,11 @@
    "best": false,
    "specs": {},
    "photos": [
-    "m074.jpg",
     "m074-2.jpg",
+    "m074.jpg",
     "m074-3.jpg"
    ],
-   "photo": "m074.jpg"
+   "photo": "m074-2.jpg"
   },
   {
    "id": "m075",
@@ -12180,9 +12181,9 @@
    "best": false,
    "specs": {},
    "photos": [
-    "m120.jpg"
+    "m120-2.jpg"
    ],
-   "photo": "m120.jpg"
+   "photo": "m120-2.jpg"
   },
   {
    "id": "m121",
