@@ -1,6 +1,180 @@
 {
  "products": [
   {
+   "id": "m168",
+   "name": "طقم سجادة تنشيف ميكروفايبر 2 قطعة",
+   "price": 285,
+   "priceText": "285 جنيه",
+   "cat": "bath",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m168-1.jpg",
+    "m168-2.jpg"
+   ],
+   "photo": "m168-1.jpg"
+  },
+  {
+   "id": "m167",
+   "name": "سجادة تنشيف مع جوانتي 3 قطع",
+   "price": 265,
+   "priceText": "265 جنيه",
+   "cat": "bath",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m167-1.jpg",
+    "m167-2.jpg"
+   ],
+   "photo": "m167-1.jpg"
+  },
+  {
+   "id": "m166",
+   "name": "كيس غسيل ملابس داخلية أنديا 17×15 سم",
+   "price": 125,
+   "priceText": "125 جنيه",
+   "cat": "clean",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m166-1.jpg",
+    "m166-2.jpg"
+   ],
+   "photo": "m166-1.jpg"
+  },
+  {
+   "id": "m165",
+   "name": "ليفة شاور أشكال فاكهة",
+   "price": 130,
+   "priceText": "130 جنيه",
+   "cat": "bath",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m165-1.jpg",
+    "m165-2.jpg"
+   ],
+   "photo": "m165-1.jpg"
+  },
+  {
+   "id": "m164",
+   "name": "طقم ليفة استحمام 2 قطعة",
+   "price": 145,
+   "priceText": "145 جنيه",
+   "cat": "bath",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m164-1.jpg",
+    "m164-2.jpg"
+   ],
+   "photo": "m164-1.jpg"
+  },
+  {
+   "id": "m163",
+   "name": "مكواة بخار محمولة EIries 1500 واط",
+   "price": 900,
+   "priceText": "900 جنيه",
+   "cat": "other",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m163-1.jpg",
+    "m163-2.jpg"
+   ],
+   "photo": "m163-1.jpg"
+  },
+  {
+   "id": "m162",
+   "name": "كاتيل Eden كهربائي",
+   "price": 1400,
+   "priceText": "1400 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m162-1.jpg"
+   ],
+   "photo": "m162-1.jpg"
+  },
+  {
+   "id": "m161",
+   "name": "بادّة حوض سيليكون لتصريف الماء",
+   "price": 235,
+   "priceText": "235 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m161-1.jpg",
+    "m161-2.jpg"
+   ],
+   "photo": "m161-1.jpg"
+  },
+  {
+   "id": "m160",
+   "name": "شجرة ورد مضيئة 100 وردة LED",
+   "price": 550,
+   "priceText": "550 جنيه",
+   "cat": "decor",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m160-1.jpg"
+   ],
+   "photo": "m160-1.jpg"
+  },
+  {
+   "id": "m159",
+   "name": "شجرة حائط LED على شكل غصن",
+   "price": 400,
+   "priceText": "400 جنيه",
+   "cat": "decor",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m159-1.jpg",
+    "m159-2.jpg"
+   ],
+   "photo": "m159-1.jpg"
+  },
+  {
+   "id": "m158",
+   "name": "ستارة هلال ونجمة بإضاءة LED",
+   "price": 300,
+   "priceText": "300 جنيه",
+   "cat": "decor",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m158-1.jpg",
+    "m158-2.jpg"
+   ],
+   "photo": "m158-1.jpg"
+  },
+  {
    "id": "m157",
    "name": "طقم تسالي أكريليك 3 أطباق بقاعدة خشب",
    "price": 645,
