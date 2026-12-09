@@ -1,6 +1,7 @@
 (function () {
   var BASE = document.documentElement.getAttribute('data-base') || '';
   var grid = document.getElementById('grid');
+  var PAGECAT = document.documentElement.getAttribute('data-cat') || '';
   function boot(DATA) {
 
   function norm(v) {
@@ -96,7 +97,7 @@
     var empty = document.getElementById('empty');
     var more = document.getElementById('more');
     var chips = [].slice.call(document.querySelectorAll('.chip'));
-    var PAGE = 24, shown = PAGE, cat = 'all', order = 'new';
+    var PAGE = PAGECAT ? 100000 : 24, shown = PAGE, cat = PAGECAT || 'all', order = 'new';
     var NORM = (window.DVMatch && window.DVMatch.norm) || norm;
     var all = DATA.products.map(function (p) {
       return { p: p, hay: NORM(p.name), price: p.price, date: p.date || '' };
@@ -180,6 +181,8 @@
         if (im.complete && im.naturalWidth) im.setAttribute('data-ld', '');
         else im.addEventListener('load', function () { im.setAttribute('data-ld', ''); });
       });
+      var cntEl = document.getElementById('count');
+      if (cntEl) { cntEl.textContent = total + ' منتج'; }
       if (empty) { empty.hidden = true; }
       if (more) { more.hidden = s.length <= shown; }
       paintHearts();
@@ -248,7 +251,7 @@
     }
     var saved = null;
     try { saved = JSON.parse(sessionStorage.getItem(SKEY) || 'null'); } catch (e) {}
-    applyState(saved);
+    if (!PAGECAT) { applyState(saved); }
     paint();
     if (!jumpToHash() && saved && saved.y) { scrollBack(saved.y); }
     if (location.hash) { setTimeout(jumpToHash, 150); }
@@ -265,7 +268,7 @@
       if (!ev.persisted) { return; }
       var st = null;
       try { st = JSON.parse(sessionStorage.getItem(SKEY) || 'null'); } catch (e) {}
-      applyState(st);
+      if (!PAGECAT) { applyState(st); }
       paint();
       if (!jumpToHash() && st && st.y) { scrollBack(st.y); }
     });
