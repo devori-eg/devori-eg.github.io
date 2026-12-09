@@ -2,6 +2,7 @@
   var BASE = document.documentElement.getAttribute('data-base') || '';
   var grid = document.getElementById('grid');
   var PAGECAT = document.documentElement.getAttribute('data-cat') || '';
+  var PAGESCOPE = document.documentElement.getAttribute('data-scope') || '';
   function boot(DATA) {
 
   function norm(v) {
@@ -97,11 +98,17 @@
     var empty = document.getElementById('empty');
     var more = document.getElementById('more');
     var chips = [].slice.call(document.querySelectorAll('.chip'));
-    var PAGE = PAGECAT ? 100000 : 24, shown = PAGE, cat = PAGECAT || 'all', order = 'new';
+    var PAGE = (PAGECAT || PAGESCOPE) ? 100000 : 24, shown = PAGE, cat = PAGECAT || 'all', order = PAGESCOPE ? 'keep' : 'new';
     var NORM = (window.DVMatch && window.DVMatch.norm) || norm;
     var all = DATA.products.map(function (p) {
       return { p: p, hay: NORM(p.name), price: p.price, date: p.date || '' };
     });
+    if (PAGESCOPE === 'static' && grid) {
+      var keepIds = [].map.call(grid.querySelectorAll('.card[data-id]'), function (c) { return c.getAttribute('data-id'); });
+      var byId0 = {};
+      all.forEach(function (d) { byId0[d.p.id] = d; });
+      all = keepIds.map(function (id) { return byId0[id]; }).filter(Boolean);
+    }
     var BEST = ['n443','m049','p04','n189','n252','m091','n044','n136','n168','m102','n326','p44'];
     var recent = all.slice().sort(function (a, b) { return (b.date > a.date) ? 1 : (b.date < a.date ? -1 : 0); });
 
@@ -152,6 +159,7 @@
       return { strict: strict, near: near };
     }
     function sortList(list) {
+      if (order === 'keep') { return list; }
       if (order === 'asc') { return list.sort(function (a, b) { return a.price - b.price; }); }
       if (order === 'desc') { return list.sort(function (a, b) { return b.price - a.price; }); }
       return list.sort(function (a, b) { return (b.date > a.date) ? 1 : (b.date < a.date ? -1 : 0); });
