@@ -1,6 +1,99 @@
 {
  "products": [
   {
+   "id": "m157",
+   "name": "طقم تسالي أكريليك 3 أطباق بقاعدة خشب",
+   "price": 645,
+   "priceText": "645 جنيه",
+   "cat": "serve",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m157-1.jpg"
+   ],
+   "photo": "m157-1.jpg"
+  },
+  {
+   "id": "m156",
+   "name": "طقم تسالي أكريليك 6 أطباق بقاعدة خشب",
+   "price": 845,
+   "priceText": "845 جنيه",
+   "cat": "serve",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m156-1.jpg"
+   ],
+   "photo": "m156-1.jpg"
+  },
+  {
+   "id": "m155",
+   "name": "طقم صواني مستطيلة خشب وأكريليك بلمسات ذهبية",
+   "price": 845,
+   "priceText": "845 جنيه",
+   "cat": "serve",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m155-1.jpg",
+    "m155-2.jpg"
+   ],
+   "photo": "m155-1.jpg"
+  },
+  {
+   "id": "m154",
+   "name": "طقم صواني دائرية خشب وأكريليك بلمسات ذهبية",
+   "price": 900,
+   "priceText": "900 جنيه",
+   "cat": "serve",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m154-1.jpg",
+    "m154-2.jpg"
+   ],
+   "photo": "m154-1.jpg"
+  },
+  {
+   "id": "m153",
+   "name": "باسكت تخزين ديزني مربع كبير 50×40×48 سم",
+   "price": 349,
+   "priceText": "349 جنيه",
+   "cat": "storage",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m153-1.jpg"
+   ],
+   "photo": "m153-1.jpg"
+  },
+  {
+   "id": "m152",
+   "name": "باسكت تخزين ديزني 35×40 سم",
+   "price": 275,
+   "priceText": "275 جنيه",
+   "cat": "storage",
+   "date": "2026-12-09",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "m152-1.jpg",
+    "m152-2.jpg"
+   ],
+   "photo": "m152-1.jpg"
+  },
+  {
    "id": "m151",
    "name": "طقم بولات زجاج كناري ساده 3 قطع",
    "price": 260,
