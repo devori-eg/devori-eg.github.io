@@ -329,11 +329,25 @@
   function start() {
     var pid = id();
     if (!pid) { missing(); return; }
-    fetch('assets/products.json').then(function (r) { return r.json(); }).then(function (j) {
-      var p = (j.products || []).filter(function (x) { return x.id === pid; })[0];
-      if (!p) { missing(); return; }
+    var PROMO = window.DEVORI_PROMO || {};
+    function fromStatic() {
+      return fetch('assets/products.json').then(function (r) { return r.json(); }).then(function (j) {
+        var p = (j.products || []).filter(function (x) { return x.id === pid; })[0];
+        if (!p) { missing(); return; }
+        paint(p);
+      }).catch(function () { missing(); });
+    }
+    if (!PROMO.api || !PROMO.key) { fromStatic(); return; }
+    var sel = 'select=id,name,price,cat,photos,description,live';
+    fetch(PROMO.api + '/rest/v1/products?id=eq.' + encodeURIComponent(pid) + '&' + sel, {
+      headers: { apikey: PROMO.key, Authorization: 'Bearer ' + PROMO.key }
+    }).then(function (r) { return r.json(); }).then(function (rows) {
+      var p = (rows || [])[0];
+      if (!p) { fromStatic(); return; }
+      if (p.live === false) { missing(); return; }
+      if (!p.desc && p.description) { p.desc = p.description; }
       paint(p);
-    }).catch(function () { missing(); });
+    }).catch(function () { fromStatic(); });
   }
   /* wait for the deferred scripts: live.js has to be in place before we read
      the catalogue, otherwise a product added in the panel looks missing */
