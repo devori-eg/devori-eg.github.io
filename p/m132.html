@@ -233,3 +233,16 @@
   paint();
 })();
 </script>
+<script>
+(function(){var s=document.getElementById('pslider');if(!s){return}
+var pid=document.body.getAttribute('data-pid')||'';var dots=[].slice.call(document.querySelectorAll('.pdots .pdot'));
+var sl=[].slice.call(s.querySelectorAll('.pslide'));var photos=sl.map(function(f){var i=f.querySelector('img');return i?i.getAttribute('src'):''});
+function set(i){dots.forEach(function(d,k){d.classList.toggle('is-on',k===i)});var ph=photos[i];if(!ph){return}
+var bs=document.querySelectorAll('[data-add="'+pid+'"]');for(var j=0;j<bs.length;j++){bs[j].setAttribute('data-photo',ph)}}
+function idx(){var w=s.clientWidth||1;var i=Math.round(Math.abs(s.scrollLeft)/w);if(i<0){i=0}if(i>sl.length-1){i=sl.length-1}return i}
+var tmr=null,last=0;function paint(){var i=idx();if(i!==last){last=i;set(i)}}
+s.addEventListener('scroll',function(){if(tmr){clearTimeout(tmr)}tmr=setTimeout(paint,80)},{passive:true});
+if('onscrollend' in window){s.addEventListener('scrollend',paint,{passive:true})}
+function go(k){if(sl[k]){sl[k].scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'})}last=k;set(k)}
+dots.forEach(function(d,k){d.addEventListener('click',function(){go(k)})});})();
+</script>
