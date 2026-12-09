@@ -135,6 +135,21 @@
 <script>
 (function () {
   var FREE = 999;
+
+  /* the governorate can be picked right here, so the cart can show the real
+     shipping fee and the final total before the customer reaches the order form */
+  var FKEY = 'devori_form_v1';
+  var GOVFEE = {"القاهرة": 100, "الجيزة": 100, "الإسكندرية": 100, "القليوبية": 100, "الدقهلية": 100, "الشرقية": 100, "الغربية": 100, "المنوفية": 100, "البحيرة": 100, "كفر الشيخ": 100, "دمياط": 100, "بورسعيد": 100, "الإسماعيلية": 100, "السويس": 100, "شمال سيناء": 160, "جنوب سيناء": 160, "الفيوم": 125, "بني سويف": 125, "المنيا": 125, "أسيوط": 125, "سوهاج": 125, "قنا": 125, "الأقصر": 125, "أسوان": 125, "البحر الأحمر": 160, "الوادي الجديد": 160, "مطروح": 160};
+  var GOVLIST = ["القاهرة", "الجيزة", "الإسكندرية", "القليوبية", "الدقهلية", "الشرقية", "الغربية", "المنوفية", "البحيرة", "كفر الشيخ", "دمياط", "بورسعيد", "الإسماعيلية", "السويس", "شمال سيناء", "جنوب سيناء", "الفيوم", "بني سويف", "المنيا", "أسيوط", "سوهاج", "قنا", "الأقصر", "أسوان", "البحر الأحمر", "الوادي الجديد", "مطروح"];
+  function feeFor(g) { var f = GOVFEE[g]; return typeof f === 'number' ? f : 125; }
+  function savedGov() { try { var o = JSON.parse(localStorage.getItem(FKEY) || '{}'); return o.gov || ''; } catch (e) { return ''; } }
+  function saveGov(g) { try { var o = JSON.parse(localStorage.getItem(FKEY) || '{}'); o.gov = g; localStorage.setItem(FKEY, JSON.stringify(o)); } catch (e) {} }
+  function govNow() { var el = document.getElementById('cartgov'); return el && el.value ? el.value : savedGov(); }
+  function govOptions(sel) {
+    var h = '<option value="">اختار المحافظة</option>';
+    GOVLIST.forEach(function (g) { h += '<option value="' + g + '"' + (g === sel ? ' selected' : '') + '>' + g + '</option>'; });
+    return h;
+  }
   function money(n) { return n + ' جنيه'; }
   function promoOn() { return !!(window.DVPromo && window.DVPromo.on()); }
   function render() {
@@ -163,13 +178,25 @@
     });
     html += '</ul>';
     var off = window.DVPromo ? window.DVPromo.off(total) : 0;
-    var pay = total - off;
-    html += '<div class="totals"><span>الإجمالي</span><b>' + money(pay) + '</b></div>';
+    var gov = govNow();
+    var freeShip = total >= FREE;
+    var ship = (!freeShip && gov) ? feeFor(gov) : 0;
+    var grand = total - off + ship;
+    html += '<form class="orderform cartgov" id="cartgovform"><label>محافظتك<select id="cartgov" name="gov">' + govOptions(gov) + '</select></label></form>';
+    html += '<div class="totals"><span>إجمالي المنتجات</span><b>' + money(total) + '</b></div>';
     if (off) { html += '<p class="note">هدية ٥٠ جنيه على أول أوردر: -' + money(off) + '</p>'; }
-    if (total >= FREE) {
-      html += '<p class="note free">الشحن مجاني لأن طلبك فوق ' + money(FREE) + '.</p>';
+    if (!gov) {
+      html += '<p class="note" id="shipnote">اختار محافظتك فوق عشان يظهر الشحن بالظبط.</p>';
+    } else if (freeShip) {
+      html += '<p class="note free" id="shipnote">الشحن مجاني.</p>';
     } else {
-      html += '<p class="note">الشحن من ١٠٠ جنيه حسب المحافظة، ومجاني للطلبات فوق ' + money(FREE) + '.</p>';
+      html += '<p class="note" id="shipnote">الشحن لمحافظة ' + gov + ': ' + money(ship) + '.</p>';
+    }
+    html += '<div class="totals grand"><span>الإجمالي النهائي</span><b>' + money(grand) + '</b></div>';
+    if (freeShip) {
+      html += '<p class="note free" id="shipbar">الشحن مجاني</p>';
+    } else {
+      html += '<p class="note" id="shipbar">باقي ' + money(FREE - total) + ' وتوصلك مجاناً</p>';
     }
     html += '<form class="promo" id="cartpromo"><input name="code" type="text" autocomplete="off" placeholder="كود الهدية" aria-label="كود الهدية" value="' + (promoOn() ? 'DEVORI50' : '') + '"><input name="phone" type="tel" inputmode="tel" autocomplete="off" placeholder="رقم الموبايل" aria-label="رقم الموبايل" value="' + (window.DVPromo ? window.DVPromo.shown() : '') + '"><button type="submit">تطبيق</button></form>';
     if (promoOn()) { html += '<p class="note free">هدية ٥٠ جنيه على أول أوردر متطبقة على الرقم ' + (window.DVPromo ? window.DVPromo.shown() : '') + '.</p>'; }
@@ -182,6 +209,12 @@
     html += '<p class="note">هنكلمك نأكد الطلب والعنوان قبل الشحن. <a href="shipping.html">الشحن والاسترجاع</a></p>';
     wrap.innerHTML = html;
   }
+  document.addEventListener('change', function (ev) {
+    var el = ev.target;
+    if (!el || el.id !== 'cartgov') { return; }
+    saveGov(el.value);
+    render();
+  });
   document.addEventListener('submit', function (ev) {
     var f = ev.target;
     if (!f || f.id !== 'cartpromo') { return; }
