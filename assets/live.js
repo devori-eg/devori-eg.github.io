@@ -28,13 +28,13 @@
   var baseJson = null, basePromise = null;
   var applying = false;
 
-  /* one rule for the whole catalogue: the struck price is the sell price ÷ 0.8,
-     rounded to the nearest pound and nothing more (David, 9 Dec) */
-  window.dvOld = function (n) {
+  /* the struck price always comes from the page's own rule (sell ÷ 0.8), so a
+     price edited in the panel never leaves a stale "before" price behind */
+  function struck(n) {
     n = +n || 0;
     if (!n) { return n; }
-    return Math.round(n / 0.8);
-  };
+    return window.dvOld ? window.dvOld(n) : Math.round(n / 0.8);
+  }
 
   /* ---------- helpers ---------- */
   function esc(s) {
@@ -53,9 +53,9 @@
     if (isNaN(p)) { return existing; }
     var txt = p + ' جنيه';
     if (!existing) { return txt; }
-    /* keep showing a struck price wherever the page shows one, but on the one rule */
+    /* keep showing a struck price wherever the page shows one, on the site's rule */
     var m = /<s>([^<]*)<\/s>/.exec(existing);
-    if (m) { return '<s>' + Math.round(p / 0.8) + ' جنيه</s> ' + txt; }
+    if (m) { return '<s>' + struck(p) + ' جنيه</s> ' + txt; }
     return txt;
   }
   function index() {
@@ -219,7 +219,7 @@
       : BASE + 'p/' + r.id + '.html';
     var ph = imgSrc(r.photo || (r.photos && r.photos[0]));
     var price = (r.price == null ? 0 : r.price);
-    var old = '<s>' + Math.round(price / 0.8) + ' جنيه</s> ';
+    var old = '<s>' + struck(price) + ' جنيه</s> ';
     return '<li class="card" data-id="' + r.id + '" data-live-new="1">'
       + (r.is_new ? '<span class="newtag">جديد</span>' : '')
       + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(r.name) + '" loading="lazy" decoding="async"></span>'
