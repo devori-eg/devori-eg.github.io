@@ -40,10 +40,10 @@
 <p class="crumb"><a href="../c/kitchen.html">أدوات المطبخ</a></p>
 <h1>براد استيل صفارة ٣ لتر</h1>
 <div class="photowrap">
-<img class="photo" src="../assets/photos/whistling-kettle-3l.jpg" alt="براد استيل صفارة ٣ لتر" data-zoom>
+<div class="pslider" id="pslider"><figure class="pslide"><img class="photo" src="../assets/photos/whistling-kettle-3l.jpg" alt="براد استيل صفارة ٣ لتر - أسود منقط" data-zoom></figure><figure class="pslide"><img class="photo" src="../assets/photos/whistling-kettle-3l-steel.jpg" alt="براد استيل صفارة ٣ لتر - ستانلس بمقبض خشب" data-zoom></figure><figure class="pslide"><img class="photo" src="../assets/photos/whistling-kettle-3l-white.jpg" alt="براد استيل صفارة ٣ لتر - أبيض بمقبض خشب" data-zoom></figure></div>
 <button class="fav big" type="button" data-fav="whistling-kettle-3l" aria-label="ضيف للمفضلة">♡</button>
 </div>
-
+<div class="pdots"><button class="pdot is-on" type="button" aria-label="أسود منقط"></button><button class="pdot" type="button" aria-label="ستانلس بمقبض خشب"></button><button class="pdot" type="button" aria-label="أبيض بمقبض خشب"></button></div>
 
 <p class="price"><s>1150 جنيه</s> 949 جنيه</p>
 <p class="eta" id="eta" hidden></p>
@@ -236,7 +236,40 @@
   paint();
 })();
 </script><script>
-(function(){document.addEventListener('click',function(ev){var ch=ev.target.closest?ev.target.closest('.cchip'):null;if(!ch)return;
-var ph=ch.getAttribute('data-photo');if(!ph)return;var img=document.querySelector('.photowrap img.photo');if(img){img.src=ph;}
-var bs=document.querySelectorAll('[data-add="whistling-kettle-3l"]');for(var i=0;i<bs.length;i++){bs[i].setAttribute('data-photo',ph);}});})();
+(function(){
+  var sl=document.getElementById('pslider');
+  if(!sl){return}
+  var pid=document.body.getAttribute('data-pid')||'whistling-kettle-3l';
+  var chips=[].slice.call(document.querySelectorAll('.colourpick .cchip'));
+  var dots=[].slice.call(document.querySelectorAll('.pdots .pdot'));
+  var slides=[].slice.call(sl.querySelectorAll('.pslide'));
+  function setPhoto(i){
+    var c=chips[i]; if(!c){return}
+    var ph=c.getAttribute('data-photo'); if(!ph){return}
+    chips.forEach(function(x,k){x.classList.toggle('is-on',k===i)});
+    dots.forEach(function(d,k){d.classList.toggle('is-on',k===i)});
+    var bs=document.querySelectorAll('[data-add="'+pid+'"]');
+    for(var j=0;j<bs.length;j++){bs[j].setAttribute('data-photo',ph)}
+  }
+  function idx(){
+    var w=sl.clientWidth||1;
+    var i=Math.round(Math.abs(sl.scrollLeft)/w);
+    if(i<0){i=0} if(i>slides.length-1){i=slides.length-1}
+    return i;
+  }
+  var tmr=null, last=0;
+  function paint(){
+    var i=idx();
+    if(i!==last){last=i;setPhoto(i)}
+  }
+  sl.addEventListener('scroll',function(){ if(tmr){clearTimeout(tmr)} tmr=setTimeout(paint,80); },{passive:true});
+  if('onscrollend' in window){sl.addEventListener('scrollend',paint,{passive:true})}
+  function go(k){
+    if(slides[k]){slides[k].scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'})}
+    last=k; setPhoto(k);
+  }
+  chips.forEach(function(c,k){c.addEventListener('click',function(){go(k)})});
+  dots.forEach(function(d,k){d.addEventListener('click',function(){go(k)})});
+  setPhoto(0);
+})();
 </script>
