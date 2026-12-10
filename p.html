@@ -20,6 +20,8 @@
 <script defer src"assets/live.js?v=0ec0e865"></script>
 <script defer src"assets/app.js?v=c91884c3"></script>
 <script defer src"assets/ui.js?v=2d113db2"></script>
+<link rel="stylesheet" href="assets/product-share.css?v=3e11de33">
+<script defer src="assets/product-share.js?v=d17aaece"></script>
 </head>
 <body class="product" data-pid="">
 <div class="annbar" role="region" aria-label="العروض"><div class="annbar-marquee"><div class="annbar-run"><span class="annbar-item first" data-until="2026-12-31T23:59:59+02:00">خصم ٢٠٪ حتى نهاية العام</span><span class="annbar-item">شحن مجاني للطلبات من 999 جنيه</span><span class="annbar-item">هدية ٥٠ جنيه على أول أوردر بكود DEVORI50</span></div></div></div>
@@ -294,7 +296,7 @@
     html += '<p class="cod">الدفع عند الاستلام · الشحن من ١٠٠ جنيه حسب المحافظة · التوصيل لكل محافظات مصر · <a href="shipping.html">الشحن والاسترجاع</a></p>';
     html += '<p class="deliv onproduct">دفع عند الاستلام، والتوصيل لحد باب البيت لأي حتة في مصر.</p>';
     if (p.desc) { html += '<h2>عن المنتج</h2><p class="desc">' + esc(p.desc) + '</p>'; }
-    html += '<div class="sharewrap"><a class="share" href="https://wa.me/?text=' + encodeURIComponent('شوف ' + p.name + ' على ديفوري: ' + location.href) + '" target="_blank" rel="noopener">ابعته لحد</a></div>';
+    html += '<div class="sharewrap"><button class="share" type="button" data-product-share aria-haspopup="dialog">ابعته لحد</button></div>';
     document.getElementById('pmain').innerHTML = html;
 
     var bar = document.querySelector('.pbar');
