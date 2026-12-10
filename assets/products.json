@@ -1,6 +1,87 @@
 {
  "products": [
   {
+   "id": "n698",
+   "name": "تربو معدن 3 دور بعجلات ومقابض",
+   "price": 600,
+   "priceText": "600 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n698-1.jpg",
+    "n698-2.jpg"
+   ],
+   "photo": "n698-1.jpg"
+  },
+  {
+   "id": "n697",
+   "name": "ديسبنسر عصير زجاج عسلي 3600 مل بحامل خشب",
+   "price": 700,
+   "priceText": "700 جنيه",
+   "cat": "serve",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n697-1.jpg",
+    "n697-2.jpg"
+   ],
+   "photo": "n697-1.jpg"
+  },
+  {
+   "id": "n696",
+   "name": "هاند بلندر 300 وات بمحرك نحاس",
+   "price": 470,
+   "priceText": "470 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n696-1.jpg",
+    "n696-2.jpg",
+    "n696-3.jpg",
+    "n696-4.jpg"
+   ],
+   "photo": "n696-1.jpg"
+  },
+  {
+   "id": "n695",
+   "name": "كوب شاليموه زجاج H-O سعة 400 مل",
+   "price": 80,
+   "priceText": "80 جنيه",
+   "cat": "cups",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n695-1.jpg",
+    "n695-2.jpg"
+   ],
+   "photo": "n695-1.jpg"
+  },
+  {
+   "id": "n694",
+   "name": "مسدس مساج للجسم 4 رؤوس وشاشة رقمية",
+   "price": 645,
+   "priceText": "645 جنيه",
+   "cat": "other",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n694-1.jpg"
+   ],
+   "photo": "n694-1.jpg"
+  },
+  {
    "id": "n688",
    "name": "ستارة بيبي لايت LED 3×3 م بUSB وريموت",
    "price": 275,
