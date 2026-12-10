@@ -1,6 +1,36 @@
 {
  "products": [
   {
+   "id": "n759",
+   "name": "طبق تسالي زجاج ٣ أدوار بغطاء خشب",
+   "price": 475,
+   "priceText": "475 جنيه",
+   "cat": "serve",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n759-1.jpg"
+   ],
+   "photo": "n759-1.jpg"
+  },
+  {
+   "id": "n758",
+   "name": "مصفاة أطباق دورين ⁦٥٥‎×‎٣٣‎×‎٢٧⁩",
+   "price": 1250,
+   "priceText": "1250 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n758-1.jpg"
+   ],
+   "photo": "n758-1.jpg"
+  },
+  {
    "id": "n757",
    "name": "صينية مافن ١٢ عين",
    "price": 125,
