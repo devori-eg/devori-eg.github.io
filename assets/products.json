@@ -1,6 +1,44 @@
 {
  "products": [
   {
+   "id": "n700",
+   "name": "جردل موب فلات فلورا 3 خانات 14 لتر",
+   "price": 1230,
+   "priceText": "1230 جنيه",
+   "cat": "clean",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n700-1.jpg",
+    "n700-2.jpg",
+    "n700-3.jpg",
+    "n700-4.jpg",
+    "n700-5.jpg",
+    "n700-6.jpg"
+   ],
+   "photo": "n700-1.jpg"
+  },
+  {
+   "id": "n699",
+   "name": "معجون تنظيف بينك ستاف متعدد الاستخدامات",
+   "price": 110,
+   "priceText": "110 جنيه",
+   "cat": "clean",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n699-1.jpg",
+    "n699-2.jpg",
+    "n699-3.jpg",
+    "n699-4.jpg"
+   ],
+   "photo": "n699-1.jpg"
+  },
+  {
    "id": "n698",
    "name": "تربو معدن 3 دور بعجلات ومقابض",
    "price": 600,
