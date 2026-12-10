@@ -13,3 +13,5 @@ button[data-product-share]{font:inherit;font-size:13px;font-weight:600;cursor:po
 .share-feedback{margin:12px 0 6px;font-size:14px}
 .product-share-dialog input{width:100%;box-sizing:border-box;margin:4px 0;padding:9px;border:1px solid var(--hairline,#e6dccf);border-radius:8px;background:#fff;color:#382820}
 .share-next{margin-top:8px}
+.share-options > *{gap:7px}
+.share-icon{width:20px;height:20px;flex:0 0 20px;display:block}
