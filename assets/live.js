@@ -35,7 +35,7 @@
     if (!n) { return n; }
     var o = r && r.specs ? +r.specs.old_price : 0;
     if (o && o > n) { return o; }
-    return window.dvOld ? window.dvOld(n, r && r.id) : Math.round(n / 0.8);
+    return window.dvOld ? window.dvOld(n, r && r.id) : (function(x){var f=Math.floor(x),d=x-f;return d>0.5?f+1:(d<0.5?f:(f%2===0?f:f+1));})(n*1.25);
   }
 
   /* ---------- helpers ---------- */

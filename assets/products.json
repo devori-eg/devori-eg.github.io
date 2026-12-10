@@ -1,6 +1,115 @@
 {
  "products": [
   {
+   "id": "n683",
+   "name": "طقم دسبنسير زجاج 2×1 بلاك اند وايت HANDS & DISHES مزود بحامل خشب بامبو",
+   "price": 230,
+   "priceText": "230 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n683-1.jpg",
+    "n683-2.jpg",
+    "n683-3.jpg",
+    "n683-4.jpg",
+    "n683-5.jpg"
+   ],
+   "photo": "n683-1.jpg"
+  },
+  {
+   "id": "n682",
+   "name": "سلم فوطة خشب 3 درجات",
+   "price": 250,
+   "priceText": "250 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n682-1.jpg",
+    "n682-2.jpg",
+    "n682-3.jpg"
+   ],
+   "photo": "n682-1.jpg"
+  },
+  {
+   "id": "n681",
+   "name": "باسكت غسيل بامبو ببطانة كتان وغطاء مربع 75 لتر",
+   "price": 575,
+   "priceText": "575 جنيه",
+   "cat": "clean",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n681-1.jpg",
+    "n681-2.jpg",
+    "n681-3.jpg",
+    "n681-4.jpg",
+    "n681-5.jpg",
+    "n681-6.jpg"
+   ],
+   "photo": "n681-1.jpg"
+  },
+  {
+   "id": "n680",
+   "name": "باسكت غسيل بامبو ببطانة كتان وغطاء دائري 75 لتر",
+   "price": 550,
+   "priceText": "550 جنيه",
+   "cat": "clean",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n680-1.jpg",
+    "n680-2.jpg",
+    "n680-3.jpg"
+   ],
+   "photo": "n680-1.jpg"
+  },
+  {
+   "id": "n679",
+   "name": "علبة بقوليات أو مسحوق أكريليك 2500 مل",
+   "price": 385,
+   "priceText": "385 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n679-1.jpg",
+    "n679-2.jpg",
+    "n679-3.jpg"
+   ],
+   "photo": "n679-1.jpg"
+  },
+  {
+   "id": "n678",
+   "name": "علبة بقوليات أو مسحوق أكريليك 1700 مل",
+   "price": 330,
+   "priceText": "330 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n678-1.jpg",
+    "n678-2.jpg",
+    "n678-3.jpg",
+    "n678-4.jpg",
+    "n678-5.jpg"
+   ],
+   "photo": "n678-1.jpg"
+  },
+  {
    "id": "n677",
    "name": "قطاعة ومشكل أقراص البرجر",
    "price": 499,
