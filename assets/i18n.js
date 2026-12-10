@@ -177,12 +177,15 @@
       var ss = s.split(/(?<=[.؟!])\s+|(?<=،)\s*/), outs = [], good = false;
       if (ss.length > 1) {
         for (var k = 0; k < ss.length; k++) {
-          var one = ss[k].trim();
+          var one = ss[k].trim(), trail = '';
           if (!one) continue;
-          if (!hasAr(one)) { outs.push(one); good = true; continue; }
+          /* a split on the Arabic comma leaves the comma on the end of the piece */
+          if (/،$/.test(one)) { trail = ','; one = one.replace(/،$/, '').trim(); }
+          if (!one) continue;
+          if (!hasAr(one)) { outs.push(one + trail); good = true; continue; }
           var e = t(one, depth + 1);
           if (e == null) { good = false; break; }
-          good = true; outs.push(e);
+          good = true; outs.push(e + trail);
         }
         if (good && outs.length) return outs.join(' ');
       }
