@@ -1,6 +1,21 @@
 {
  "products": [
   {
+   "id": "n756",
+   "name": "اورجانيزر خزانة 4 درج",
+   "price": 1120,
+   "priceText": "1120 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n756-1.jpg"
+   ],
+   "photo": "n756-1.jpg"
+  },
+  {
    "id": "n755",
    "name": "ماكينة إزالة الوبر",
    "price": 240,
@@ -1298,7 +1313,7 @@
   },
   {
    "id": "n579",
-   "name": "اورجانيزر خزانة 3 درج / 4 درج",
+   "name": "اورجانيزر خزانة 3 درج",
    "price": 820,
    "priceText": "820 جنيه",
    "cat": "storage",
@@ -1307,8 +1322,7 @@
    "best": false,
    "specs": {},
    "photos": [
-    "n579-1.jpg",
-    "n579-2.jpg"
+    "n579-1.jpg"
    ],
    "photo": "n579-1.jpg"
   },
