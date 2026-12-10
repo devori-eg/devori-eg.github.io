@@ -1,6 +1,21 @@
 {
  "products": [
   {
+   "id": "n768",
+   "name": "علبة تنظيم أكريليك ٨ أقسام بغطاء",
+   "price": 299,
+   "priceText": "299 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n768-1.jpg"
+   ],
+   "photo": "n768-1.jpg"
+  },
+  {
    "id": "n767",
    "name": "علبة تسالي شفافة ٤ أقسام ٣٠ سم بمقبض دبدوب",
    "price": 340,
