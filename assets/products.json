@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": "n688",
+   "name": "ستارة بيبي لايت LED 3×3 م بUSB وريموت",
+   "price": 275,
+   "priceText": "275 جنيه",
+   "cat": "decor",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n688-1.jpg",
+    "n688-2.jpg",
+    "n688-3.jpg"
+   ],
+   "photo": "n688-1.jpg"
+  },
+  {
+   "id": "n687",
+   "name": "ستارة نور LED 210 لمبة 3×3 م",
+   "price": 345,
+   "priceText": "345 جنيه",
+   "cat": "decor",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n687-1.jpg",
+    "n687-2.jpg"
+   ],
+   "photo": "n687-1.jpg"
+  },
+  {
+   "id": "n686",
+   "name": "ستارة نور LED 300 لمبة 3×3 م",
+   "price": 450,
+   "priceText": "450 جنيه",
+   "cat": "decor",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n686-1.jpg",
+    "n686-2.jpg"
+   ],
+   "photo": "n686-1.jpg"
+  },
+  {
    "id": "n683",
    "name": "طقم دسبنسير زجاج 2×1 بلاك اند وايت HANDS & DISHES مزود بحامل خشب بامبو",
    "price": 230,
