@@ -1594,9 +1594,11 @@
    "best": false,
    "specs": {},
    "photos": [
+    "p25-1.jpg",
+    "p25-2.jpg",
     "p25.jpg"
    ],
-   "photo": "p25.jpg"
+   "photo": "p25-1.jpg"
   },
   {
    "id": "p26",
