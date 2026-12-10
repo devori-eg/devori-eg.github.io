@@ -1,6 +1,22 @@
 {
  "products": [
   {
+   "id": "n711",
+   "name": "طاجن بورسلين مدور ⁦30⁩ سم",
+   "price": 725,
+   "priceText": "725 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n711-1.jpg",
+    "n711-2.jpg"
+   ],
+   "photo": "n711-1.jpg"
+  },
+  {
    "id": "n710",
    "name": "طقم صواني خوص بيضاوي 3 قطع",
    "price": 550,
