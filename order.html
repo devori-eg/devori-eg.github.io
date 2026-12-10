@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>إتمام الطلب — ديفوري</title>
-<meta name="description" content="اكتبي بياناتك وهنسجل الأوردر، والدفع عند الاستلام أو انستا باي بخصم ٥٪.">
+<meta name="description" content="اكتبي بياناتك وهنسجل الأوردر، والدفع عند الاستلام، والخصم ٥٪ لو دفعتِ بإنستا باي.">
 <meta name="theme-color" content="#FAF6F0">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,9 +30,9 @@
 <li><a href="c/decor.html"><span>البيت والديكور</span><b>44</b></a></li>
 <li><a href="c/other.html"><span>متفرقات</span><b>76</b></a></li>
 <li><a href="index.html"><span>كل المنتجات</span><b>936</b></a></li></ul><div class="menufoot"><a href="sale.html">تخفيضات</a><a href="best.html">الأكثر مبيعًا</a><a href="new.html">وصل حديثًا</a><a href="favourites.html">المفضلة</a><a href="cart.html">السلة</a><a href="shipping.html">الشحن والاسترجاع</a><a href="find.html">ساعدينا نختار لك</a><a href="index.html#faq">أسئلة شائعة</a></div></nav></div>
-<main><div class="ostick" id="ostick" hidden><span>الإجمالي: <b id="osticktotal">0 جنيه</b></span><span class="ostick-n">الدفع عند الاستلام أو انستا باي بخصم ٥٪</span></div>
+<main><div class="ostick" id="ostick" hidden><span>الإجمالي: <b id="osticktotal">0 جنيه</b></span><span class="ostick-n">الدفع عند الاستلام، والخصم ٥٪ على إنستا باي</span></div>
 <h1>إتمام الطلب</h1>
-<p class="desc">اكتبي بياناتك وهنسجل الأوردر هنا. الدفع عند الاستلام أو انستا باي بخصم ٥٪، وهنكلمك خلال ساعة نأكد العنوان.</p>
+<p class="desc">اكتبي بياناتك وهنسجل الأوردر هنا. الدفع عند الاستلام، والخصم ٥٪ لو دفعتِ بإنستا باي. وهنكلمك خلال ساعة نأكد العنوان.</p>
 <form id="orderform" class="orderform">
 <label>الاسم<input name="name" required autocomplete="name" placeholder="اسمك زي ما تحبي نناديكي بيه"></label>
 <label>رقم الموبايل<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" pattern="[0-9 +]{10,15}"></label>
@@ -56,13 +56,13 @@
 <label class="payopt on"><input type="radio" name="pay" value="cod" checked>
 <span><b>الدفع عند الاستلام</b><small>تدفعي للمندوب لما الأوردر يوصلك.</small></span></label>
 <label class="payopt"><input type="radio" name="pay" value="instapay">
-<span><b>انستا باي — خصم ٥٪</b><small>الخصم على سعر المنتجات، وهنكلمك على واتساب بخطوات التحويل.</small></span></label>
+<span><b>انستا باي — خصم ٥٪</b><small>الخصم على سعر المنتجات لو دفعتِ بإنستا باي، وهنكلمك على واتساب بخطوات التحويل.</small></span></label>
 </div>
 <div id="ordersummary" class="ordersum"></div>
 <ul class="trust"><li><span class="ti" aria-hidden="true">₪</span><b>الدفع عند الاستلام</b></li><li><span class="ti" aria-hidden="true">⟳</span><b>توصيل لكل مصر في ١–٥ أيام</b><span class="ts">الشحن من ١٠٠ جنيه حسب المحافظة</span></li><li><span class="ti" aria-hidden="true">✆</span><b>الدعم على واتساب بيرد في دقايق</b></li></ul>
 <button class="order" type="submit" id="sendbtn">أكدي الطلب</button>
 <p class="orderrefuse"></p>
-<p class="note">الدفع عند الاستلام متاح، أو انستا باي بخصم ٥٪.</p>
+<p class="note">الدفع عند الاستلام متاح، والخصم ٥٪ لو دفعتِ بإنستا باي.</p>
 </form>
 <section id="done" hidden class="confirm">
 <h2 id="donetitle"></h2>
