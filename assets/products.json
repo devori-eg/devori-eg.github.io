@@ -1,6 +1,24 @@
 {
  "products": [
   {
+   "id": "n706",
+   "name": "حامل راوتر أبيض",
+   "price": 110,
+   "priceText": "110 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n706-1.jpg",
+    "n706-2.jpg",
+    "n706-3.jpg",
+    "n706-4.jpg"
+   ],
+   "photo": "n706-1.jpg"
+  },
+  {
    "id": "n702",
    "name": "طقم باسكت خوص بيضاوي قطعتين",
    "price": 475,
