@@ -1,6 +1,36 @@
 {
  "products": [
   {
+   "id": "n771",
+   "name": "لوح تقطيع بشكل فيونكة ٣٥ سم",
+   "price": 235,
+   "priceText": "235 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n771-1.jpg"
+   ],
+   "photo": "n771-1.jpg"
+  },
+  {
+   "id": "n770",
+   "name": "لوح تقطيع بشكل بطيخة ٣٥ سم",
+   "price": 235,
+   "priceText": "235 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n770-1.jpg"
+   ],
+   "photo": "n770-1.jpg"
+  },
+  {
    "id": "n769",
    "name": "ترابيزة مذاكرة قابلة للطي ٦٠×٤٠ سم",
    "price": 825,
