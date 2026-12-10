@@ -227,9 +227,9 @@
       + (r.is_new ? '<span class="newtag">جديد</span>' : '')
       + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(r.name) + '" loading="lazy" decoding="async"></span>'
       + '<span class="name">' + esc(r.name) + '</span><span class="price">' + old + price + ' جنيه</span></a>'
-      + '<button class="fav" type="button" data-fav="' + r.id + '" aria-label="ضيف للمفضلة">♡</button>'
+      + '<button class="fav" type="button" data-fav="' + r.id + '" aria-label="ضيفي للمفضلة">♡</button>'
       + '<button class="addbtn" type="button" data-add="' + r.id + '" data-name="' + esc(r.name) + '" data-price="' + price
-      + '" data-pricetext="' + price + ' جنيه" data-photo="' + ph + '">أضف للسلة</button></li>';
+      + '" data-pricetext="' + price + ' جنيه" data-photo="' + ph + '">أضيفي للسلة</button></li>';
   }
 
   /* category pages are prebuilt: show products added in the panel, and drop

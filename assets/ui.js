@@ -65,10 +65,10 @@
   sov.id = 'searchov';
   sov.hidden = true;
   sov.innerHTML = '<div class="sovhead">'
-    + '<input id="sovq" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="دوّر على منتج" aria-label="ابحث في المنتجات">'
+    + '<input id="sovq" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="دوّري على منتج" aria-label="ابحثي في المنتجات">'
     + '<button class="sovcancel" type="button" data-searchclose>إلغاء</button></div>'
     + '<div class="sovbody"><div id="sovseen"></div><ul class="sovres" id="sovres"></ul>'
-    + '<p class="sovempty" id="sovempty" hidden>مفيش منتج بالاسم ده. جرّب كلمة تانية.</p></div>';
+    + '<p class="sovempty" id="sovempty" hidden>مفيش منتج بالاسم ده. جرّبي كلمة تانية.</p></div>';
   document.body.appendChild(sov);
   var sovq = sov.querySelector('#sovq');
   var sovres = sov.querySelector('#sovres');
@@ -119,7 +119,7 @@
         var picks = BEST.map(function (id) { return byId[id]; }).filter(Boolean).slice(0, 4);
         html = '<li class="sovdiv" role="presentation">مفيش حاجة بالاسم ده. بس ممكن يعجبك:</li>'
              + picks.map(row).join('')
-             + '<li class="sovmore"><a href="' + BASE + 'index.html">شوف كل المنتجات</a></li>';
+             + '<li class="sovmore"><a href="' + BASE + 'index.html">شوفي كل المنتجات</a></li>';
       }
       sovres.innerHTML = html;
       sovempty.hidden = true;
@@ -162,7 +162,7 @@
   dw.innerHTML = '<div class="scrim" data-cartclose></div>'
     + '<aside class="cartpanel" role="dialog" aria-modal="true" aria-label="السلة">'
     + '<div class="menuhead"><span>السلة</span>'
-    + '<button class="iconbtn" type="button" data-cartclose aria-label="اقفل">×</button></div>'
+    + '<button class="iconbtn" type="button" data-cartclose aria-label="اقفلي">×</button></div>'
     + '<div class="cartbody" id="cartbody"></div></aside>';
   document.body.appendChild(dw);
   var cartbody = dw.querySelector('#cartbody');
@@ -180,14 +180,14 @@
       + '<span class="name">' + esc(p.name) + '</span>'
       + '<span class="price">' + (window.dvOld ? '<s>' + dvOld(p.price, p.id) + ' جنيه</s> ' : '') + esc(p.priceText) + '</span></a>'
       + '<button class="addbtn" type="button" data-add="' + p.id + '" data-name="' + esc(p.name) + '" data-price="' + p.price
-      + '" data-pricetext="' + esc(p.priceText) + '" data-photo="' + BASE + 'assets/photos/' + esc(p.photo) + '">أضف للسلة</button></li>';
+      + '" data-pricetext="' + esc(p.priceText) + '" data-photo="' + BASE + 'assets/photos/' + esc(p.photo) + '">أضيفي للسلة</button></li>';
   }
   function paintCart() {
     var t = totals();
     if (!t.items.length) {
       cartbody.innerHTML = '<p class="cempty">السلة فاضية. بس دول أكتر حاجة بتتطلب:</p>'
         + '<ul class="grid small" id="cemptypicks"></ul>'
-        + '<a class="order" href="' + BASE + 'index.html">تصفح المنتجات</a>';
+        + '<a class="order" href="' + BASE + 'index.html">تصفحي المنتجات</a>';
       products().then(function (list) {
         var by = {};
         list.forEach(function (x) { by[x.id] = x; });
@@ -235,12 +235,12 @@
       ? 'الشحن مجاني لأن طلبك فوق ' + money(FREE) + '.'
       : 'الشحن من ١٠٠ جنيه حسب المحافظة، ومجاني فوق ' + money(FREE) + '.') + '</p>';
     html += '<div id="setrow"></div>';
-    html += '<a class="order" href="' + BASE + 'order.html">كمّل الطلب — ' + money(t.total) + '</a>';
-    html += '<p class="note"><a href="' + BASE + 'cart.html">شوف السلة كاملة</a></p>';
+    html += '<a class="order" href="' + BASE + 'order.html">كمّلي الطلب — ' + money(t.total) + '</a>';
+    html += '<p class="note"><a href="' + BASE + 'cart.html">شوفي السلة كاملة</a></p>';
     html += '<div id="xsell"></div>';
     cartbody.innerHTML = html;
 
-    /* «كمّل الطقم»: one more from the same section as what is in the cart,
+    /* «كمّلي الطقم»: one more from the same section as what is in the cart,
        sitting right above the order button. Nothing is offered twice. */
     var last = t.items[t.items.length - 1];
     products().then(function (list) {
@@ -254,20 +254,20 @@
       var row = document.getElementById('setrow');
       if (row && same.length) {
         var one = same[0];
-        row.innerHTML = '<p class="setrow-h">كمّل الطقم</p><div class="setrow-b">'
+        row.innerHTML = '<p class="setrow-h">كمّلي الطقم</p><div class="setrow-b">'
           + '<a href="' + BASE + 'p/' + one.id + '.html">'
           + '<img src="' + BASE + 'assets/photos/' + esc(one.photo) + '" alt="" loading="lazy" decoding="async">'
           + '<span class="setrow-n">' + esc(one.name) + '</span>'
           + '<b class="setrow-p">' + (window.dvOld ? '<s>' + dvOld(one.price, one.id) + ' جنيه</s> ' : '') + esc(one.priceText) + '</b></a>'
           + '<button class="setrow-add" type="button" data-add="' + one.id + '" data-name="' + esc(one.name)
           + '" data-price="' + one.price + '" data-pricetext="' + esc(one.priceText)
-          + '" data-photo="' + BASE + 'assets/photos/' + esc(one.photo) + '">أضف</button></div>';
+          + '" data-photo="' + BASE + 'assets/photos/' + esc(one.photo) + '">أضيفي</button></div>';
       }
       var box = document.getElementById('xsell');
       if (!box) { return; }
       var pick = same.slice(1, 4);
       if (!pick.length) { return; }
-      box.innerHTML = '<h3 class="xselh">كمّل طلبك</h3><ul class="xsell">'
+      box.innerHTML = '<h3 class="xselh">كمّلي طلبك</h3><ul class="xsell">'
         + pick.map(function (p) {
             return '<li><a href="' + BASE + 'p/' + p.id + '.html">'
               + '<img src="' + BASE + 'assets/photos/' + esc(p.photo) + '" alt="" loading="lazy">'
@@ -294,7 +294,7 @@
     el.textContent = n;
     el.hidden = !n;
   }
-  /* every page shows «أضف للسلة», but only index and product pages carry the
+  /* every page shows «أضيفي للسلة», but only index and product pages carry the
      full cart engine. This keeps the button alive everywhere else. */
   document.addEventListener('click', function (ev) {
     var a = ev.target.closest ? ev.target.closest('[data-add]') : null;
@@ -358,9 +358,9 @@
     var phone = window.DVPromo ? window.DVPromo.normalize(phoneEl && phoneEl.value) : '';
     function fail(msg) { paintCart(); var e2 = document.getElementById('promoerr'); if (e2) { e2.textContent = msg; e2.hidden = false; } }
     if (val !== CODE) { fail('الكود مش صح.'); return; }
-    if (phone.length < 8) { fail('اكتب رقم الموبايل اللي هتستلم عليه.'); return; }
+    if (phone.length < 8) { fail('اكتبي رقم الموبايل اللي هتستلمي عليه.'); return; }
     window.DVPromo.used(phone).then(function (used) {
-      if (used) { fail('انت استخدمت الكود بتاعك قبل كده'); return; }
+      if (used) { fail('إنتِ استخدمتي الكود بتاعك قبل كده'); return; }
       window.DVPromo.apply(phone, (phoneEl && phoneEl.value) || phone);
       paintCart();
     });
@@ -430,6 +430,6 @@
     return d;
   }
   var to = ship(5);
-  el.textContent = 'اطلب دلوقتي واستلم قبل ' + arNum(to.getDate()) + ' ' + MONTHS[to.getMonth()];
+  el.textContent = 'اطلبي دلوقتي واستلم قبل ' + arNum(to.getDate()) + ' ' + MONTHS[to.getMonth()];
   el.hidden = false;
 })();

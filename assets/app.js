@@ -68,7 +68,7 @@
     var ids = favs();
     var picked = DATA.products.filter(function (p) { return ids.indexOf(p.id) !== -1; });
     if (!picked.length) {
-      favwrap.innerHTML = '<p class="empty">لسه مفيش حاجة في المفضلة. دوس على القلب في أي منتج وهتلاقيه هنا.</p>';
+      favwrap.innerHTML = '<p class="empty">لسه مفيش حاجة في المفضلة. دوسي على القلب في أي منتج وهتلاقيه هنا.</p>';
     } else {
       favwrap.innerHTML = picked.map(tileHTML).join('');
     }
@@ -83,8 +83,8 @@
       '<a class="tile" href="' + BASE + 'p/' + p.id + '.html">' +
       '<span class="thumb"><img src="' + BASE + 'assets/photos/' + p.photo + '" alt="' + p.name.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
       '<span class="name">' + p.name + '</span><span class="price">' + (window.dvOld ? '<s>' + dvOld(p.price) + ' جنيه</s> ' : '') + p.priceText + '</span></a>' +
-      '<button class="fav' + on + '" type="button" data-fav="' + p.id + '" aria-label="ضيف للمفضلة">' + (on ? '♥' : '♡') + '</button>' +
-      '<button class="addbtn" type="button" data-add="' + p.id + '" data-name="' + p.name.replace(/"/g, '&quot;') + '" data-price="' + p.price + '" data-pricetext="' + p.priceText + '" data-photo="' + BASE + 'assets/photos/' + p.photo + '">أضف للسلة</button></li>';
+      '<button class="fav' + on + '" type="button" data-fav="' + p.id + '" aria-label="ضيفي للمفضلة">' + (on ? '♥' : '♡') + '</button>' +
+      '<button class="addbtn" type="button" data-add="' + p.id + '" data-name="' + p.name.replace(/"/g, '&quot;') + '" data-price="' + p.price + '" data-pricetext="' + p.priceText + '" data-photo="' + BASE + 'assets/photos/' + p.photo + '">أضيفي للسلة</button></li>';
   }
 
   if (grid && DATA) {
@@ -181,7 +181,7 @@
         var picks = BEST.map(function (id) { return byId[id]; }).filter(Boolean).slice(0, 4);
         html = '<div class="gridhead">مفيش حاجة بالاسم ده. بس ممكن يعجبك:</div>'
              + picks.map(function (d) { return tileHTML(d.p); }).join('')
-             + '<li class="seemoreli"><a class="seemore" href="' + BASE + 'index.html">شوف كل المنتجات</a></li>';
+             + '<li class="seemoreli"><a class="seemore" href="' + BASE + 'index.html">شوفي كل المنتجات</a></li>';
       }
       grid.innerHTML = html;
       [].forEach.call(grid.querySelectorAll('.thumb img'), function (im, i) {

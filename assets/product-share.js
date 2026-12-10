@@ -51,7 +51,7 @@
     var h1 = document.querySelector('main h1');
     var title = h1 ? h1.textContent.trim() : document.title;
     var payload = {title:title, url:url.href};
-    var text = 'شوف ' + title + ' على ديفوري';
+    var text = 'شوفي ' + title + ' على ديفوري';
     var copy = control('button', 'نسخ الرابط', 'share-primary', 'copy');
     var dialog = document.createElement('dialog');
     dialog.className = 'product-share-dialog';
@@ -62,9 +62,9 @@
     var heading = control('h2', 'مشاركة المنتج');
     heading.id = 'product-share-title';
     var close = control('button', '×', 'share-close');
-    close.setAttribute('aria-label', 'اقفل المشاركة');
+    close.setAttribute('aria-label', 'اقفلي المشاركة');
     top.append(heading, close);
-    var description = control('p', 'اختار هتبعت الرابط فين.', 'share-hint');
+    var description = control('p', 'اختاري هتبعتي الرابط فين.', 'share-hint');
     var options = document.createElement('div');
     options.className = 'share-options';
     var feedback = control('p', '', 'share-feedback');
@@ -99,9 +99,9 @@
       var b = control('button', label, '', mark);
       b.addEventListener('click', async function () {
         var copied = await copyUrl();
-        next.textContent = 'افتح ' + label;
+        next.textContent = 'افتحي ' + label;
         next.href = href; next.hidden = false;
-        status(copied ? 'الرابط اتنسخ. افتح التطبيق والصقه في المحادثة.' : 'انسخ الرابط من الخانة وافتح التطبيق عشان تلصقه.');
+        status(copied ? 'الرابط اتنسخ. افتحي التطبيق والصقيه في المحادثة.' : 'انسخي الرابط من الخانة وافتحي التطبيق عشان تلصقيه.');
       });
       options.append(b);
     }
@@ -111,7 +111,7 @@
       var more = control('button', 'مشاركة بتطبيقات الجهاز', 'share-native', 'device');
       more.addEventListener('click', async function () {
         try { await navigator.share(payload); dialog.close(); }
-        catch (err) { if (err.name !== 'AbortError') status('اختار تطبيق من القائمة أو انسخ الرابط.'); }
+        catch (err) { if (err.name !== 'AbortError') status('اختاري تطبيق من القائمة أو انسخي الرابط.'); }
       });
       options.append(more);
     }
@@ -123,7 +123,7 @@
     link('البريد الإلكتروني', 'mailto:?subject=' + encode(title) + '&body=' + encode(url.href), false, 'mail');
     copy.addEventListener('click', async function () {
       next.hidden = true;
-      status(await copyUrl() ? 'اتنسخ رابط المنتج.' : 'انسخ الرابط من الخانة.');
+      status(await copyUrl() ? 'اتنسخ رابط المنتج.' : 'انسخي الرابط من الخانة.');
     });
     options.append(copy);
     dialog.append(top, description, options, feedback, input, next);
