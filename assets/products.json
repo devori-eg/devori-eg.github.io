@@ -1,6 +1,181 @@
 {
  "products": [
   {
+   "id": "n748",
+   "name": "طقم بولات عجان ستانلس دهبي ٣ قطع ⁦٢٨ و٣٠ و٣٢⁩ سم",
+   "price": 435,
+   "priceText": "435 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n748-1.jpg"
+   ],
+   "photo": "n748-1.jpg"
+  },
+  {
+   "id": "n747",
+   "name": "طقم بولات عجان ستانلس ٣ قطع ⁦٢٨ و٣٠ و٣٢⁩ سم",
+   "price": 375,
+   "priceText": "375 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n747-1.jpg"
+   ],
+   "photo": "n747-1.jpg"
+  },
+  {
+   "id": "n746",
+   "name": "حامل معالق وسكاكين ٣ في ١",
+   "price": 135,
+   "priceText": "135 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n746-1.jpg",
+    "n746-2.jpg",
+    "n746-3.jpg"
+   ],
+   "photo": "n746-1.jpg"
+  },
+  {
+   "id": "n745",
+   "name": "مسن سكاكين يدوي بثلاث فتحات",
+   "price": 275,
+   "priceText": "275 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n745-1.jpg",
+    "n745-2.jpg"
+   ],
+   "photo": "n745-1.jpg"
+  },
+  {
+   "id": "n744",
+   "name": "مقشرة خضار وفواكه بيد خشب",
+   "price": 105,
+   "priceText": "105 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n744-1.jpg",
+    "n744-2.jpg"
+   ],
+   "photo": "n744-1.jpg"
+  },
+  {
+   "id": "n743",
+   "name": "برطمان تخزين زجاج بغطاء كلبس ⁦٥٥٠⁩ مل",
+   "price": 115,
+   "priceText": "115 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n743-1.jpg",
+    "n743-2.jpg"
+   ],
+   "photo": "n743-1.jpg"
+  },
+  {
+   "id": "n742",
+   "name": "برطمان تخزين زجاج بغطاء كلبس ⁦٧٥٠⁩ مل",
+   "price": 125,
+   "priceText": "125 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n742-1.jpg",
+    "n742-2.jpg"
+   ],
+   "photo": "n742-1.jpg"
+  },
+  {
+   "id": "n741",
+   "name": "برطمان تخزين زجاج بغطاء كلبس ⁦١⁩ لتر",
+   "price": 135,
+   "priceText": "135 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n741-1.jpg",
+    "n741-2.jpg"
+   ],
+   "photo": "n741-1.jpg"
+  },
+  {
+   "id": "n740",
+   "name": "برطمان تخزين زجاج بغطاء كلبس ⁦١.٥⁩ لتر",
+   "price": 145,
+   "priceText": "145 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n740-1.jpg",
+    "n740-2.jpg"
+   ],
+   "photo": "n740-1.jpg"
+  },
+  {
+   "id": "n739",
+   "name": "برطمان تخزين زجاج بغطاء كلبس ⁦٢⁩ لتر",
+   "price": 220,
+   "priceText": "220 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n739-1.jpg",
+    "n739-2.jpg"
+   ],
+   "photo": "n739-1.jpg"
+  },
+  {
+   "id": "n738",
+   "name": "برطمان تخزين زجاج بغطاء كلبس ⁦٣⁩ لتر",
+   "price": 235,
+   "priceText": "235 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n738-1.jpg",
+    "n738-2.jpg"
+   ],
+   "photo": "n738-1.jpg"
+  },
+  {
    "id": "n737",
    "name": "طقم شموع LED ٣ قطع بالريموت",
    "price": 350,
