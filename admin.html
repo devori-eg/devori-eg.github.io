@@ -418,7 +418,7 @@
   function loadList(more) {
     if (!more) { state.offset = 0; state.rows = []; }
     var q = state.q.trim();
-    var path = '/rest/v1/products?select=id,name,price,cat,live,photo,updated_at,updated_by&order=name.asc'
+    var path = '/rest/v1/products?select=id,name,price,cat,live,photo,photos,has_page,updated_at,updated_by&order=name.asc'
       + '&limit=' + PAGE + '&offset=' + state.offset;
     if (q) {
       var t = encodeURIComponent(q.replace(/[(),*]/g, ' ').trim());
