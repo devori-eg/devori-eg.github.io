@@ -905,6 +905,8 @@ window.DVI18N_NAMES = {
 "ترابيزة جانبية بشكل فراشة": "Butterfly side table"
 };
 window.DVI18N_SENT = {
+"طقم فوط تنشيف أفوكادو، الطقم ٤ فوط مقاس 30 سم. بيستخدم بعد الحمام.": "Avocado drying towel set, four towels, 30 cm each. For use after the bath.",
+"الطقم ٤ فوط مقاس 30 سم.": "Four towels, 30 cm each.",
 "منظم حرف H بيتعدل عرضه من ٤٤ لـ ٨٠ سم، وارتفاعه ٤٢ سم وعمقه ١١ سم. الأغراض اللي على المنظم في الصور مش جزء من الطقم.": "H-shaped organizer with adjustable width from 44 to 80 cm, 42 cm tall and 11 cm deep. The items shown on it are not included.",
 "منظم حرف H بيتعدل عرضه من ٤٤ لـ ٨٠ سم، وارتفاعه ٤٢ سم وعمقه ١١ سم.": "H-shaped organizer with adjustable width from 44 to 80 cm, 42 cm tall and 11 cm deep.",
 "الأغراض اللي على المنظم في الصور مش جزء من الطقم.": "The items shown on it are not included.",
