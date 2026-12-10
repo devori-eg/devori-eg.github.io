@@ -267,6 +267,14 @@
       <p class="hint">لو قفلتها، المنتج يختفي من الموقع وصفحته تكتب «غير متاح».</p>
     </div>
     <div class="field">
+      <label>الصفحة</label>
+      <label class="switch" for="f_page">
+        <input id="f_page" type="checkbox">
+        <span>المنتج ده ليه صفحة على الموقع</span>
+      </label>
+      <p class="hint">لو المنتج ليه صفحة جاهزة (p/الكود.html) سيبها مفتوحة، وكروت القوائم هتفتح الصفحة دي. اقفلها بس لو المنتج مش ليه صفحة.</p>
+    </div>
+    <div class="field">
       <label>الصور</label>
       <div class="thumbs" id="thumbs"></div>
       <label class="filebtn" for="f_file">+ ضيف صورة
@@ -504,6 +512,7 @@
     $('f_cat').value = 'kitchen';
     $('f_desc').value = '';
     $('f_live').checked = true;
+    $('f_page').checked = false;
     $('f_meta').textContent = 'لسه متحفظش.';
     $('codefield').hidden = false;
     $('actions').hidden = true;
@@ -511,6 +520,16 @@
     showEditorShell('منتج جديد');
   }
   $('newprod').addEventListener('click', openCreate);
+  var pt=null;
+  function guessPage() {
+    var code = ($('f_code').value || '').trim().toLowerCase();
+    if (!/^[a-z0-9-]{2,40}$/.test(code)) { return; }
+    fetch('p/' + code + '.html', { method: 'HEAD' }).then(function (r) {
+      if (r.ok) { $('f_page').checked = true; }
+    }).catch(function () {});
+  }
+  $('f_code').addEventListener('input', function () { clearTimeout(pt); pt = setTimeout(guessPage, 400); });
+  $('f_code').addEventListener('blur', guessPage);
   $('gencode').addEventListener('click', function () { $('f_code').value = genCode(); });
 
   function openEditor(id) {
@@ -537,6 +556,7 @@
           $('f_cat').value = p.cat;
         }
         $('f_desc').value = p.description || '';
+        $('f_page').checked = p.has_page !== false;
         $('f_live').checked = p.live !== false;
         $('f_old').value = (p.specs && p.specs.old_price) ? p.specs.old_price : '';
         state.server = { name: p.name || '', price: p.price == null ? '' : p.price, old: (p.specs && p.specs.old_price) || '', cat: p.cat || 'other', desc: p.description || '', live: p.live !== false, photos: (p.photos || []).slice(), sizes: JSON.parse(JSON.stringify(p.photo_sizes || {})) };
@@ -679,6 +699,7 @@
       photo: state.photos[0] || null,
       photo_sizes: state.sizes,
       live: live,
+      has_page: $('f_page').checked,
       updated_by: (session() || {}).email || ''
     };
     var oldPrice = parseInt($('f_old').value, 10);
@@ -703,7 +724,6 @@
       fields.id = code;
       fields.is_new = true;
       fields.is_best = false;
-      fields.has_page = false;
       fields.sort = 100000 + Math.floor(Date.now() / 1000);
       run = api('/rest/v1/products?select=id&id=eq.' + encodeURIComponent(code))
         .then(function (r) { return r.json(); })
