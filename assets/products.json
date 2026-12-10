@@ -1,6 +1,116 @@
 {
  "products": [
   {
+   "id": "n755",
+   "name": "ماكينة إزالة الوبر",
+   "price": 240,
+   "priceText": "240 جنيه",
+   "cat": "clean",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n755-1.jpg"
+   ],
+   "photo": "n755-1.jpg"
+  },
+  {
+   "id": "n754",
+   "name": "دورق أكريلك + ٢ كوب",
+   "price": 149,
+   "priceText": "149 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n754-1.jpg",
+    "n754-2.jpg",
+    "n754-3.jpg"
+   ],
+   "photo": "n754-1.jpg"
+  },
+  {
+   "id": "n753",
+   "name": "دورق غسيل الأرز بيدين",
+   "price": 110,
+   "priceText": "110 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n753-1.jpg",
+    "n753-2.jpg"
+   ],
+   "photo": "n753-1.jpg"
+  },
+  {
+   "id": "n752",
+   "name": "باسكت بلاستيك بالغطاء ⁦٣٠×٢٥×٢٢⁩",
+   "price": 120,
+   "priceText": "120 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n752-1.jpg"
+   ],
+   "photo": "n752-1.jpg"
+  },
+  {
+   "id": "n751",
+   "name": "طقم ١٠ برطمانات زبادي زجاج ١٠٠ مل بأغطية سيليكون",
+   "price": 285,
+   "priceText": "285 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n751-1.jpg",
+    "n751-2.jpg",
+    "n751-3.jpg"
+   ],
+   "photo": "n751-1.jpg"
+  },
+  {
+   "id": "n750",
+   "name": "فرشة تواليت سيليكون بغطاء",
+   "price": 350,
+   "priceText": "350 جنيه",
+   "cat": "bath",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n750-1.jpg"
+   ],
+   "photo": "n750-1.jpg"
+  },
+  {
+   "id": "n749",
+   "name": "طقم رف ركنة دورين دبل فيس",
+   "price": 370,
+   "priceText": "370 جنيه",
+   "cat": "bath",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n749-1.jpg"
+   ],
+   "photo": "n749-1.jpg"
+  },
+  {
    "id": "n748",
    "name": "طقم بولات عجان ستانلس دهبي ٣ قطع ⁦٢٨ و٣٠ و٣٢⁩ سم",
    "price": 435,
