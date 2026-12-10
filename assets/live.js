@@ -442,17 +442,28 @@
     var tries = 0;
     try { tries = +(sessionStorage.getItem(CARTSYNC) || 0); } catch (e) {}
     if (tries > 2) { return; }
-    catalog().then(function (list) {
+    Promise.all([catalog(), base()]).then(function (res) {
+      var list = res[0], j = res[1];
       if (!list) { return; }
       var live = {};
       list.forEach(function (r) { if (r.live !== false) { live[r.id] = r; } });
+      var vmap = {};
+      (((j && j.products) || [])).forEach(function (p) {
+        if (p.variants && p.variants.length) {
+          var m = {};
+          p.variants.forEach(function (v) { m[v.size] = Number(v.price); });
+          vmap[p.id] = m;
+        }
+      });
       var changed = false, gone = [], next = [];
       cart.forEach(function (it) {
         var r = live[it.id];
         if (!r) { changed = true; gone.push(it.name || it.id); return; }
-        if (Number(r.price) !== Number(it.price)) {
-          it.price = Number(r.price);
-          it.priceText = r.price + ' جنيه';
+        var want = Number(r.price);
+        if (it.size && vmap[it.id] && vmap[it.id][it.size] != null) { want = vmap[it.id][it.size]; }
+        if (want !== Number(it.price)) {
+          it.price = want;
+          it.priceText = want + ' جنيه';
           changed = true;
         }
         if (r.name && r.name !== it.name) { it.name = r.name; changed = true; }
