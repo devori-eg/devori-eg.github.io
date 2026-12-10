@@ -1,6 +1,21 @@
 {
  "products": [
   {
+   "id": "n757",
+   "name": "صينية مافن ١٢ عين",
+   "price": 125,
+   "priceText": "125 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n757-1.jpg"
+   ],
+   "photo": "n757-1.jpg"
+  },
+  {
    "id": "n756",
    "name": "اورجانيزر خزانة 4 درج",
    "price": 1120,
