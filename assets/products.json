@@ -1,6 +1,37 @@
 {
  "products": [
   {
+   "id": "n762",
+   "name": "رف تربو مدور ٤ أدوار",
+   "price": 399,
+   "priceText": "399 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n762-1.jpg",
+    "n762-2.jpg"
+   ],
+   "photo": "n762-1.jpg"
+  },
+  {
+   "id": "n761",
+   "name": "بومبونيرة زجاج كريستال بغطاء - كبير",
+   "price": 125,
+   "priceText": "125 جنيه",
+   "cat": "serve",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n761-1.jpg"
+   ],
+   "photo": "n761-1.jpg"
+  },
+  {
    "id": "n760",
    "name": "علبة مناديل بغطاء بتشطيب خشبي ⁦٢١‎×‎٩⁩ سم",
    "price": 220,

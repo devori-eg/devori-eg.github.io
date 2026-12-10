@@ -895,7 +895,9 @@ window.DVI18N_NAMES = {
 "ترمس حراري 500 مل مع كوبين": "Thermal flask, 500 ml with two cups",
 "مرايا استاند فريم ميتال جولد": "Standing mirror with gold metal frame",
 "طقم سفنجة سمايل ٣ قطع": "3-piece smile sponge set",
-"زجاجة ترمس بالحبل 550 مل": "Flask bottle with strap, 550 ml"
+"زجاجة ترمس بالحبل 550 مل": "Flask bottle with strap, 550 ml",
+"بومبونيرة زجاج كريستال بغطاء - كبير": "Crystal glass candy jar with lid - large",
+"رف تربو مدور ٤ أدوار": "4-tier round trolley shelf"
 };
 window.DVI18N_SENT = {
 "6 مج بورسلين بورسومات مختلفة، في علبة هدية وردي.": "6 porcelain mugs with different designs, in a pink gift box.",
@@ -2247,5 +2249,7 @@ window.DVI18N_SENT = {
 "ساعدينا نختار لك — ديفوري": "Help us pick for you — Devori",
 "المنتجات اللي حطتها في المفضلة على ديفوري.": "The products you've saved to your favourites on Devori.",
 "التوصيل لباب البيت في كل محافظات مصر، الدفع عند الاستلام، وإيه اللي بيحصل لو المنتج فيه مشكلة.": "Delivery to your door anywhere in Egypt, cash on delivery, and what happens if there's a problem with the product.",
-"شروط الطلب والتوصيل والدفع عند الاستلام في ديفوري.": "Order, delivery and cash-on-delivery terms at Devori."
+"شروط الطلب والتوصيل والدفع عند الاستلام في ديفوري.": "Order, delivery and cash-on-delivery terms at Devori.",
+"زجاج كريستال بغطاء، للحلويات أو التوزيعات، والحجم كبير. السعر للحجم الكبير بس، والحجم الأصغر اللي في الصورة مش داخل معاه.": "Crystal glass with a lid, for candy or favours, in the large size. The price is for the large size only, and the smaller one in the photo is not included.",
+"أربع أدوار مدورة ومثقبة، باللون الأسود، ينفع للبلكونة أو الحمام أو المطبخ، وللفواكه والتقديم. الأغراض اللي في الصور مش داخلة معاه.": "Four round perforated tiers in black, for the balcony, bathroom or kitchen, and for fruit or serving. The items in the photos are not included."
 };
