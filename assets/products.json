@@ -1,6 +1,23 @@
 {
  "products": [
   {
+   "id": "n764",
+   "name": "صينية عشاء ميلامين ٦٠ سم",
+   "price": 325,
+   "priceText": "325 جنيه",
+   "cat": "serve",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n764-1.jpg",
+    "n764-2.jpg",
+    "n764-3.jpg"
+   ],
+   "photo": "n764-1.jpg"
+  },
+  {
    "id": "n763",
    "name": "ترابيزة جانبية بشكل فراشة",
    "price": 520,
