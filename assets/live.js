@@ -559,6 +559,75 @@
   }
 })();
 
+
+/* ---------- fixed page text from the panel: shipping, faq, returns, privacy, terms ---------- */
+(function () {
+  var KEYS = { shipping: 'page_shipping', faq: 'page_faq', returns: 'page_returns', privacy: 'page_privacy', terms: 'page_terms' };
+  var PCLS = { shipping: '', faq: '', returns: 'desc', privacy: 'desc', terms: 'desc' };
+
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function inline(s) {
+    return esc(s)
+      .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
+      .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>');
+  }
+  function render(raw, pcls) {
+    var html = '', tbl = [], ul = [], det = null, detbuf = [];
+    var pc = pcls ? ' class="' + pcls + '"' : '';
+    function push(s) { if (det !== null) { detbuf.push(s); } else { html += s; } }
+    function closeTable() { if (tbl.length) { html += '<table class="govtable">' + tbl.join('') + '</table>'; tbl = []; } }
+    function closeList() { if (ul.length) { html += '<ul>' + ul.join('') + '</ul>'; ul = []; } }
+    function closeDet() {
+      if (det !== null) {
+        html += '<details class="fq"><summary>' + inline(det) + '</summary>' + detbuf.join('') + '</details>';
+        det = null; detbuf = [];
+      }
+    }
+    function closeAll() { closeTable(); closeList(); closeDet(); }
+    var lines = String(raw).replace(/\r/g, '').split('\n');
+    for (var i = 0; i < lines.length; i++) {
+      var ln = lines[i].replace(/\s+$/, '');
+      if (!ln.replace(/\s/g, '')) { closeTable(); closeList(); continue; }
+      var c = ln.charAt(0);
+      if (c === '#' && ln.charAt(1) === '#') { closeAll(); html += '<h2>' + inline(ln.slice(2).replace(/^\s+/, '')) + '</h2>'; }
+      else if (c === '#') { closeAll(); html += '<h1>' + inline(ln.slice(1).replace(/^\s+/, '')) + '</h1>'; }
+      else if (c === '?') { closeAll(); det = ln.slice(1).replace(/^\s+/, ''); }
+      else if (c === '>') { closeTable(); closeList(); push('<p class="freenote">' + inline(ln.slice(1).replace(/^\s+/, '')) + '</p>'); }
+      else if (c === '!') {
+        closeTable(); closeList();
+        var rest = ln.slice(1).replace(/^\s+/, ''), k = rest.indexOf('|');
+        var amt = k >= 0 ? rest.slice(0, k) : rest;
+        var txt = k >= 0 ? rest.slice(k + 1).replace(/^\s+/, '') : '';
+        push('<p class="feeg"><b>' + inline(amt.replace(/\*\*/g, '')) + '</b>' + inline(txt) + '</p>');
+      }
+      else if (c === '-') { closeTable(); closeDet(); ul.push('<li>' + inline(ln.slice(1).replace(/^\s+/, '')) + '</li>'); }
+      else if (c === '|') {
+        closeList(); closeDet();
+        var cells = ln.replace(/^\|/, '').replace(/\|$/, '').split('|');
+        var cell = tbl.length ? 'td' : 'th';
+        var row = '<tr>';
+        for (var j = 0; j < cells.length; j++) { row += '<' + cell + '>' + inline(cells[j].trim()) + '</' + cell + '>'; }
+        tbl.push(row + '</tr>');
+      }
+      else { closeTable(); closeList(); push('<p' + pc + '>' + inline(ln) + '</p>'); }
+    }
+    closeAll();
+    return html;
+  }
+  function pageApply(cfg) {
+    if (!cfg) { return; }
+    var nodes = document.querySelectorAll('[data-txt]');
+    for (var i = 0; i < nodes.length; i++) {
+      var k = nodes[i].getAttribute('data-txt');
+      var raw = cfg[KEYS[k]];
+      if (typeof raw === 'string' && raw.replace(/\s/g, '')) {
+        nodes[i].innerHTML = render(raw, PCLS[k] || '');
+      }
+    }
+  }
+  window.dvPageApply = pageApply;
+})();
+
 /* ---------- home banner and fixed footer text, from the panel ---------- */
 (function () {
   var S_API = 'https://fhxkxqmuhucsmydbicsn.supabase.co';
@@ -599,6 +668,7 @@
         }
       }
     }
+    if (window.dvPageApply) { window.dvPageApply(cfg); }
   }
   function siteRead() {
     try { return JSON.parse(localStorage.getItem(S_CACHE) || 'null'); } catch (e) { return null; }
