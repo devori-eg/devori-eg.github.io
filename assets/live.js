@@ -173,10 +173,11 @@
       return;
     }
     card.setAttribute('data-live-done', '1');
+    var isRange = card.hasAttribute('data-range');
     var nm = card.querySelector('.name');
     if (nm && r.name && nm.textContent !== r.name) { nm.textContent = r.name; }
     var pr = card.querySelector('.price');
-    if (pr) {
+    if (pr && !isRange) {
       var h = priceHTML(pr.innerHTML, r.price, r);
       if (pr.innerHTML !== h) { pr.innerHTML = h; }
     }
@@ -196,7 +197,7 @@
     var btn = card.querySelector('[data-add]');
     if (btn) {
       if (r.name) { btn.setAttribute('data-name', r.name); }
-      if (r.price != null) {
+      if (r.price != null && !isRange) {
         btn.setAttribute('data-price', r.price);
         btn.setAttribute('data-pricetext', r.price + ' جنيه');
       }
@@ -314,6 +315,7 @@
     var r = byId[pid];
     if (!r) { return; }
     var name = r.name || '';
+    var hasSizes = !!document.querySelector('.sizepick');
 
     if (name) {
       var h1 = document.querySelector('main h1');
@@ -321,12 +323,12 @@
       if (document.title.indexOf(name) !== 0) { document.title = name + ' — ديفوري'; }
     }
     var pr = document.querySelector('.price');
-    if (pr) {
+    if (pr && !hasSizes) {
       var h = priceHTML(pr.innerHTML, r.price, r);
       if (pr.innerHTML !== h) { pr.innerHTML = h; }
     }
     var bp = document.querySelector('.barprice');
-    if (bp) {
+    if (bp && !hasSizes) {
       var hb = priceHTML(bp.innerHTML, r.price, r);
       if (bp.innerHTML !== hb) { bp.innerHTML = hb; }
     }
@@ -341,7 +343,7 @@
     var adders = document.querySelectorAll('[data-add="' + pid + '"]');
     for (var i = 0; i < adders.length; i++) {
       if (name) { adders[i].setAttribute('data-name', name); }
-      if (r.price != null) {
+      if (r.price != null && !hasSizes) {
         adders[i].setAttribute('data-price', r.price);
         adders[i].setAttribute('data-pricetext', r.price + ' جنيه');
       }

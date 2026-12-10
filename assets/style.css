@@ -586,3 +586,6 @@ dl.specs dd{margin:0;font-size:14px}
 .govtable td:nth-child(2),.govtable th:nth-child(2){white-space:nowrap}
 .govtable td:nth-child(3),.govtable th:nth-child(3){white-space:nowrap}
 .offtag{background:var(--accent,#8a5a3b);color:#fff;border-color:transparent}
+
+.sizepick{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.sizeline{margin:0 0 12px;font-size:13px;color:var(--muted,#8b7d6b)}
