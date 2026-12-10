@@ -1,6 +1,21 @@
 {
  "products": [
   {
+   "id": "n772",
+   "name": "طبق نجمة تقديم رمضان نقش نخيل ومباني",
+   "price": 649,
+   "priceText": "649 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n772-1.jpg"
+   ],
+   "photo": "n772-1.jpg"
+  },
+  {
    "id": "n771",
    "name": "لوح تقطيع بشكل فيونكة ٣٥ سم",
    "price": 235,
