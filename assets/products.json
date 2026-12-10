@@ -1,6 +1,106 @@
 {
  "products": [
   {
+   "id": "n717",
+   "name": "طقم معالق توابل خشب بامبو 6 قطع",
+   "price": 80,
+   "priceText": "80 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n717-1.jpg",
+    "n717-2.jpg",
+    "n717-3.jpg"
+   ],
+   "photo": "n717-1.jpg"
+  },
+  {
+   "id": "n716",
+   "name": "طاجن بورسلين بيضاوي بالغطاء ⁦25×20⁩ سم",
+   "price": 700,
+   "priceText": "700 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n716-1.jpg",
+    "n716-2.jpg",
+    "n716-3.jpg"
+   ],
+   "photo": "n716-1.jpg"
+  },
+  {
+   "id": "n715",
+   "name": "طاجن بورسلين بيضاوي بالغطاء ⁦30×23⁩ سم",
+   "price": 850,
+   "priceText": "850 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n715-1.jpg",
+    "n715-2.jpg",
+    "n715-3.jpg"
+   ],
+   "photo": "n715-1.jpg"
+  },
+  {
+   "id": "n714",
+   "name": "طاجن بورسلين بيضاوي بالغطاء ⁦35×27⁩ سم",
+   "price": 1175,
+   "priceText": "1175 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n714-1.jpg",
+    "n714-2.jpg",
+    "n714-3.jpg"
+   ],
+   "photo": "n714-1.jpg"
+  },
+  {
+   "id": "n713",
+   "name": "طاجن بورسلين مدور ⁦22⁩ سم",
+   "price": 400,
+   "priceText": "400 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n713-1.jpg",
+    "n713-2.jpg"
+   ],
+   "photo": "n713-1.jpg"
+  },
+  {
+   "id": "n712",
+   "name": "طاجن بورسلين مدور ⁦26⁩ سم",
+   "price": 600,
+   "priceText": "600 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n712-1.jpg",
+    "n712-2.jpg"
+   ],
+   "photo": "n712-1.jpg"
+  },
+  {
    "id": "n711",
    "name": "طاجن بورسلين مدور ⁦30⁩ سم",
    "price": 725,
@@ -8241,7 +8341,7 @@
   },
   {
    "id": "n446",
-   "name": "طبق تقديم بورسلين هلال",
+   "name": "طبق تقديم بورسلين هلال ٢٠ سم",
    "price": 130,
    "priceText": "130 جنيه",
    "cat": "serve",
@@ -8256,7 +8356,7 @@
   },
   {
    "id": "n447",
-   "name": "طبق تقديم بورسلين قطعتين",
+   "name": "طبق تقديم بورسلين قطعتين ٣٠ سم",
    "price": 235,
    "priceText": "235 جنيه",
    "cat": "serve",
@@ -8271,7 +8371,7 @@
   },
   {
    "id": "n448",
-   "name": "طبق تقديم بورسلين هلال قطعتين",
+   "name": "طبق تقديم بورسلين هلال قطعتين ٢٠ سم",
    "price": 140,
    "priceText": "140 جنيه",
    "cat": "serve",
