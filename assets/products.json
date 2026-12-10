@@ -1,6 +1,53 @@
 {
  "products": [
   {
+   "id": "n767",
+   "name": "علبة تسالي شفافة ٤ أقسام ٣٠ سم بمقبض دبدوب",
+   "price": 340,
+   "priceText": "340 جنيه",
+   "cat": "serve",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n767-1.jpg",
+    "n767-2.jpg"
+   ],
+   "photo": "n767-1.jpg"
+  },
+  {
+   "id": "n766",
+   "name": "طقم ٣ رفوف حائط",
+   "price": 290,
+   "priceText": "290 جنيه",
+   "cat": "decor",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n766-1.jpg",
+    "n766-2.jpg"
+   ],
+   "photo": "n766-1.jpg"
+  },
+  {
+   "id": "n765",
+   "name": "منظم حرف H بعرض قابل للتعديل ٤٤–٨٠ سم",
+   "price": 350,
+   "priceText": "350 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n765-1.jpg"
+   ],
+   "photo": "n765-1.jpg"
+  },
+  {
    "id": "n764",
    "name": "صينية عشاء ميلامين ٦٠ سم",
    "price": 325,
