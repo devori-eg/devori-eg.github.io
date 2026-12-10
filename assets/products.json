@@ -1,6 +1,56 @@
 {
  "products": [
   {
+   "id": "n737",
+   "name": "طقم شموع LED ٣ قطع بالريموت",
+   "price": 350,
+   "priceText": "350 جنيه",
+   "cat": "decor",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n737-1.jpg",
+    "n737-2.jpg",
+    "n737-3.jpg"
+   ],
+   "photo": "n737-1.jpg"
+  },
+  {
+   "id": "n735",
+   "name": "طقم برطمان مضلع زجاج كريستال ٣ قطع - شفاف",
+   "price": 450,
+   "priceText": "450 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n735-1.jpg",
+    "n735-2.jpg"
+   ],
+   "photo": "n735-1.jpg"
+  },
+  {
+   "id": "n734",
+   "name": "بلانشة تقطيع بأشكال",
+   "price": 225,
+   "priceText": "225 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n734-1.jpg",
+    "n734-2.jpg",
+    "n734-3.jpg"
+   ],
+   "photo": "n734-1.jpg"
+  },
+  {
    "id": "n733",
    "name": "طقم صواني تقديم خشب ٣ قطع",
    "price": 1150,
