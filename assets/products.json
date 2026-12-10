@@ -1,6 +1,36 @@
 {
  "products": [
   {
+   "id": "n774",
+   "name": "طقم ٦ برطمانات زبادي زجاج ١٥٠ مل بغطاء سيليكون",
+   "price": 260,
+   "priceText": "260 جنيه",
+   "cat": "storage",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n774-1.jpg"
+   ],
+   "photo": "n774-1.jpg"
+  },
+  {
+   "id": "n773",
+   "name": "طقم ٦ برطمانات زبادي زجاج ٢٠٠ مل بغطاء سيليكون",
+   "price": 280,
+   "priceText": "280 جنيه",
+   "cat": "storage",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n773-1.jpg"
+   ],
+   "photo": "n773-1.jpg"
+  },
+  {
    "id": "n772",
    "name": "طبق نجمة تقديم رمضان نقش نخيل ومباني",
    "price": 649,
