@@ -90,7 +90,7 @@
       for (var i = 0; i < list.length; i++) { if (list[i].id === id) { picked.push(list[i]); return; } }
     });
     if (!picked.length) { sovseen.innerHTML = ''; return; }
-    sovseen.innerHTML = '<h3 class="sovh">شوفته قبل كده</h3><ul class="sovrow">'
+    sovseen.innerHTML = '<h3 class="sovh">شوفتيه قبل كده</h3><ul class="sovrow">'
       + picked.map(function (p) {
           return '<li><a href="' + BASE + 'p/' + p.id + '.html">'
             + '<img src="' + BASE + 'assets/photos/' + esc(p.photo) + '" alt="" loading="lazy">'
@@ -109,7 +109,7 @@
       });
       var html = strict.slice(0, 8).map(row).join('');
       if (near.length && strict.length < 8) {
-        html += '<li class="sovdiv" role="presentation">قريب من اللي كتبته</li>';
+        html += '<li class="sovdiv" role="presentation">قريب من اللي كتبتيه</li>';
         html += near.slice(0, 8 - strict.length).map(row).join('');
       }
       if (!(strict.length + near.length)) {

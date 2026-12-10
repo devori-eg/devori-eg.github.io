@@ -170,7 +170,7 @@
       var qv = (q && q.value) || '';
       var html = s.slice(0, shown).map(function (d) { return tileHTML(d.p); }).join('');
       if (qv.trim() && n.length) {
-        html += '<div class="gridhead">قريب من اللي كتبته</div>';
+        html += '<div class="gridhead">قريب من اللي كتبتيه</div>';
         html += n.slice(0, 6).map(function (d) { return tileHTML(d.p); }).join('');
       }
       var total = s.length + n.length;

@@ -12,8 +12,8 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css?v=c8fd476c">
 <script defer src="assets/live.js?v=9c08704a"></script>
-<script defer src="assets/app.js?v=4197bd2c"></script>
-<script defer src="assets/ui.js?v=1f63ba87"></script>
+<script defer src="assets/app.js?v=15ea0318"></script>
+<script defer src="assets/ui.js?v=674a9b0c"></script>
 </head>
 <body class="product"><div class="annbar" role="region" aria-label="العروض"><div class="annbar-marquee"><div class="annbar-run"><span class="annbar-item first" data-until="2026-12-31T23:59:59+02:00">خصم ٢٠٪ حتى نهاية العام</span><span class="annbar-item">شحن مجاني للطلبات من 999 جنيه</span><span class="annbar-item">هدية ٥٠ جنيه على أول أوردر بكود DEVORI50</span></div></div></div>
 <script>(function(){var bar=document.querySelector(".annbar");if(!bar)return;var run=bar.querySelector(".annbar-run");var seq=run.innerHTML;function expired(){var e=bar.querySelectorAll(".annbar-item[data-until]");for(var i=0;i<e.length;i++){var u=e[i].getAttribute("data-until");if(Date.now()>new Date(u).getTime()){e[i].parentNode.removeChild(e[i])}}}expired();if(!run.querySelector(".annbar-item")){if(bar.parentNode)bar.parentNode.removeChild(bar);return}if(!run.querySelector(".annbar-item.first")){var f0=run.querySelector(".annbar-item");if(f0){f0.className+=" first"}}var clean=run.innerHTML;function fill(){var vw=document.documentElement.clientWidth||window.innerWidth||390;if(!(vw>0)||vw>700){vw=390}run.style.setProperty("--shift","0px");run.innerHTML=clean;var one=run.scrollWidth||1;var need=vw*2+one;var copies=Math.min(4,Math.max(2,Math.ceil(need/one)));var html="";for(var i=0;i<copies;i++){html+=clean}run.innerHTML=html;run.style.setProperty("--shift",one+"px");run.style.setProperty("--dur",Math.max(20,Math.round(one/40))+"s")}fill();var t=null;window.addEventListener("resize",function(){clearTimeout(t);t=setTimeout(fill,300)});})();</script><header class="stick"><button class="iconbtn menuopen" type="button" aria-label="الأقسام" aria-controls="menu" aria-expanded="false">☰</button><a class="brandmark" href="index.html">ديفوري</a><button class="iconbtn searchopen" type="button" aria-label="ابحثي" aria-controls="searchov" aria-expanded="false">⌕</button><a class="cartlink" href="cart.html" data-cartopen>السلة <b id="cartn" hidden>0</b></a></header>
@@ -369,7 +369,7 @@
       }
       if(st===429){
         var m=parseInt(j.retry_after_seconds,10)||0;
-        showFail('في ضغط على الموقع دلوقتي. جرّبي تاني بعد '+(m>=120?Math.round(m/60)+' دقايق':'شوية')+'، وكل اللي كتبته محفوظ زي ما هو.');
+        showFail('في ضغط على الموقع دلوقتي. جرّبي تاني بعد '+(m>=120?Math.round(m/60)+' دقايق':'شوية')+'، وكل اللي كتبتيه محفوظ زي ما هو.');
         return;
       }
       if(st===400){
