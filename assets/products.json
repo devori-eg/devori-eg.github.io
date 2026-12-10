@@ -1,6 +1,21 @@
 {
  "products": [
   {
+   "id": "n769",
+   "name": "ترابيزة مذاكرة قابلة للطي ٦٠×٤٠ سم",
+   "price": 825,
+   "priceText": "825 جنيه",
+   "cat": "decor",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n769-1.jpg"
+   ],
+   "photo": "n769-1.jpg"
+  },
+  {
    "id": "n768",
    "name": "علبة تنظيم أكريليك ٨ أقسام بغطاء",
    "price": 299,
