@@ -445,8 +445,9 @@
     var ul = $('list');
     ul.innerHTML = state.rows.map(function (p) {
       var edited = (p.updated_by && p.updated_by !== 'import') ? '<span class="badge">متعدّل</span>' : '';
+      var ph = p.photo || (p.photos && p.photos[0]) || (p.has_page ? p.id + '-1.jpg' : '');
       return '<li class="row" data-id="' + p.id + '">'
-        + '<img src="' + photoSrc(p.photo) + '" alt="" loading="lazy">'
+        + (ph ? '<img src="' + photoSrc(ph) + '" alt="" loading="lazy">' : '')
         + '<div class="t"><span class="nm">' + escapeHtml(p.name) + '</span>'
         + '<span class="meta"><span class="dot' + (p.live === false ? ' off' : '') + '"></span>'
         + escapeHtml(p.id) + edited + '</span></div>'
