@@ -3,6 +3,12 @@
    visitor without JavaScript always sees Arabic. */
 (function () {
   var KEY = 'devori_lang';
+  var DATA_V = '7526a888';
+  var BASE = (function () {
+    var el = document.currentScript;
+    var src = el && el.src ? el.src : '';
+    return src.replace(/assets\/i18n\.js.*$/, '');
+  })();
   var UI = window.DVI18N_UI || {};
   var NAMES = {}, SENT = {}, DATA_READY = false;
 
@@ -92,12 +98,22 @@
     [/^هدية\s*(.+?)\s*على أول أوردر: -(.+)$/, function (m) { return money(m[1]) + ' gift on your first order: -' + money(m[2]); }],
     [/^هدية\s*(.+?)\s*على أول أوردر متطبقة على الرقم$/, function (m) { return money(m[1]) + ' first-order gift applied to this number'; }],
     [/^شحن مجاني للطلبات من\s*(.+)$/, function (m) { return 'Free shipping on orders from ' + money(m[1]); }],
-    [/^الشحن مجاني لأن طلبك فوق\s*(.+?)$/, function (m) { return 'Free shipping because your order is over ' + money(m[1]); }],
+    [/^الشحن مجاني لأن طلبك فوق\s*([^،]+?)$/, function (m) { return 'Free shipping because your order is over ' + money(m[1]); }],
     [/^ومن\s*(.+?)\s*الشحن علينا\.?$/, function (m) { return 'Free shipping from ' + money(m[1]) + '.'; }],
     [/^لو ده أول أوردر ليكي، اكتبي كود\s*(\S+)$/, function (m) { return 'If this is your first order, enter code ' + m[1]; }],
     [/^مثال:\s*(.*)$/, function (m) { return 'Example: ' + m[1]; }],
     [/^رقم الأوردر:\s*(.*)$/, function (m) { return 'Order number: ' + digits(m[1]); }],
-    [/^رقم موبايل تاني$/, function () { return 'Second mobile number'; }]
+    [/^رقم موبايل تاني$/, function () { return 'Second mobile number'; }],
+    [/^([٠-٩0-9]+)\s*قطع(ة|ه)?$/, function (m) { return digits(m[1]) + ' pieces'; }],
+    [/^([٠-٩0-9][٠-٩0-9,\.]*)\s*جنيه\s*للقطعة$/, function (m) { return money(m[1] + ' جنيه') + ' each'; }],
+    [/^([٠-٩0-9][٠-٩0-9,\.]*)\s*جنيه$/, function (m) { return money(m[0]); }],
+    [/^هدية\s*([٠-٩0-9]+)\s*جنيه$/, function (m) { return digits(m[1]) + ' EGP gift'; }],
+    [/^الشحن لمحافظة\s*(.+)$/, function (m) { return 'Shipping to ' + gov(m[1]); }],
+    [/^التوصيل\s*([٠-٩0-9]+)\s*[–\-]\s*([٠-٩0-9]+)\s*أيام عمل\.?$/, function (m) { return 'Delivery in ' + digits(m[1]) + '–' + digits(m[2]) + ' working days.'; }],
+    [/^([٠-٩0-9]+)\s*[–\-]\s*([٠-٩0-9]+)\s*أيام عمل$/, function (m) { return digits(m[1]) + '–' + digits(m[2]) + ' working days'; }],
+    [/^شاهد المزيد\s*\(\s*([٠-٩0-9]+)\s*\)$/, function (m) { return 'See more (' + digits(m[1]) + ')'; }],
+    [/^شاهد المزيد$/, function () { return 'See more'; }],
+    [/^شاهد أقل$/, function () { return 'See less'; }]
   ];
 
   function gov(s) {
@@ -116,12 +132,25 @@
     if (UI[s] != null) return UI[s];
     if (NAMES[s] != null) return NAMES[s];
     if (SENT[s] != null) return SENT[s];
+    var t2 = s.replace(/\.{2,}$/, '.');
+    if (t2 !== s) {
+      if (UI[t2] != null) return UI[t2];
+      if (NAMES[t2] != null) return NAMES[t2];
+      if (SENT[t2] != null) return SENT[t2];
+    }
     return null;
   }
+  function hasAr(s) { return /[\u0621-\u064A]/.test(s); }
 
-  function t(raw) {
+  function t(raw, depth) {
+    depth = depth || 0;
+    if (depth > 4) return null;
     var s = raw.trim();
     if (!s) return null;
+    /* nothing Arabic left in it: leave it alone. Without this a string that is
+       only separators or only sentences comes back unchanged from the split
+       paths below, gets written back, and rewrites itself forever. */
+    if (!/[\u0621-\u064A\u0660-\u0669]/.test(s)) return null;
     var hit = dict(s);
     if (hit != null) return digits(money(hit));
     for (var i = 0; i < RULES.length; i++) {
@@ -132,27 +161,32 @@
     var sep = /\s+·\s+|\s+—\s+|\s+–\s+/;
     if (sep.test(s)) {
       var pieces = s.split(sep), out = [], ok = false;
-      for (var j = 0; j < pieces.length; j++) {
-        var p = pieces[j].trim(), q = p ? t(p) : '';
-        if (q == null) { if (p) { ok = false; break; } q = ''; }
-        if (p) ok = true;
-        out.push(q);
+      if (pieces.length > 1) {
+        for (var j = 0; j < pieces.length; j++) {
+          var p = pieces[j].trim(), q = p ? t(p, depth + 1) : '';
+          if (q == null && p && !hasAr(p)) q = p;
+          if (q == null) { if (p) { ok = false; break; } q = ''; }
+          if (p) ok = true;
+          out.push(q);
+        }
+        if (ok) return out.join(' · ');
       }
-      if (ok) return out.join(' · ');
     }
     /* several sentences in one node */
     if (/[.؟!]/.test(s)) {
-      var ss = s.split(/(?<=[.؟!])\s+/), outs = [], good = false;
-      for (var k = 0; k < ss.length; k++) {
-        var one = ss[k].trim();
-        if (!one) continue;
-        var e = t(one);
-        if (e == null) { good = false; break; }
-        good = true; outs.push(e);
+      var ss = s.split(/(?<=[.؟!])\s+|(?<=،)\s*/), outs = [], good = false;
+      if (ss.length > 1) {
+        for (var k = 0; k < ss.length; k++) {
+          var one = ss[k].trim();
+          if (!one) continue;
+          if (!hasAr(one)) { outs.push(one); good = true; continue; }
+          var e = t(one, depth + 1);
+          if (e == null) { good = false; break; }
+          good = true; outs.push(e);
+        }
+        if (good && outs.length) return outs.join(' ');
       }
-      if (good) return outs.join(' ');
     }
-    /* numbers only text keeps working */
     return null;
   }
 
@@ -160,10 +194,11 @@
 
   function doText(node) {
     if (node.__dv) return;
-    var out = t(node.nodeValue);
+    var cur = node.nodeValue, out = t(cur);
     if (out == null) return;
     node.__dv = 1;
-    node.nodeValue = node.nodeValue.replace(node.nodeValue.trim(), out);
+    var next = cur.replace(cur.trim(), out);
+    if (next !== cur) node.nodeValue = next;
   }
   function doAttrs(el) {
     for (var i = 0; i < ATTRS.length; i++) {
@@ -184,7 +219,7 @@
     if (root.nodeType === 3) { doText(root); return; }
     if (root.nodeType !== 1 && root.nodeType !== 9) return;
     if (root.nodeType === 1) {
-      if (root.tagName === 'SCRIPT' || root.tagName === 'STYLE') return;
+      if (root.tagName === 'SCRIPT' || root.tagName === 'STYLE' || root.tagName === 'TITLE') return;
       doAttrs(root);
     }
     var kids = root.childNodes || [];
@@ -201,22 +236,24 @@
   function boot() {
     placeSwitch();
     head();
-    walk(document.body);
+    walk(document.documentElement);
     var mo = new MutationObserver(function (recs) {
       for (var i = 0; i < recs.length; i++) {
         var r = recs[i];
-        if (r.type === 'characterData') { r.target.__dv = 0; doText(r.target); }
+        if (r.type === 'characterData') {
+          if (/[\u0621-\u064A]/.test(r.target.nodeValue || '')) { r.target.__dv = 0; doText(r.target); }
+        }
         else if (r.type === 'attributes') { if (r.target.nodeType === 1) doAttrs(r.target); }
         else { for (var j = 0; j < r.addedNodes.length; j++) walk(r.addedNodes[j]); }
       }
     });
-    mo.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS });
+    mo.observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS });
   }
 
   function loadData(cb) {
     if (DATA_READY) return cb();
     var s = document.createElement('script');
-    s.src = (window.DVI_BASE || '') + 'assets/i18n-data.js';
+    s.src = BASE + 'assets/i18n-data.js?v=' + DATA_V;
     s.onload = function () {
       NAMES = window.DVI18N_NAMES || {};
       SENT = window.DVI18N_SENT || {};

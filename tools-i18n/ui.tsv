@@ -74,8 +74,7 @@
 فلتر بالسعر	Filter by price
 ترتيب المنتجات	Sort products
 أقسام الكتالوج	Catalogue sections
-منتج	product
-منتج	products
+منتج	Product
 مفيش نتائج	No results
 أضيفي للسلة	Add to cart
 أضيفي	Add
@@ -103,7 +102,6 @@
 افحصي المنتج قبل ما تدفعي للدليفري، لو فيه أي عيب، أو مش زي الصور والوصف، متدفعيش ورجّعيه معاه في نفس اللحظة، مش هتدفعي ولا جنيه.	Check the product before you pay the courier. If it has any defect, or doesn't match the photos and description, don't pay and send it back with him on the spot. You won't pay a pound.
 الدفع عند الاستلام · الشحن من ١٠٠ جنيه حسب المحافظة · التوصيل لكل محافظات مصر ·	Cash on delivery · Shipping from 100 EGP by governorate · Delivery across Egypt ·
 دفع عند الاستلام، والتوصيل لحد باب البيت لأي حتة في مصر.	Cash on delivery, delivered to your door anywhere in Egypt.
-الشحن والاسترجاع	Shipping and returns
 مشاركة المنتج	Share product
 اختاري هتبعتي الرابط فين.	Choose where to send the link.
 واتساب	WhatsApp
@@ -219,9 +217,6 @@
 المفضلة والسلة	Favourites and cart
 المنتجات اللي حطتها في المفضلة على ديفوري.	The products you added to favourites on Devori.
 لسه مفيش حاجة في المفضلة. دوسي على القلب في أي منتج وهتلاقيه هنا.	Nothing in favourites yet. Tap the heart on any product and you'll find it here.
-منتج	Product
-مفيش نتائج	No results
-باقي	left
 باقي	Remaining
 فاضل لك	left for you
 للشحن المجاني	for free delivery
@@ -229,9 +224,8 @@
 دقايق	minutes
 ساعة	hour
 اختياري	Optional
-هدية	Gift
-ليكي	For me
 هدية	A gift
+ليكي	For me
 ليكي ولا هدية؟	For you or a gift?
 بتشربي إيه أكتر؟	What do you drink most?
 قهوة	Coffee
@@ -250,7 +244,6 @@
 جرّبي الأسئلة تاني	Try the questions again
 ثلاث أسئلة صغيرة، وفي الآخر ٦ حاجات من المتجر بسعرها.	Three quick questions, then 6 items from the store with their prices.
 ثلاث أسئلة صغيرة وهنقترح لك ست حاجات من ديفوري بسعرها.	Three quick questions and we'll suggest 6 Devori items with their prices.
-تابعي أوردرك	Track your order
 اكتبي رقم الأوردر وآخر ٤ أرقام من رقم الموبايل اللي طلبتي بيه.	Enter the order number and the last 4 digits of the mobile number you ordered with.
 اكتبي رقم الأوردر وآخر ٤ أرقام من الموبايل.	Enter the order number and the last 4 digits of the mobile.
 اكتبي رقم الأوردر وآخر ٤ أرقام من موبايلك وتعرفي أوردرك وصل لفين.	Enter the order number and the last 4 digits of your mobile to see where your order is.
@@ -296,9 +289,7 @@
 إزاي تطلبي؟	How do you order?
 اختاري اللي يعجبك، دوسي اطلبي، واكتبي اسمك ورقمك وعنوانك في صفحة الطلب. بنكلمك نأكد العنوان قبل الشحن.	Pick what you like, tap order, and enter your name, number and address on the order page. We call to confirm the address before shipping.
 من ١ لـ ٥ أيام عمل لأي حتة في مصر.	1 to 5 working days anywhere in Egypt.
-الشحن بكام؟	How much is shipping?
 في حالة وجود عيب بالمنتج لا تستلمي ولا تدفعي أي مصاريف	If the product has a defect, don't take it and don't pay anything
-الشروط	Terms
 الأسعار	Prices
 تأكيد الطلب	Order confirmation
 الاستخدام	Use
@@ -309,14 +300,12 @@
 صفحة الشحن	the shipping page
 المنتجات للاستخدام المنزلي العادي، وبنكتب مواصفاتها زي ما هي.	The products are for ordinary home use, and we write their specifications as they are.
 شروط الطلب والتوصيل والدفع عند الاستلام في ديفوري.	Terms of ordering, delivery and cash on delivery at Devori.
-الخصوصية	Privacy
 ديفوري مش بيعمل حسابات ولا بيسجّل دخول.	Devori doesn't create accounts or sign anyone in.
 إيه اللي بناخده منك	What we take from you
 إيه البيانات اللي بناخدها لما تطلبي من ديفوري وإزاي بنستخدمها.	What data we take when you order from Devori and how we use it.
 لما تبعتي طلب من الموقع، بتكتبي اسمك ورقم موبايلك وعنوانك والمحافظة. البيانات دي بتوصلنا على نظام الطلبات عندنا، وبنستخدمها عشان نجهز الطلب ونوصله، وبنكلمك على الموبايل نأكد العنوان.	When you place an order on the site you enter your name, mobile number, address and governorate. That data reaches our order system, and we use it to prepare and deliver the order and to call you to confirm the address.
 بنعمل بيها إيه	What we use it for
 بنستخدمها لتأكيد الطلب والتوصيل والتواصل معاكي في مشكلة في الأوردر. مش بنبيعها ولا بنشاركها مع حد غير شركة الشحن اللي بتوصّل الطلب.	We use it to confirm the order, deliver it and contact you if there's a problem with it. We don't sell it or share it with anyone except the courier company delivering the order.
-المفضلة والسلة	Favourites and cart
 المفضلة والسلة بيتحفظوا في متصفحك على جهازك، ومش بيتبعتوا لأي مكان لحد ما تبعتي الطلب بنفسك.	Favourites and the cart are saved in your browser on your device and aren't sent anywhere until you place the order yourself.
 حذف بياناتك	Deleting your data
 لو عايزة نمسح بيانات طلب قديم، كلمي الدعم على واتساب وهنمسحها.	If you want us to delete an old order's data, contact support on WhatsApp and we'll delete it.
@@ -343,7 +332,6 @@
 شوفي باقي المنتجات	See more products
 شوفي كل المنتجات	See all products
 تصفحي المنتجات	Browse products
-وصل حديثًا	New arrivals
 أحدث اللي وصل المتجر، الأجدد الأول.	The newest arrivals in the store, newest first.
 من ديفوري. التوصيل لكل محافظات مصر والدفع عند الاستلام.	From Devori. Delivery to every governorate in Egypt and cash on delivery.
 أكتر حاجات الناس بتطلبها من ديفوري، في مكان واحد.	The most ordered items at Devori, in one place.
@@ -364,9 +352,63 @@
 والهدية بتنزل لوحدها.	and the gift is applied automatically.
 قبل الهدية:	Before the gift:
 الطلب ماسجلش	The order didn't go through
-دقايق	minutes
 جنيه	EGP
-اختياري	Optional
 خانة	box
 صورة	Photo
 الأول.	first.
+اقفلي	Close
+الاسترجاع	Returns
+ابعتيه لحد	Send it to someone
+اختاري اللون	Choose a colour
+اختاري المقاس	Choose a size
+السعة	Capacity
+المقاس	Size
+عدد القطع	Number of pieces
+نوع المنتج	Product type
+أطقم	Sets
+عليه خصم	On sale
+فيديو المنتج	Product video
+شغل فيديو المنتج	Play product video
+اضغطي هنا	Tap here
+من سعر	From price
+لـ سعر	To price
+ابيض	White
+اسود	Black
+بينك	Pink
+موف	Mauve
+ازرق	Blue
+أبيض	White
+رمادي	Grey
+لبني	Baby blue
+مينت	Mint
+اللون بيتأكد معاكي بالتليفون قبل الشحن	The colour is confirmed with you by phone before shipping
+المنتج ده بقى على صفحة واحدة فيها كل المقاسات.	This product is now on one page with all the sizes.
+المقاسات التانية:	Other sizes:
+١–٥ أيام عمل	1–5 working days
+كاش عند الاستلام: تستلمي، تبصي على الحاجة، وبعدين تدفعي. والخصم ٥٪ لو دفعتِ بإنستا باي.	Cash on delivery: you receive it, look at the item, then pay. The 5% discount applies if you paid with InstaPay.
+القاهرة، الجيزة، الإسكندرية، القليوبية، الدقهلية، الشرقية، الغربية، المنوفية، البحيرة، كفر الشيخ، دمياط، بورسعيد، الإسماعيلية، السويس	Cairo, Giza, Alexandria, Qalyubia, Dakahlia, Sharqia, Gharbia, Monufia, Beheira, Kafr El Sheikh, Damietta, Port Said, Ismailia, Suez
+الفيوم، بني سويف، المنيا، أسيوط، سوهاج، قنا، الأقصر، أسوان	Fayoum, Beni Suef, Minya, Asyut, Sohag, Qena, Luxor, Aswan
+شمال سيناء، جنوب سيناء، البحر الأحمر، الوادي الجديد، مطروح	North Sinai, South Sinai, Red Sea, New Valley, Matrouh
+من ديفوري، والطلب من الموقع والدفع عند الاستلام.	From Devori, ordered from the site with cash on delivery.
+توصيل لكل المحافظات، والدفع عند الاستلام.	Delivery to every governorate, cash on delivery.
+الطلب من الموقع، والدفع عند الاستلام.	Order from the site, cash on delivery.
+اطلبيه من الموقع، والدفع عند الاستلام.	Order it from the site, cash on delivery.
+الدفع عند الاستلام والتوصيل لكل محافظات مصر.	Cash on delivery and delivery to every governorate in Egypt.
+التوصيل لكل محافظات مصر والدفع عند الاستلام.	Delivery to every governorate in Egypt, cash on delivery.
+أكتر حاجات الناس بتطلبها من ديفوري، في مكان واحد. من ديفوري. التوصيل لكل محافظات مصر والدفع عند الاستلام.	The things people order most from Devori, in one place. From Devori. Delivery to every governorate in Egypt, cash on delivery.
+أحدث اللي وصل المتجر، الأجدد الأول. من ديفوري. التوصيل لكل محافظات مصر والدفع عند الاستلام.	The latest to arrive in the store, newest first. From Devori. Delivery to every governorate in Egypt, cash on delivery.
+اكتبي بياناتك وهنسجل الأوردر، والدفع عند الاستلام، والخصم ٥٪ لو دفعتِ بإنستا باي.	Enter your details and we will place the order, cash on delivery, and 5% off if you paid with InstaPay.
+كل المنتجات اللي عليها خصم دلوقتي، ونسبة الخصم مكتوبة على كل واحدة. من ديفوري. التوصيل لكل محافظات مصر والدفع عند الاستلام.	Every product on discount right now, with the discount written on each one. From Devori. Delivery to every governorate in Egypt, cash on delivery.
+التوصيل لباب البيت في كل محافظات مصر، الدفع عند الاستلام، وإيه اللي بيحصل لو المنتج فيه مشكلة.	Delivery to your door in every governorate in Egypt, cash on delivery, and what happens if there is a problem with the product.
+الحمام والعناية من ديفوري: اختاري اللي يعجبك واطلبيه من الموقع. التوصيل لكل محافظات مصر والدفع عند الاستلام.	Bath and care from Devori: choose what you like and order it from the site. Delivery to every governorate in Egypt, cash on delivery.
+النظافة والغسيل من ديفوري: اختاري اللي يعجبك واطلبيه من الموقع. التوصيل لكل محافظات مصر والدفع عند الاستلام.	Cleaning and laundry from Devori: choose what you like and order it from the site. Delivery to every governorate in Egypt, cash on delivery.
+أكواب وزجاجات من ديفوري: اختاري اللي يعجبك واطلبيه من الموقع. التوصيل لكل محافظات مصر والدفع عند الاستلام.	Cups and bottles from Devori: choose what you like and order it from the site. Delivery to every governorate in Egypt, cash on delivery.
+البيت والديكور من ديفوري: اختاري اللي يعجبك واطلبيه من الموقع. التوصيل لكل محافظات مصر والدفع عند الاستلام.	Home and decor from Devori: choose what you like and order it from the site. Delivery to every governorate in Egypt, cash on delivery.
+أدوات المطبخ من ديفوري: اختاري اللي يعجبك واطلبيه من الموقع. التوصيل لكل محافظات مصر والدفع عند الاستلام.	Kitchen tools from Devori: choose what you like and order it from the site. Delivery to every governorate in Egypt, cash on delivery.
+متفرقات من ديفوري: اختاري اللي يعجبك واطلبيه من الموقع. التوصيل لكل محافظات مصر والدفع عند الاستلام.	Miscellany from Devori: choose what you like and order it from the site. Delivery to every governorate in Egypt, cash on delivery.
+رمضان والفوانيس من ديفوري: اختاري اللي يعجبك واطلبيه من الموقع. التوصيل لكل محافظات مصر والدفع عند الاستلام.	Ramadan and lanterns from Devori: choose what you like and order it from the site. Delivery to every governorate in Egypt, cash on delivery.
+تقديم وسرفيس من ديفوري: اختاري اللي يعجبك واطلبيه من الموقع. التوصيل لكل محافظات مصر والدفع عند الاستلام.	Serving from Devori: choose what you like and order it from the site. Delivery to every governorate in Egypt, cash on delivery.
+التخزين والتنظيم من ديفوري: اختاري اللي يعجبك واطلبيه من الموقع. التوصيل لكل محافظات مصر والدفع عند الاستلام.	Storage and organisation from Devori: choose what you like and order it from the site. Delivery to every governorate in Egypt, cash on delivery.
+ديفوري — أدوات البيت والمطبخ والعناية	Devori — tools for the home, kitchen and care
+التوصيل لكل محافظات مصر	Delivery to every governorate in Egypt
+أطقم حمام ودسبنر وموازين	Bath sets, dispensers and scales

@@ -589,3 +589,8 @@ dl.specs dd{margin:0;font-size:14px}
 
 .sizepick{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
 .sizeline{margin:0 0 12px;font-size:13px;color:var(--muted,#8b7d6b)}
+
+/* language switch */
+.langsw{border:1px solid var(--hairline,#e6dccf);background:#fff;color:var(--ink,#241c15);border-radius:999px;padding:5px 10px;font:inherit;font-size:12px;font-weight:700;line-height:1.2;cursor:pointer;letter-spacing:.04em}
+.langsw:hover{border-color:var(--accent,#8a5a3b)}
+html[dir=ltr] body{text-align:left}
