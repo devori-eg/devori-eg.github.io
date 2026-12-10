@@ -1,6 +1,173 @@
 {
  "products": [
   {
+   "id": "n708",
+   "name": "طاجن بورسلين بيضاوي ⁦33×26⁩ سم (كبير)",
+   "price": 725,
+   "priceText": "725 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n708-1.jpg",
+    "n708-2.jpg"
+   ],
+   "photo": "n708-1.jpg"
+  },
+  {
+   "id": "n707",
+   "name": "طاجن بورسلين بيضاوي ⁦28×23⁩ سم (وسط)",
+   "price": 600,
+   "priceText": "600 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n707-1.jpg",
+    "n707-2.jpg"
+   ],
+   "photo": "n707-1.jpg"
+  },
+  {
+   "id": "n729",
+   "name": "شماعة أكريليك دبل فيس بشفط هواء ⁦35⁩ سم",
+   "price": 99,
+   "priceText": "99 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n729-1.jpg",
+    "n729-2.jpg",
+    "n729-3.jpg"
+   ],
+   "photo": "n729-1.jpg"
+  },
+  {
+   "id": "n728",
+   "name": "وعاء تخزين بقوليات 5 كجم مع كوب معيار",
+   "price": 525,
+   "priceText": "525 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n728-1.jpg",
+    "n728-2.jpg",
+    "n728-3.jpg",
+    "n728-4.jpg"
+   ],
+   "photo": "n728-1.jpg"
+  },
+  {
+   "id": "n727",
+   "name": "طاجن بورسلين مدور بالغطاء ⁦18⁩ سم",
+   "price": 700,
+   "priceText": "700 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n727-1.jpg",
+    "n727-2.jpg",
+    "n727-3.jpg"
+   ],
+   "photo": "n727-1.jpg"
+  },
+  {
+   "id": "n726",
+   "name": "طاجن بورسلين مدور بالغطاء ⁦23⁩ سم",
+   "price": 850,
+   "priceText": "850 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n726-1.jpg",
+    "n726-2.jpg",
+    "n726-3.jpg"
+   ],
+   "photo": "n726-1.jpg"
+  },
+  {
+   "id": "n725",
+   "name": "طاجن بورسلين مدور بالغطاء ⁦28⁩ سم",
+   "price": 1175,
+   "priceText": "1175 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n725-1.jpg",
+    "n725-2.jpg",
+    "n725-3.jpg"
+   ],
+   "photo": "n725-1.jpg"
+  },
+  {
+   "id": "n724",
+   "name": "مج زجاج 2 في 1 بمضرب ذاتي",
+   "price": 200,
+   "priceText": "200 جنيه",
+   "cat": "cups",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n724-1.jpg",
+    "n724-2.jpg"
+   ],
+   "photo": "n724-1.jpg"
+  },
+  {
+   "id": "n723",
+   "name": "طقم شنط سفر وتر بروف 3 قطع",
+   "price": 225,
+   "priceText": "225 جنيه",
+   "cat": "storage",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n723-1.jpg",
+    "n723-2.jpg",
+    "n723-3.jpg"
+   ],
+   "photo": "n723-1.jpg"
+  },
+  {
+   "id": "n722",
+   "name": "ميزان أشخاص ديجيتال 180 كجم",
+   "price": 300,
+   "priceText": "300 جنيه",
+   "cat": "bath",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n722-1.jpg",
+    "n722-2.jpg"
+   ],
+   "photo": "n722-1.jpg"
+  },
+  {
    "id": "n717",
    "name": "طقم معالق توابل خشب بامبو 6 قطع",
    "price": 80,
