@@ -12870,21 +12870,6 @@
    "photo": "m130.jpg"
   },
   {
-   "id": "set-breakfast",
-   "name": "سيت فطار بورسلين",
-   "price": 1045,
-   "priceText": "1045 جنيه",
-   "cat": "serve",
-   "date": "2026-12-08",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "n252.jpg"
-   ],
-   "photo": "n252.jpg"
-  },
-  {
    "id": "n661",
    "name": "ولاعة غاز بشكل عود كبريت",
    "price": 125,
