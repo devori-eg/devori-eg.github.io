@@ -1,6 +1,23 @@
 {
  "products": [
   {
+   "id": "n763",
+   "name": "ترابيزة جانبية بشكل فراشة",
+   "price": 520,
+   "priceText": "520 جنيه",
+   "cat": "decor",
+   "date": "2026-12-10",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n763-1.jpg",
+    "n763-2.jpg",
+    "n763-3.jpg"
+   ],
+   "photo": "n763-1.jpg"
+  },
+  {
    "id": "n762",
    "name": "رف تربو مدور ٤ أدوار",
    "price": 399,
