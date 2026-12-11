@@ -1,6 +1,21 @@
 {
  "products": [
   {
+   "id": "n802",
+   "name": "بولة بشكل كوباية آيس كريم",
+   "price": 125,
+   "priceText": "125 جنيه",
+   "cat": "serve",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n802-1.jpg"
+   ],
+   "photo": "n802-1.jpg"
+  },
+  {
    "id": "n807",
    "name": "علبة مناديل أكريليك بغطاء",
    "price": 199,
