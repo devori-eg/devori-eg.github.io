@@ -1204,67 +1204,6 @@
    "photo": "n744-1.jpg"
   },
   {
-   "id": "n743",
-   "name": "برطمان تخزين زجاج بغطاء كلبس",
-   "price": 115,
-   "priceText": "115 جنيه",
-   "cat": "storage",
-   "date": "2026-12-10",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "n743-1.jpg",
-    "n743-2.jpg"
-   ],
-   "photo": "n743-1.jpg",
-   "variants": [
-    {
-     "size": "٥٥٠ مل",
-     "price": 115,
-     "compare": 144,
-     "code": "n743"
-    },
-    {
-     "size": "٧٥٠ مل",
-     "price": 125,
-     "compare": 156,
-     "code": "n742"
-    },
-    {
-     "size": "١ لتر",
-     "price": 135,
-     "compare": 169,
-     "code": "n741"
-    },
-    {
-     "size": "١.٥ لتر",
-     "price": 145,
-     "compare": 181,
-     "code": "n740"
-    },
-    {
-     "size": "٢ لتر",
-     "price": 220,
-     "compare": 275,
-     "code": "n739"
-    },
-    {
-     "size": "٣ لتر",
-     "price": 235,
-     "compare": 294,
-     "code": "n738"
-    }
-   ],
-   "retiredCodes": {
-    "n738": "n743",
-    "n739": "n743",
-    "n740": "n743",
-    "n741": "n743",
-    "n742": "n743"
-   }
-  },
-  {
    "id": "n737",
    "name": "طقم شموع LED ٣ قطع بالريموت",
    "price": 350,
