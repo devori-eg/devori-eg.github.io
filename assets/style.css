@@ -607,6 +607,6 @@ html[dir=ltr] body{text-align:left}
 @media (min-width:700px){
   .pvideo{max-width:min(600px,100%);margin-inline:auto;overflow:visible}
   .pvideo .videoplay{width:auto;background:none;margin-inline:auto}
-  .pvideo .videoplay img{width:auto;max-width:100%;max-height:70vh;margin-inline:auto;object-fit:cover}
-  .pvideo .clip{width:auto;max-width:100%;max-height:70vh;margin:14px auto 0}
+  .pvideo .videoplay img{width:auto;height:auto;max-width:100%;max-height:70vh;margin-inline:auto;object-fit:cover}
+  .pvideo .clip{width:auto;height:auto;max-width:100%;max-height:70vh;margin:14px auto 0}
 }
