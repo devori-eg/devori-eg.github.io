@@ -1,6 +1,21 @@
 {
  "products": [
   {
+   "id": "n820",
+   "name": "طقم سكاكين ٣٢ قطعة بعلبة",
+   "price": 2150,
+   "priceText": "2150 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n820-1.jpg"
+   ],
+   "photo": "n820-1.jpg"
+  },
+  {
    "id": "n819",
    "name": "سخان قهوة كهربائي",
    "price": 540,
