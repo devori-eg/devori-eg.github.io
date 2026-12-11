@@ -1,6 +1,96 @@
 {
  "products": [
   {
+   "id": "n783",
+   "name": "مطبقية أطباق معدنية ٣ دور بصفايتين بلاستيك",
+   "price": 700,
+   "priceText": "700 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n783-1.jpg"
+   ],
+   "photo": "n783-1.jpg"
+  },
+  {
+   "id": "n782",
+   "name": "أقراص معطر ومعقم للتواليت",
+   "price": 80,
+   "priceText": "80 جنيه",
+   "cat": "clean",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n782-1.jpg"
+   ],
+   "photo": "n782-1.jpg"
+  },
+  {
+   "id": "n781",
+   "name": "صندوق تخزين ساعات وجواهر ٦ خانات بجلد",
+   "price": 300,
+   "priceText": "300 جنيه",
+   "cat": "storage",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n781-1.jpg"
+   ],
+   "photo": "n781-1.jpg"
+  },
+  {
+   "id": "n780",
+   "name": "منظم ركنة معدني للحائط أسود",
+   "price": 129,
+   "priceText": "129 جنيه",
+   "cat": "bath",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n780-1.jpg"
+   ],
+   "photo": "n780-1.jpg"
+  },
+  {
+   "id": "n779",
+   "name": "برواز حائط ٢٠×٣٠ سم بواجهة زجاج",
+   "price": 245,
+   "priceText": "245 جنيه",
+   "cat": "decor",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n779-1.jpg"
+   ],
+   "photo": "n779-1.jpg"
+  },
+  {
+   "id": "n778",
+   "name": "علبة مناديل بلاستيك بارز بغطاء خشب",
+   "price": 230,
+   "priceText": "230 جنيه",
+   "cat": "storage",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n778-1.jpg"
+   ],
+   "photo": "n778-1.jpg"
+  },
+  {
    "id": "n777",
    "name": "كيس حلواني قماش قابل لإعادة الاستخدام مع قوالب استانلس",
    "price": 140,
