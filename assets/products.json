@@ -15582,6 +15582,36 @@
     "n844-1.jpg"
    ],
    "photo": "n844-1.jpg"
+  },
+  {
+   "id": "n845",
+   "name": "ملعقة عسل سيليكون صغيرة",
+   "price": 110,
+   "priceText": "110 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n845-1.jpg"
+   ],
+   "photo": "n845-1.jpg"
+  },
+  {
+   "id": "n846",
+   "name": "نشابة عجين استانلس ستيل",
+   "price": 275,
+   "priceText": "275 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n846-1.jpg"
+   ],
+   "photo": "n846-1.jpg"
   }
  ]
 }
