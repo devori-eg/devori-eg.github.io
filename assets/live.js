@@ -477,8 +477,43 @@
     }).catch(function () {});
   }
 
+  /* a colour chip brings that colour's own shot into view, so a buyer who
+     picks a colour is looking at that colour and not the first photo */
+  function wireColourPick() {
+    var pick = document.querySelector('.colourpick');
+    var slider = document.getElementById('pslider');
+    if (!pick || !slider || pick.getAttribute('data-cwired')) { return; }
+    pick.setAttribute('data-cwired', '1');
+    var chips = [].slice.call(pick.querySelectorAll('.cchip'));
+    if (chips.length < 2) { return; }
+    var dots = document.querySelector('.pdots');
+    function slideFor(k) {
+      var ph = chips[k] ? chips[k].getAttribute('data-photo') : '';
+      var figs = [].slice.call(slider.children);
+      if (ph) {
+        for (var i = 0; i < figs.length; i++) {
+          var im = figs[i].querySelector('img');
+          if (im && im.getAttribute('src') === ph) { return i; }
+        }
+        return -1;
+      }
+      return k;
+    }
+    pick.addEventListener('click', function (ev) {
+      var b = ev.target.closest ? ev.target.closest('.cchip') : null;
+      if (!b) { return; }
+      var i = slideFor(chips.indexOf(b));
+      if (i < 0) { return; }
+      var dot = dots && dots.children[i];
+      if (dot) { dot.click(); return; }
+      var fig = slider.children[i];
+      if (fig) { fig.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); }
+    });
+  }
+
   function start() {
     applySoon();
+    wireColourPick();
     watch();
     catalog();
     syncCart();
