@@ -1,6 +1,21 @@
 {
  "products": [
   {
+   "id": "n785",
+   "name": "فانوس مئذنة كريمي مضيء ٦٠ سم",
+   "price": 1850,
+   "priceText": "1850 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n785-1.jpg"
+   ],
+   "photo": "n785-1.jpg"
+  },
+  {
    "id": "n784",
    "name": "بلانشة تقطيع استانلس ستيل ٤٠ × ٣٠ سم",
    "price": 310,
