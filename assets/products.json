@@ -1,6 +1,36 @@
 {
  "products": [
   {
+   "id": "n810",
+   "name": "طقم ٦ كاسات آيس كريم زجاج بشكل كوب",
+   "price": 240,
+   "priceText": "240 جنيه",
+   "cat": "cups",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n810-1.jpg"
+   ],
+   "photo": "n810-1.jpg"
+  },
+  {
+   "id": "n809",
+   "name": "علبة مناديل بورسلين بطبعة فقاعات",
+   "price": 550,
+   "priceText": "550 جنيه",
+   "cat": "storage",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n809-1.jpg"
+   ],
+   "photo": "n809-1.jpg"
+  },
+  {
    "id": "n808",
    "name": "علبة تحضير الزبادي اليوناني بمصفاتين وغطاء",
    "price": 350,
@@ -13582,8 +13612,8 @@
   {
    "id": "m060",
    "name": "صينية تحمير وتصفية الزيت 2 في 1",
-   "price": 350,
-   "priceText": "350 جنيه",
+   "price": 320,
+   "priceText": "320 جنيه",
    "cat": "kitchen",
    "date": "2026-11-16",
    "new": false,
