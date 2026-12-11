@@ -1,6 +1,66 @@
 {
  "products": [
   {
+   "id": "n827",
+   "name": "طقم مأذنة ٢ قطع خشب وأكريليك",
+   "price": 500,
+   "priceText": "500 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n827-1.jpg"
+   ],
+   "photo": "n827-1.jpg"
+  },
+  {
+   "id": "n826",
+   "name": "طقم مأذنة ٣ قطع خشب وأكريليك",
+   "price": 525,
+   "priceText": "525 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n826-1.jpg"
+   ],
+   "photo": "n826-1.jpg"
+  },
+  {
+   "id": "n825",
+   "name": "مفرش ترابيزة سفرة مشمع ٢٦٤×١٥٢ سم بطبع ورد",
+   "price": 220,
+   "priceText": "220 جنيه",
+   "cat": "serve",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n825-1.jpg"
+   ],
+   "photo": "n825-1.jpg"
+  },
+  {
+   "id": "n824",
+   "name": "مفرش ترابيزة سفرة مشمع ١٨٣×١٣٧ سم",
+   "price": 220,
+   "priceText": "220 جنيه",
+   "cat": "serve",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n824-1.jpg"
+   ],
+   "photo": "n824-1.jpg"
+  },
+  {
    "id": "n823",
    "name": "فانوس رمضان مربع خشب وزجاج",
    "price": 399,
