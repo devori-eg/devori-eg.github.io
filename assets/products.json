@@ -1,6 +1,96 @@
 {
  "products": [
   {
+   "id": "n796",
+   "name": "برطمان زجاج بغطاء كليبس ٥٥٠ مل",
+   "price": 115,
+   "priceText": "115 جنيه",
+   "cat": "storage",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n796-1.jpg"
+   ],
+   "photo": "n796-1.jpg"
+  },
+  {
+   "id": "n795",
+   "name": "برطمان زجاج بغطاء كليبس ٧٥٠ مل",
+   "price": 125,
+   "priceText": "125 جنيه",
+   "cat": "storage",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n795-1.jpg"
+   ],
+   "photo": "n795-1.jpg"
+  },
+  {
+   "id": "n794",
+   "name": "برطمان زجاج بغطاء كليبس ١ لتر",
+   "price": 135,
+   "priceText": "135 جنيه",
+   "cat": "storage",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n794-1.jpg"
+   ],
+   "photo": "n794-1.jpg"
+  },
+  {
+   "id": "n793",
+   "name": "برطمان زجاج بغطاء كليبس ١.٥ لتر",
+   "price": 145,
+   "priceText": "145 جنيه",
+   "cat": "storage",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n793-1.jpg"
+   ],
+   "photo": "n793-1.jpg"
+  },
+  {
+   "id": "n792",
+   "name": "برطمان زجاج بغطاء كليبس ٢ لتر",
+   "price": 210,
+   "priceText": "210 جنيه",
+   "cat": "storage",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n792-1.jpg"
+   ],
+   "photo": "n792-1.jpg"
+  },
+  {
+   "id": "n791",
+   "name": "برطمان زجاج بغطاء كليبس ٣ لتر",
+   "price": 235,
+   "priceText": "235 جنيه",
+   "cat": "storage",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n791-1.jpg"
+   ],
+   "photo": "n791-1.jpg"
+  },
+  {
    "id": "n790",
    "name": "قطاعة و مجفف خضار متعدد الاستخدامات ٥ شفرات",
    "price": 849,
