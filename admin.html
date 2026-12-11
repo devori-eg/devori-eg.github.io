@@ -1110,8 +1110,15 @@
     return d.toLocaleString('ar-EG', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
   }
   function orderCard(o) {
+    var c = o.customer || {};
+    var name = c.name || '';
+    var phone = c.phone || o.phone || '';
+    var gov = c.gov || '';
+    var addr = c.address || c.addr || '';
+    var land = c.landmark || '';
+    var note = c.note || '';
     var items = (o.cart || []).map(function (it) {
-      return escapeHtml(it.name || it.id || '') + (it.colour ? ' (' + escapeHtml(it.colour) + ')' : '') + ' ×' + (it.qty || 1);
+      return escapeHtml(it.name || it.code || it.id || '') + (it.colour ? ' (' + escapeHtml(it.colour) + ')' : '') + ' ×' + (it.qty || 1);
     }).join(' · ');
     return '<li class="card" style="margin-bottom:10px">'
       + '<div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline">'
@@ -1119,10 +1126,12 @@
       + '<span class="p">' + money(o.total) + '</span></div>'
       + '<div class="muted">' + fmtDate(o.created_at) + ' · ' + escapeHtml(orderStatus(o.status))
       + (o.payment_method ? ' · ' + escapeHtml(o.payment_method) : '') + '</div>'
-      + '<div style="margin-top:8px;font-weight:600">' + escapeHtml(o.name || '') + '</div>'
-      + '<div dir="ltr" style="text-align:right"><a href="tel:' + escapeHtml(o.phone || '') + '">' + escapeHtml(o.phone || '') + '</a></div>'
-      + '<div class="muted">' + escapeHtml(o.gov || '') + (o.address ? ' — ' + escapeHtml(o.address) : '') + '</div>'
+      + '<div style="margin-top:8px;font-weight:600">' + escapeHtml(name) + '</div>'
+      + (phone ? '<div dir="ltr" style="text-align:right"><a href="tel:' + escapeHtml(phone) + '">' + escapeHtml(phone) + '</a></div>' : '')
+      + '<div class="muted">' + escapeHtml(gov) + (addr ? ' — ' + escapeHtml(addr) : '') + '</div>'
+      + (land ? '<div class="muted">علامة: ' + escapeHtml(land) + '</div>' : '')
       + '<div class="muted" style="margin-top:6px">' + items + '</div>'
+      + (note ? '<div class="muted" style="margin-top:4px">ملاحظة: ' + escapeHtml(note) + '</div>' : '')
       + '</li>';
   }
   function renderOrders(list, total) {
