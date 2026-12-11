@@ -1,6 +1,21 @@
 {
  "products": [
   {
+   "id": "n675",
+   "name": "تقويم رمضان ديكوري هلال ومآذن",
+   "price": 650,
+   "priceText": "650 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n675-1.jpg"
+   ],
+   "photo": "n675-1.jpg"
+  },
+  {
    "id": "n789",
    "name": "مبخرة بورسلين بخط عربي أبيض وأسود",
    "price": 325,
