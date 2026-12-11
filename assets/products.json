@@ -1,6 +1,21 @@
 {
  "products": [
   {
+   "id": "n784",
+   "name": "بلانشة تقطيع استانلس ستيل ٤٠ × ٣٠ سم",
+   "price": 310,
+   "priceText": "310 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n784-1.jpg"
+   ],
+   "photo": "n784-1.jpg"
+  },
+  {
    "id": "n783",
    "name": "مطبقية أطباق معدنية ٣ دور بصفايتين بلاستيك",
    "price": 700,
