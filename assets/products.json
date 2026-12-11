@@ -1,6 +1,21 @@
 {
  "products": [
   {
+   "id": "n835",
+   "name": "كوفي كورنر خشب",
+   "price": 480,
+   "priceText": "480 جنيه",
+   "cat": "decor",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n835-1.jpg"
+   ],
+   "photo": "n835-1.jpg"
+  },
+  {
    "id": "n834",
    "name": "دسبنسر عصير زجاج ٣٦٠٠ مل",
    "price": 570,
