@@ -1,6 +1,36 @@
 {
  "products": [
   {
+   "id": "n816",
+   "name": "هراسة بطاطس ستانلس",
+   "price": 275,
+   "priceText": "275 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n816-1.jpg"
+   ],
+   "photo": "n816-1.jpg"
+  },
+  {
+   "id": "n815",
+   "name": "صينية خشب لذراع الكنبة بفتحة كوب",
+   "price": 495,
+   "priceText": "495 جنيه",
+   "cat": "other",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n815-1.jpg"
+   ],
+   "photo": "n815-1.jpg"
+  },
+  {
    "id": "n814",
    "name": "صندوق تخزين 16 لتر بكلبسات إغلاق",
    "price": 239,
