@@ -464,6 +464,14 @@ dl.specs dd{margin:0;font-size:14px}
 /* ---- item 3: photo slider, no library ---- */
 .photowrap .pslider{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:16px;max-height:600px}
 .photowrap .pslider::-webkit-scrollbar{display:none}
+/* wide screens: the gallery is the photo's own shape, capped and centred,
+   so a portrait shot fills its box instead of floating in empty space */
+@media (min-width:700px){
+  .photowrap{width:min(100%,calc(min(600px,70vh) * var(--ar,1)));aspect-ratio:var(--ar,1);margin-inline:auto}
+  .photowrap .pslider{max-height:none;height:100%}
+  .pslide img.photo{max-height:none;height:100%}
+  .photowrap>img.photo{width:100%;height:100%;object-fit:contain}
+}
 .pslide{margin:0;flex:0 0 100%;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;min-height:0}
 .pslide img.photo{width:100%;height:100%;display:block;max-height:600px;object-fit:contain}
 .pdots{display:flex;gap:6px;justify-content:center;margin:10px 0 0}

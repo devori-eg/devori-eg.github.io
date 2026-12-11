@@ -511,9 +511,21 @@
     });
   }
 
+  /* the wide-screen gallery takes the first photo's own shape */
+  function sizeGallery() {
+    var wrap = document.querySelector('.photowrap');
+    if (!wrap) { return; }
+    var im = wrap.querySelector('img.photo');
+    if (!im) { return; }
+    var w = +im.getAttribute('width') || im.naturalWidth || 0;
+    var h = +im.getAttribute('height') || im.naturalHeight || 0;
+    if (w > 0 && h > 0) { wrap.style.setProperty('--ar', (w / h).toFixed(4)); }
+  }
+
   function start() {
     applySoon();
     wireColourPick();
+    sizeGallery();
     watch();
     catalog();
     syncCart();
