@@ -602,3 +602,11 @@ dl.specs dd{margin:0;font-size:14px}
 .langsw{border:1px solid var(--hairline,#e6dccf);background:#fff;color:var(--ink,#241c15);border-radius:999px;padding:5px 10px;font:inherit;font-size:12px;font-weight:700;line-height:1.2;cursor:pointer;letter-spacing:.04em}
 .langsw:hover{border-color:var(--accent,#8a5a3b)}
 html[dir=ltr] body{text-align:left}
+
+/* wide screens: video block capped and centred like the gallery */
+@media (min-width:700px){
+  .pvideo{max-width:min(600px,100%);margin-inline:auto;overflow:visible}
+  .pvideo .videoplay{width:auto;background:none;margin-inline:auto}
+  .pvideo .videoplay img{width:auto;max-width:100%;max-height:70vh;margin-inline:auto;object-fit:cover}
+  .pvideo .clip{width:auto;max-width:100%;max-height:70vh;margin:14px auto 0}
+}
