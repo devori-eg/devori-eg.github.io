@@ -102,6 +102,7 @@
     <button class="btn ghost" id="home" type="button">الرئيسية</button>
     <button class="btn ghost" id="pages" type="button">الصفحات</button>
     <button class="btn ghost" id="newprod" type="button">+ منتج</button>
+    <button class="btn ghost" id="orders" type="button">الأوردرات<span class="badge" id="ordbadge" hidden></span></button>
     <button class="btn ghost" id="logout" type="button">خروج</button>
   </div>
 </div>
@@ -301,6 +302,19 @@
   <div class="in">
     <button class="btn" id="save" type="button">حفظ التغيير</button>
   </div>
+</div>
+
+<!-- orders -->
+<div class="wrap" id="ordview" hidden>
+  <div class="backrow">
+    <button class="back" id="ordback" type="button" aria-label="رجوع">›</button>
+    <h2>الأوردرات</h2>
+  </div>
+  <p class="muted" id="ordnote"></p>
+  <div class="err" id="orderr"></div>
+  <ul class="list" id="ordlist" style="margin-top:8px"></ul>
+  <div class="empty" id="ordempty" hidden>مفيش أوردر لسه.</div>
+  <button class="btn ghost" id="ordrefresh" type="button" style="margin:14px auto 0;display:block">حدّث القائمة</button>
 </div>
 
 <div class="toast" id="toast"><span></span></div>
@@ -1066,6 +1080,91 @@
       .then(function () { b.disabled = false; });
   });
 
+  /* ---------- orders ---------- */
+  var SEEN = 'devori_orders_seen';
+  function ordersSeen() { return parseInt(localStorage.getItem(SEEN) || '0', 10) || 0; }
+  function paintOrderBadge(total) {
+    var b = $('ordbadge');
+    if (!b) { return; }
+    var n = Math.max(0, (total || 0) - ordersSeen());
+    if (n > 0) { b.textContent = String(n); b.hidden = false; } else { b.hidden = true; }
+  }
+  function markOrdersSeen(total) { localStorage.setItem(SEEN, String(total || 0)); paintOrderBadge(total); }
+  function pingOrders() {
+    return fetch(API + '/rest/v1/rpc/orders_ping', {
+      method: 'POST',
+      headers: { apikey: KEY, 'Content-Type': 'application/json' },
+      body: '{}'
+    }).then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) { return j && typeof j.count === 'number' ? j.count : null; })
+      .catch(function () { return null; });
+  }
+  function orderStatus(s) {
+    var m = { 'new': 'جديد', 'confirmed': 'متأكد', 'shipped': 'اتشحن', 'done': 'خلص', 'cancelled': 'ملغي' };
+    return m[s] || (s || '—');
+  }
+  function fmtDate(iso) {
+    if (!iso) { return ''; }
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) { return iso; }
+    return d.toLocaleString('ar-EG', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+  }
+  function orderCard(o) {
+    var items = (o.cart || []).map(function (it) {
+      return escapeHtml(it.name || it.id || '') + (it.colour ? ' (' + escapeHtml(it.colour) + ')' : '') + ' ×' + (it.qty || 1);
+    }).join(' · ');
+    return '<li class="card" style="margin-bottom:10px">'
+      + '<div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline">'
+      + '<b>أوردر #' + escapeHtml(String(o.order_number || '')) + '</b>'
+      + '<span class="p">' + money(o.total) + '</span></div>'
+      + '<div class="muted">' + fmtDate(o.created_at) + ' · ' + escapeHtml(orderStatus(o.status))
+      + (o.payment_method ? ' · ' + escapeHtml(o.payment_method) : '') + '</div>'
+      + '<div style="margin-top:8px;font-weight:600">' + escapeHtml(o.name || '') + '</div>'
+      + '<div dir="ltr" style="text-align:right"><a href="tel:' + escapeHtml(o.phone || '') + '">' + escapeHtml(o.phone || '') + '</a></div>'
+      + '<div class="muted">' + escapeHtml(o.gov || '') + (o.address ? ' — ' + escapeHtml(o.address) : '') + '</div>'
+      + '<div class="muted" style="margin-top:6px">' + items + '</div>'
+      + '</li>';
+  }
+  function renderOrders(list, total) {
+    var ul = $('ordlist');
+    if (!list.length) {
+      ul.innerHTML = '';
+      $('ordempty').hidden = false;
+      $('ordnote').textContent = 'مفيش أوردر لسه.';
+      return;
+    }
+    $('ordempty').hidden = true;
+    $('ordnote').textContent = (total == null ? list.length : total) + ' أوردر، وآخر واحد ' + fmtDate(list[0].created_at) + '.';
+    ul.innerHTML = list.map(orderCard).join('');
+  }
+  function loadOrders() {
+    showErr($('orderr'), '');
+    $('ordnote').textContent = 'بنجيب الأوردرات…';
+    Promise.all([
+      api('/rest/v1/rpc/admin_orders', { method: 'POST', body: JSON.stringify({ p_limit: 200 }) })
+        .then(function (r) { if (!r.ok) { throw new Error('http'); } return r.json(); }),
+      pingOrders()
+    ]).then(function (res) {
+      var list = Array.isArray(res[0]) ? res[0] : [];
+      var total = (res[1] == null) ? list.length : res[1];
+      renderOrders(list, total);
+      markOrdersSeen(total);
+    }).catch(function () {
+      $('ordnote').textContent = '';
+      showErr($('orderr'), 'مش عارف أجيب الأوردرات دلوقتي. جرّب تحديث الصفحة.');
+    });
+  }
+  function openOrders() {
+    $('listview').hidden = true;
+    $('ordview').hidden = false;
+    window.scrollTo(0, 0);
+    loadOrders();
+  }
+  function closeOrders() { $('ordview').hidden = true; $('listview').hidden = false; }
+  $('orders').addEventListener('click', openOrders);
+  $('ordback').addEventListener('click', closeOrders);
+  $('ordrefresh').addEventListener('click', loadOrders);
+
   /* ---------- boot ---------- */
   function enter() {
     $('loginview').hidden = true;
@@ -1073,6 +1172,7 @@
     $('listview').hidden = false;
     loadCats();
     loadList(false);
+    pingOrders().then(function (n) { if (n != null) { paintOrderBadge(n); } });
   }
   function boot() {
     var s = session();
