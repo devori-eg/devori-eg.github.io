@@ -1,6 +1,36 @@
 {
  "products": [
   {
+   "id": "n819",
+   "name": "سخان قهوة كهربائي",
+   "price": 540,
+   "priceText": "540 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n819-1.jpg"
+   ],
+   "photo": "n819-1.jpg"
+  },
+  {
+   "id": "n818",
+   "name": "مج زجاج مضلع للآيس كوفي بغطاء وشفاطة",
+   "price": 130,
+   "priceText": "130 جنيه",
+   "cat": "cups",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n818-1.jpg"
+   ],
+   "photo": "n818-1.jpg"
+  },
+  {
    "id": "n817",
    "name": "طقم ٤ مجات بورسلين مضلع ٤٠٠ مل",
    "price": 299,
