@@ -1,6 +1,21 @@
 {
  "products": [
   {
+   "id": "n817",
+   "name": "طقم ٤ مجات بورسلين مضلع ٤٠٠ مل",
+   "price": 299,
+   "priceText": "299 جنيه",
+   "cat": "cups",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n817-1.jpg"
+   ],
+   "photo": "n817-1.jpg"
+  },
+  {
    "id": "n816",
    "name": "هراسة بطاطس ستانلس",
    "price": 275,
