@@ -1,6 +1,21 @@
 {
  "products": [
   {
+   "id": "n808",
+   "name": "علبة تحضير الزبادي اليوناني بمصفاتين وغطاء",
+   "price": 350,
+   "priceText": "350 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n808-1.jpg"
+   ],
+   "photo": "n808-1.jpg"
+  },
+  {
    "id": "n802",
    "name": "بولة بشكل كوباية آيس كريم",
    "price": 125,
