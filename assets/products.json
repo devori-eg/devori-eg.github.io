@@ -1,6 +1,66 @@
 {
  "products": [
   {
+   "id": "n839",
+   "name": "طقم جامع ديكور ٢ قطع أبيض ف جولد",
+   "price": 460,
+   "priceText": "460 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n839-1.jpg"
+   ],
+   "photo": "n839-1.jpg"
+  },
+  {
+   "id": "n838",
+   "name": "طبق تقديم فاكهة وتسالي اكليرك بغطا ومقبض جولد",
+   "price": 295,
+   "priceText": "295 جنيه",
+   "cat": "serve",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n838-1.jpg"
+   ],
+   "photo": "n838-1.jpg"
+  },
+  {
+   "id": "n837",
+   "name": "طقم قلوب زجاج على استاند دهبي",
+   "price": 330,
+   "priceText": "330 جنيه",
+   "cat": "serve",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n837-1.jpg"
+   ],
+   "photo": "n837-1.jpg"
+  },
+  {
+   "id": "n836",
+   "name": "طقم شاي كريستال - براد + 6 كوبايات",
+   "price": 415,
+   "priceText": "415 جنيه",
+   "cat": "serve",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n836-1.jpg"
+   ],
+   "photo": "n836-1.jpg"
+  },
+  {
    "id": "n835",
    "name": "كوفي كورنر خشب",
    "price": 480,
