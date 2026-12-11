@@ -1,6 +1,51 @@
 {
  "products": [
   {
+   "id": "n834",
+   "name": "دسبنسر عصير زجاج ٣٦٠٠ مل",
+   "price": 570,
+   "priceText": "570 جنيه",
+   "cat": "serve",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n834-1.jpg"
+   ],
+   "photo": "n834-1.jpg"
+  },
+  {
+   "id": "n833",
+   "name": "زجاجة مياه بتصميم فيونكة",
+   "price": 365,
+   "priceText": "365 جنيه",
+   "cat": "cups",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n833-1.jpg"
+   ],
+   "photo": "n833-1.jpg"
+  },
+  {
+   "id": "n832",
+   "name": "نشابة عجين ستانلس ١٥ سم",
+   "price": 250,
+   "priceText": "250 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n832-1.jpg"
+   ],
+   "photo": "n832-1.jpg"
+  },
+  {
    "id": "n831",
    "name": "مقص مطبخ بكسارة بندق",
    "price": 110,
@@ -15180,8 +15225,8 @@
   {
    "id": "chopper-3l",
    "name": "كبة كهربائية 3 لتر",
-   "price": 550,
-   "priceText": "550 جنيه",
+   "price": 525,
+   "priceText": "525 جنيه",
    "cat": "kitchen",
    "date": "2026-12-09",
    "new": true,
