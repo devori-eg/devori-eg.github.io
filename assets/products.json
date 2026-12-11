@@ -1,6 +1,51 @@
 {
  "products": [
   {
+   "id": "n823",
+   "name": "فانوس رمضان مربع خشب وزجاج",
+   "price": 399,
+   "priceText": "399 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n823-1.jpg"
+   ],
+   "photo": "n823-1.jpg"
+  },
+  {
+   "id": "n822",
+   "name": "هون ستانلس كبير بمغطى",
+   "price": 395,
+   "priceText": "395 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n822-1.jpg"
+   ],
+   "photo": "n822-1.jpg"
+  },
+  {
+   "id": "n821",
+   "name": "بولة بورسلين ١٢ سم",
+   "price": 135,
+   "priceText": "135 جنيه",
+   "cat": "serve",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n821-1.jpg"
+   ],
+   "photo": "n821-1.jpg"
+  },
+  {
    "id": "n820",
    "name": "طقم سكاكين ٣٢ قطعة بعلبة",
    "price": 2150,
