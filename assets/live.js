@@ -176,6 +176,13 @@
     var isRange = card.hasAttribute('data-range');
     var nm = card.querySelector('.name');
     if (nm && r.name && nm.textContent !== r.name) { nm.textContent = r.name; }
+    if (RANGE[id]) {
+      var prr = card.querySelector('.price');
+      if (prr && r.price != null) { prr.textContent = 'من ' + r.price + ' جنيه'; }
+      var ab = card.querySelector('[data-add]');
+      if (ab && ab.parentNode) { ab.parentNode.removeChild(ab); }
+      return;
+    }
     var pr = card.querySelector('.price');
     if (pr && !isRange) {
       var h = priceHTML(pr.innerHTML, r.price, r);
@@ -216,12 +223,22 @@
     var m = /\/c\/([a-z]+)\.html$/.exec(location.pathname);
     return m ? m[1] : '';
   }
+  /* one page, many sizes: the card shows the lowest price and no add button */
+  var RANGE = { n850: 1 };
+
   function cardHTML(r) {
     var href = (r.has_page === false)
       ? BASE + 'p.html?id=' + encodeURIComponent(r.id)
       : BASE + 'p/' + r.id + '.html';
     var ph = imgSrc(r.photo || (r.photos && r.photos[0]));
     var price = (r.price == null ? 0 : r.price);
+    if (RANGE[r.id]) {
+      return '<li class="card" data-id="' + r.id + '" data-range="1" data-live-new="1">'
+        + (r.is_new ? '<span class="newtag">جديد</span>' : '')
+        + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(r.name) + '" loading="lazy" decoding="async"></span>'
+        + '<span class="name">' + esc(r.name) + '</span><span class="price">من ' + price + ' جنيه</span></a>'
+        + '<button class="fav" type="button" data-fav="' + r.id + '" aria-label="ضيفي للمفضلة">♡</button></li>';
+    }
     var old = '<s>' + struck(price, r) + ' جنيه</s> ';
     return '<li class="card" data-id="' + r.id + '" data-live-new="1">'
       + (r.is_new ? '<span class="newtag">جديد</span>' : '')

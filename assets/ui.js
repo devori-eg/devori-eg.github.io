@@ -205,6 +205,7 @@
         + '<img src="' + esc(it.photo) + '" alt=""></a>'
         + '<div class="cinfo"><a class="cname" href="' + BASE + 'p/' + it.id + '.html">' + esc(it.name) + '</a>'
         + (it.colour ? '<p class="ccolour">اللون: ' + esc(it.colour) + '</p>' : '')
+        + (it.size ? '<p class="ccolour">المقاس: ' + esc(it.size) + '</p>' : '')
         + '<p class="cprice">' + (window.dvOld ? '<s>' + money(dvOld(it.price, it.id)) + '</s> ' : '') + money(it.price) + ' للقطعة</p>'
         + '<div class="qty"><button type="button" data-dec="' + lk + '" aria-label="أقل">−</button>'
         + '<span>' + it.qty + '</span>'
@@ -310,7 +311,9 @@
       photo: a.getAttribute('data-photo') || '',
       qty: 1
     };
-    item.k = item.id;
+    var _sz = a.getAttribute('data-size') || '';
+    if (_sz) { item.size = _sz; }
+    item.k = item.id + (_sz ? '|' + _sz : '');
     var v = cart(), hit = null;
     v.forEach(function (x) { if ((x.k || x.id) === item.k) { hit = x; } });
     if (hit) { hit.qty = (hit.qty || 1) + 1; } else { v.push(item); }

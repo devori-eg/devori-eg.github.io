@@ -79,6 +79,13 @@
     var on = isFav(p.id) ? ' on' : '';
     var fresh = p.new ? '<span class="newtag">جديد</span>' : '';
     if (p.best) { fresh += '<span class="newtag besttag">الأكثر مبيعًا</span>'; }
+    if (p.range) {
+      return '<li class="card" data-id="' + p.id + '" data-range="1">' + fresh +
+        '<a class="tile" href="' + BASE + 'p/' + p.id + '.html">' +
+        '<span class="thumb"><img src="' + BASE + 'assets/photos/' + p.photo + '" alt="' + p.name.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
+        '<span class="name">' + p.name + '</span><span class="price">من ' + p.price + ' جنيه</span></a>' +
+        '<button class="fav' + on + '" type="button" data-fav="' + p.id + '" aria-label="ضيفي للمفضلة">' + (on ? '♥' : '♡') + '</button></li>';
+    }
     return '<li class="card" data-id="' + p.id + '">' + fresh +
       '<a class="tile" href="' + BASE + 'p/' + p.id + '.html">' +
       '<span class="thumb"><img src="' + BASE + 'assets/photos/' + p.photo + '" alt="' + p.name.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
