@@ -1,6 +1,21 @@
 {
  "products": [
   {
+   "id": "n776",
+   "name": "أكياس حلواني للاستخدام مرة واحدة ١٠٠ كيس",
+   "price": 105,
+   "priceText": "105 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n776-1.jpg"
+   ],
+   "photo": "n776-1.jpg"
+  },
+  {
    "id": "n775",
    "name": "مساحة أرضيات باركيه ببخاخة و٢ غيار",
    "price": 260,
