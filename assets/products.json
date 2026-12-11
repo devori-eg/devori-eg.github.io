@@ -1,6 +1,37 @@
 {
  "products": [
   {
+   "id": "n842",
+   "name": "براد استيل صفارة ٢.٥ لتر",
+   "price": 630,
+   "priceText": "630 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n842-1.jpg",
+    "n842-2.jpg"
+   ],
+   "photo": "n842-1.jpg"
+  },
+  {
+   "id": "n841",
+   "name": "براد استيل صفارة ٣ لتر",
+   "price": 900,
+   "priceText": "900 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n841-1.jpg"
+   ],
+   "photo": "n841-1.jpg"
+  },
+  {
    "id": "n840",
    "name": "ترابيزة وصينية فطار خشب بامبو ٦٠×٣٠ سم باللون الأسود",
    "price": 460,
