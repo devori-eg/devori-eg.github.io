@@ -1,6 +1,22 @@
 {
  "products": [
   {
+   "id": "n790",
+   "name": "قطاعة و مجفف خضار متعدد الاستخدامات ٥ شفرات",
+   "price": 849,
+   "priceText": "849 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n790-1.jpg",
+    "n790-2.jpg"
+   ],
+   "photo": "n790-1.jpg"
+  },
+  {
    "id": "n675",
    "name": "تقويم رمضان ديكوري هلال ومآذن",
    "price": 650,
