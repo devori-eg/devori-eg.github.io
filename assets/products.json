@@ -1,6 +1,66 @@
 {
  "products": [
   {
+   "id": "n789",
+   "name": "مبخرة بورسلين بخط عربي أبيض وأسود",
+   "price": 325,
+   "priceText": "325 جنيه",
+   "cat": "decor",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n789-1.jpg"
+   ],
+   "photo": "n789-1.jpg"
+  },
+  {
+   "id": "n788",
+   "name": "مبخرة هرمية حجرية",
+   "price": 299,
+   "priceText": "299 جنيه",
+   "cat": "decor",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n788-1.jpg"
+   ],
+   "photo": "n788-1.jpg"
+  },
+  {
+   "id": "n787",
+   "name": "قطعة ديكور رمضان على قاعدة حجرية",
+   "price": 250,
+   "priceText": "250 جنيه",
+   "cat": "decor",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n787-1.jpg"
+   ],
+   "photo": "n787-1.jpg"
+  },
+  {
+   "id": "n786",
+   "name": "طقم ديكوري مأذنة طويلة ومسجد",
+   "price": 3000,
+   "priceText": "3000 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n786-1.jpg"
+   ],
+   "photo": "n786-1.jpg"
+  },
+  {
    "id": "n785",
    "name": "فانوس مئذنة كريمي مضيء ٦٠ سم",
    "price": 1850,
