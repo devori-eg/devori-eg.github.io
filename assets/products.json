@@ -1,6 +1,66 @@
 {
  "products": [
   {
+   "id": "n814",
+   "name": "صندوق تخزين 16 لتر بكلبسات إغلاق",
+   "price": 239,
+   "priceText": "239 جنيه",
+   "cat": "storage",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n814-1.jpg"
+   ],
+   "photo": "n814-1.jpg"
+  },
+  {
+   "id": "n813",
+   "name": "فرشاة سلك ٢ في ١ لتنظيف البوتجاز والشواية",
+   "price": 75,
+   "priceText": "75 جنيه",
+   "cat": "clean",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n813-1.jpg"
+   ],
+   "photo": "n813-1.jpg"
+  },
+  {
+   "id": "n812",
+   "name": "صفاية تحمير سلك بمقبض خشبي ١٤ سم",
+   "price": 125,
+   "priceText": "125 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n812-1.jpg"
+   ],
+   "photo": "n812-1.jpg"
+  },
+  {
+   "id": "n811",
+   "name": "طقم ٦ بولات زجاج مربعة بطبعة تول",
+   "price": 210,
+   "priceText": "210 جنيه",
+   "cat": "cups",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n811-1.jpg"
+   ],
+   "photo": "n811-1.jpg"
+  },
+  {
    "id": "n810",
    "name": "طقم ٦ كاسات آيس كريم زجاج بشكل كوب",
    "price": 240,
