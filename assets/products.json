@@ -9105,6 +9105,21 @@
    "photo": "n395.jpg"
   },
   {
+   "id": "n396",
+   "name": "فانوس",
+   "price": 250,
+   "priceText": "250 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-05",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n396.jpg"
+   ],
+   "photo": "n396.jpg"
+  },
+  {
    "id": "n397",
    "name": "علبة مناديل مودرن",
    "price": 275,
