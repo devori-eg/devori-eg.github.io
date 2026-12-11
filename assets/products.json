@@ -1,6 +1,66 @@
 {
  "products": [
   {
+   "id": "n831",
+   "name": "مقص مطبخ بكسارة بندق",
+   "price": 110,
+   "priceText": "110 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n831-1.jpg"
+   ],
+   "photo": "n831-1.jpg"
+  },
+  {
+   "id": "n830",
+   "name": "مقص مطبخ",
+   "price": 115,
+   "priceText": "115 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n830-1.jpg"
+   ],
+   "photo": "n830-1.jpg"
+  },
+  {
+   "id": "n829",
+   "name": "طقم طاسات جرانيت ٣ قطع بيد خشب",
+   "price": 1650,
+   "priceText": "1650 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n829-1.jpg"
+   ],
+   "photo": "n829-1.jpg"
+  },
+  {
+   "id": "n828",
+   "name": "بولة شوربه فخار ١٤ سم",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "serve",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n828-1.jpg"
+   ],
+   "photo": "n828-1.jpg"
+  },
+  {
    "id": "n827",
    "name": "طقم مأذنة ٢ قطع خشب وأكريليك",
    "price": 500,
