@@ -15612,6 +15612,51 @@
     "n846-1.jpg"
    ],
    "photo": "n846-1.jpg"
+  },
+  {
+   "id": "n847",
+   "name": "طقم أطباق خشب سرسوع أربع مقاسات",
+   "price": 725,
+   "priceText": "725 جنيه",
+   "cat": "serve",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n847-1.jpg"
+   ],
+   "photo": "n847-1.jpg"
+  },
+  {
+   "id": "n848",
+   "name": "كوباية زجاج بغطا وشفاطة",
+   "price": 80,
+   "priceText": "80 جنيه",
+   "cat": "cups",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n848-1.jpg"
+   ],
+   "photo": "n848-1.jpg"
+  },
+  {
+   "id": "n849",
+   "name": "وايبس مناديل مبللة للأحذية",
+   "price": 65,
+   "priceText": "65 جنيه",
+   "cat": "clean",
+   "date": "2026-12-11",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n849-1.jpg"
+   ],
+   "photo": "n849-1.jpg"
   }
  ]
 }
