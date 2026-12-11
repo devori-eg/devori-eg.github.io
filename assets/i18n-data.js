@@ -2431,5 +2431,11 @@ window.DVI18N_SENT = {
 "زجاج كريستال بغطاء، للحلويات أو التوزيعات، والحجم كبير. السعر للحجم الكبير بس، والحجم الأصغر اللي في الصورة مش داخل معاه.": "Crystal glass with a lid, for candy or favours, in the large size. The price is for the large size only, and the smaller one in the photo is not included.",
 "أربع أدوار مدورة ومثقبة، باللون الأسود، ينفع للبلكونة أو الحمام أو المطبخ، وللفواكه والتقديم. الأغراض اللي في الصور مش داخلة معاه.": "Four round perforated tiers in black, for the balcony, bathroom or kitchen, and for fruit or serving. The items in the photos are not included.",
 "سطح خشبي بشكل فراشة على قاعدة حديد أسود، سطحها ⁦٤٠‎×‎٣٠⁩ سم وارتفاعها ٦٠ سم، وبتدخل تحت الكنبة أو السرير. الأغراض اللي في الصور مش داخلة معاها.": "A wooden butterfly-shaped top on a black metal base, with a 40×30 cm top and 60 cm high, and it slides under a sofa or bed. The items in the photos are not included.",
-"سطحها ⁦٤٠‎×‎٣٠⁩ سم وارتفاعها ٦٠ سم، ودي المقاسات اللي عندنا من المورد.": "The top is 40×30 cm and it is 60 cm high, which is the size we have from the supplier."
+"سطحها ⁦٤٠‎×‎٣٠⁩ سم وارتفاعها ٦٠ سم، ودي المقاسات اللي عندنا من المورد.": "The top is 40×30 cm and it is 60 cm high, which is the size we have from the supplier.",
+"تابعي أوردرك": "Track your order",
+"عشان تعرفي أوردرك وصل لفين، ابعتي لنا رقم الأوردر على واتساب وهنرد عليك بحالته.": "To see where your order has got to, send us the order number on WhatsApp and we'll reply with its status.",
+"ابعتي رقم الأوردر على واتساب": "Send the order number on WhatsApp",
+"رقم المتجر على واتساب:": "Shop number on WhatsApp:",
+"رقم الأوردر بيظهر لك آخر ما تسجلي الطلب. لو مش لاقيته، ابعتي لنا اسمك ورقم الموبايل اللي طلبتي بيه.": "Your order number appears when you place the order. If you can't find it, send us your name and the mobile number you ordered with.",
+"ابعتي رقم الأوردر على واتساب وهنقولك أوردرك وصل لفين.": "Send the order number on WhatsApp and we'll tell you where your order has got to.",
 };
