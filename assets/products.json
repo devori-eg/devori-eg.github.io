@@ -16352,6 +16352,63 @@
     "n897-1.jpg"
    ],
    "photo": "n897-1.jpg"
+  },
+  {
+   "id": "n898",
+   "name": "صينية تقديم خشب مدورة",
+   "price": 525,
+   "priceText": "525 جنيه",
+   "cat": "serve",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n898-1.jpg"
+   ],
+   "photo": "n898-1.jpg",
+   "variants": [
+    {
+     "size": "٣٥ سم",
+     "price": 525,
+     "strike": 656
+    },
+    {
+     "size": "٤٠ سم",
+     "price": 600,
+     "strike": 750
+    }
+   ]
+  },
+  {
+   "id": "n899",
+   "name": "زجاجة زيت وخل زجاج بفلين",
+   "price": 95,
+   "priceText": "95 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n899-1.jpg"
+   ],
+   "photo": "n899-1.jpg"
+  },
+  {
+   "id": "n900",
+   "name": "طقم قارورة و٦ كاسات كريستال",
+   "price": 925,
+   "priceText": "925 جنيه",
+   "cat": "serve",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n900-1.jpg"
+   ],
+   "photo": "n900-1.jpg"
   }
  ]
 }
