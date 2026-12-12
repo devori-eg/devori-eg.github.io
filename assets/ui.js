@@ -69,7 +69,15 @@
     + '<input id="sovq" name="q" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="دوّري على منتج" aria-label="ابحثي في المنتجات">'
     + '<button class="search-submit" type="submit">بحث</button></form>'
     + '<button class="sovcancel" type="button" data-searchclose>إلغاء</button></div>'
-    + '<div class="sovbody"><div id="sovseen"></div><ul class="sovres" id="sovres"></ul>'
+    + '<div class="sovbody">'
+    + '<div data-isroot id="sovis"><div class="isbox">'
+    + '<h2>أو دوّري بالصورة</h2>'
+    + '<p class="isnote">ارفعي صورة الحاجة اللي بتدوري عليها، وهنجيب لك أقرب المنتجات اللي عندنا. أول مرة بس بتاخد شوية وقت.</p>'
+    + '<div class="ispick"><button type="button" class="isbtn">اختاري صورة</button><span class="ispreview"></span></div>'
+    + '<input type="file" accept="image/*" hidden><p class="isstatus" hidden></p></div>'
+    + '<div class="isresults" hidden><h2>أقرب المنتجات لصورتك <button type="button" class="isclear">امسحي الصورة</button></h2>'
+    + '<ul class="grid"></ul></div></div>'
+    + '<div id="sovseen"></div><ul class="sovres" id="sovres"></ul>'
     + '<p class="sovempty" id="sovempty" hidden>مفيش منتج بالاسم ده. جرّبي كلمة تانية.</p></div>';
   document.body.appendChild(sov);
   var sovq = sov.querySelector('#sovq');
@@ -129,8 +137,19 @@
       sovempty.hidden = true;
     });
   }
+  var isLoaded = false;
+  function loadImageSearch() {
+    if (isLoaded) { return; }
+    isLoaded = true;
+    var sc = document.createElement('script');
+    sc.defer = true;
+    sc.src = BASE + 'assets/imgsearch.js?v=1d0a338e';
+    sc.onload = function () { if (window.__IS) { window.__IS.init(); } };
+    document.head.appendChild(sc);
+  }
   function searchOpen(on) {
     sov.hidden = !on;
+    if (on) { loadImageSearch(); }
     lock(on);
     var b = document.querySelector('.searchopen');
     if (b) { b.setAttribute('aria-expanded', on ? 'true' : 'false'); }

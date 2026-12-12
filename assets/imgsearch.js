@@ -1,16 +1,41 @@
 /* Devori: search by image. Plain JS, no build step.
    Nothing here loads until the visitor chooses a photo: the model, the vectors
-   and the index are all fetched on the first pick, then cached by the browser. */
+   and the index are all fetched on the first pick, then cached by the browser.
+   One file serves every place that offers the control: each box is a
+   [data-isroot] wrapper holding its own button, status and results grid. */
 (function () {
   var ORT_VER = '1.22.0';
   var ORT_BASE = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@' + ORT_VER + '/dist/';
   var MODEL = 'assets/models/mobileclip-s0/vision_model.onnx';
   var DIM = 512, TOPK = 24;
-  var session = null, ort = null, vecs = null, index = null, busy = false;
+  var session = null, ort = null, vecs = null, index = null, prodList = null;
+  var busy = {};
 
-  function $(id) { return document.getElementById(id); }
-  function say(s, tail) {
-    var e = $('isstatus'); if (!e) { return; }
+  var CSS = '.isbox{background:#fff;border:1px solid var(--hairline);border-radius:14px;padding:14px;margin:0 0 14px}'
+    + '.isbox h2{margin:0 0 6px;font-size:15px}'
+    + '.isnote{margin:0 0 12px;font-size:13px;color:#6b6259;line-height:1.6}'
+    + '.ispick{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}'
+    + '.isbtn{min-height:44px;padding:0 16px;font:inherit;font-size:14px;font-weight:600;color:#fff;background:var(--accent);border:0;border-radius:10px}'
+    + '.ispreview img{width:72px;height:72px;object-fit:cover;border-radius:10px;border:1px solid var(--hairline);display:block}'
+    + '.isstatus{margin:12px 0 0;font-size:13px;color:#6b6259}'
+    + '.isresults h2{margin:18px 0 10px;font-size:16px}'
+    + '.isclear{background:none;border:0;padding:0;font:inherit;font-size:13px;color:var(--accent);text-decoration:underline}'
+    + 'body.isimg .result-tools,body.isimg #grid,body.isimg #empty{display:none}'
+    + 'body.isimg .sovres,body.isimg #sovseen{display:none}'
+    + '.searchov .isbox{border:0;border-bottom:1px solid var(--hairline);border-radius:0;padding:0 0 12px;margin:0 0 12px;background:transparent}'
+    + '.searchov .isbox h2{font-size:14px}'
+    + '.searchov .isresults{margin:0 0 8px}'
+    + '.searchov .isresults h2{font-size:15px;margin:6px 0 10px}';
+  function css() {
+    if (document.getElementById('iscss')) { return; }
+    var st = document.createElement('style');
+    st.id = 'iscss'; st.textContent = CSS;
+    document.head.appendChild(st);
+  }
+
+  function pick(root, sel) { return root.querySelector(sel); }
+  function say(root, s, tail) {
+    var e = pick(root, '.isstatus'); if (!e) { return; }
     if (!s) { e.hidden = true; return; }
     e.hidden = false; e.textContent = s;
     if (tail) { var b = document.createElement('b'); b.style.fontWeight = '400'; b.textContent = tail; e.appendChild(b); }
@@ -53,14 +78,14 @@
     });
   }
 
-  function loadModel() {
+  function loadModel(root) {
     if (session) { return Promise.resolve(); }
     return import(ORT_BASE + 'ort.wasm.min.mjs').then(function (m) {
       ort = m;
       ort.env.wasm.wasmPaths = ORT_BASE;
       ort.env.wasm.numThreads = 1;  /* GitHub Pages cannot send COOP/COEP, so no threads */
       return fetchProgress(MODEL, function (got, total) {
-        say('بنجهّز البحث بالصورة...', total ? ' ' + Math.round(100 * got / total) + '%' : '');
+        say(root, 'بنجهّز البحث بالصورة...', total ? ' ' + Math.round(100 * got / total) + '%' : '');
       });
     }).then(function (buf) {
       return ort.InferenceSession.create(new Uint8Array(buf), { executionProviders: ['wasm'], graphOptimizationLevel: 'all' });
@@ -111,55 +136,72 @@
   function card(prod) {
     var photo = (prod.photos && prod.photos[0]) || prod.photo;
     var name = String(prod.name || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
-    return '<li class="card"><a class="tile" href="p/' + prod.id + '.html">'
+    var href = (prod.has_page === false ? 'p.html?id=' + encodeURIComponent(prod.id) : 'p/' + prod.id + '.html');
+    return '<li class="card"><a class="tile" href="' + href + '">'
       + '<span class="thumb"><img src="assets/photos/' + photo + '" alt="' + name + '" loading="lazy" decoding="async"></span>'
       + '<span class="name">' + name + '</span><span class="price">' + (prod.priceText || (prod.price + ' جنيه')) + '</span></a></li>';
   }
 
-  function clearResults() {
-    var g = $('isgrid'); if (g) { g.innerHTML = ''; }
-    var box = $('isresults'); if (box) { box.hidden = true; }
-    var pre = $('ispreview'); if (pre) { pre.innerHTML = ''; }
-    var f = $('isfile'); if (f) { f.value = ''; }
+  function clearResults(root) {
+    var g = pick(root, '.isresults ul'); if (g) { g.innerHTML = ''; }
+    var box = pick(root, '.isresults'); if (box) { box.hidden = true; }
+    var pre = pick(root, '.ispreview'); if (pre) { pre.innerHTML = ''; }
+    var f = pick(root, 'input[type=file]'); if (f) { f.value = ''; }
     document.body.classList.remove('isimg');
-    say('');
+    say(root, '');
   }
 
-  function run(file) {
-    if (busy) { return Promise.resolve(); }
-    busy = true;
-    var pre = $('ispreview');
-    pre.innerHTML = '';
-    var im = document.createElement('img'); im.src = URL.createObjectURL(file); pre.appendChild(im);
-    say('بنقرا الصورة...');
-    return loadIndex().then(loadModel).then(function () {
-      say('بندوّر على أقرب حاجة...');
+  function run(root, file) {
+    if (busy[root.id] ) { return Promise.resolve(); }
+    busy[root.id] = true;
+    var pre = pick(root, '.ispreview');
+    if (pre) { pre.innerHTML = ''; var im = document.createElement('img'); im.src = URL.createObjectURL(file); pre.appendChild(im); }
+    say(root, 'بنقرا الصورة...');
+    return loadIndex().then(function () { return loadModel(root); }).then(function () {
+      say(root, 'بندوّر على أقرب حاجة...');
       return embed(file);
     }).then(function (u) {
       var hits = search(u);
-      return fetch('assets/products.json').then(function (r) { return r.json(); }).then(function (j) {
+      var get = prodList ? Promise.resolve(prodList) : fetch('assets/products.json').then(function (r) { return r.json(); }).then(function (j) { prodList = j; return j; });
+      return get.then(function (j) {
         var byId = {};
         j.products.forEach(function (p) { byId[p.id] = p; });
-        $('isgrid').innerHTML = hits.map(function (id) { return byId[id] ? card(byId[id]) : ''; }).join('');
-        $('isresults').hidden = false;
+        var grid = pick(root, '.isresults ul');
+        if (grid) { grid.innerHTML = hits.map(function (id) { return byId[id] ? card(byId[id]) : ''; }).join(''); }
+        var box = pick(root, '.isresults');
+        if (box) { box.hidden = false; }
         document.body.classList.add('isimg');
-        say('');
-        busy = false;
+        say(root, '');
+        busy[root.id] = false;
         return hits;
       });
     }).catch(function (e) {
-      busy = false;
-      say('معلش، مقدرناش نقرا الصورة دي. جرّبي صورة تانية.');
+      busy[root.id] = false;
+      say(root, 'معلش، مقدرناش نقرا الصورة دي. جرّبي صورة تانية.');
       throw e;
     });
   }
 
-  document.addEventListener('DOMContentLoaded', function () {
-    var pick = $('ispick'), input = $('isfile'), clr = $('isclear');
-    if (!pick || !input) { return; }
-    pick.addEventListener('click', function () { input.click(); });
-    input.addEventListener('change', function () { if (input.files && input.files[0]) { run(input.files[0]); } });
-    if (clr) { clr.addEventListener('click', clearResults); }
-    window.__IS = { run: run, clear: clearResults };
-  });
+  function wire(root) {
+    if (root.__iswired) { return; }
+    root.__iswired = true;
+    var btn = pick(root, '.isbtn'), input = pick(root, 'input[type=file]'), clr = pick(root, '.isclear');
+    if (!btn || !input) { return; }
+    btn.addEventListener('click', function () { input.click(); });
+    input.addEventListener('change', function () { if (input.files && input.files[0]) { run(root, input.files[0]); } });
+    if (clr) { clr.addEventListener('click', function () { clearResults(root); }); }
+  }
+
+  function init() {
+    css();
+    var roots = document.querySelectorAll('[data-isroot]');
+    for (var i = 0; i < roots.length; i++) { wire(roots[i]); }
+  }
+
+  window.__IS = { init: init, run: run, clear: clearResults };
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
 })();
