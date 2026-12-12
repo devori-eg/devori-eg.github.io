@@ -16103,6 +16103,36 @@
     "n882-1.jpg"
    ],
    "photo": "n882-1.jpg"
+  },
+  {
+   "id": "n883",
+   "name": "بلانشة بامبو بصينية استانلس",
+   "price": 500,
+   "priceText": "500 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n883-1.jpg"
+   ],
+   "photo": "n883-1.jpg"
+  },
+  {
+   "id": "n884",
+   "name": "هون جرانيت",
+   "price": 380,
+   "priceText": "380 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n884-1.jpg"
+   ],
+   "photo": "n884-1.jpg"
   }
  ]
 }
