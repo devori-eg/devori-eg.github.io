@@ -2958,37 +2958,6 @@
    "photo": "m154-1.jpg"
   },
   {
-   "id": "m153",
-   "name": "باسكت تخزين مربع كبير 50×40×48 سم",
-   "price": 349,
-   "priceText": "349 جنيه",
-   "cat": "storage",
-   "date": "2026-12-09",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "m153-1.jpg"
-   ],
-   "photo": "m153-1.jpg"
-  },
-  {
-   "id": "m152",
-   "name": "باسكت تخزين 35×40 سم",
-   "price": 275,
-   "priceText": "275 جنيه",
-   "cat": "storage",
-   "date": "2026-12-09",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "m152-1.jpg",
-    "m152-2.jpg"
-   ],
-   "photo": "m152-1.jpg"
-  },
-  {
    "id": "m151",
    "name": "طقم بولات زجاج كناري ساده 3 قطع",
    "price": 260,
@@ -5420,21 +5389,6 @@
     "n117.jpg"
    ],
    "photo": "n117.jpg"
-  },
-  {
-   "id": "n118",
-   "name": "مروحة وتربروف برسومات كرتونية",
-   "price": 75,
-   "priceText": "75 جنيه",
-   "cat": "other",
-   "date": "2026-11-25",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "n118.jpg"
-   ],
-   "photo": "n118.jpg"
   },
   {
    "id": "n119",
@@ -8846,23 +8800,6 @@
     "n370-2.jpg"
    ],
    "photo": "n370-2.jpg"
-  },
-  {
-   "id": "n371",
-   "name": "مج برسومات كرتونية",
-   "price": 460,
-   "priceText": "460 جنيه",
-   "cat": "cups",
-   "date": "2026-11-18",
-   "new": false,
-   "best": false,
-   "specs": {
-    "السعة": "500 ملي"
-   },
-   "photos": [
-    "n371.jpg"
-   ],
-   "photo": "n371.jpg"
   },
   {
    "id": "n372",
