@@ -119,12 +119,31 @@
     });
     /* "new arrivals" is drawn from the same catalogue as the home page, newest
        first, so the page never needs a manual rebuild when products are added */
+    function newestFirst(a, b) {
+      if (a.date !== b.date) { return a.date < b.date ? 1 : -1; }
+      return a.p.id < b.p.id ? 1 : (a.p.id > b.p.id ? -1 : 0);
+    }
+    /* the struck price a card would really show, on the site's own rule */
+    function struckOf(p) {
+      var o = p && p.specs ? +p.specs.old_price : 0;
+      if (o && o > p.price) { return o; }
+      return window.dvOld ? window.dvOld(p.price, p.id) : Math.floor(p.price * 1.25 + 0.5);
+    }
     if (PAGESCOPE === 'new') {
-      all.sort(function (a, b) {
-        if (a.date !== b.date) { return a.date < b.date ? 1 : -1; }
-        return a.p.id < b.p.id ? 1 : (a.p.id > b.p.id ? -1 : 0);
-      });
+      all.sort(newestFirst);
       all = all.slice(0, 96);
+    }
+    /* best sellers follow the catalogue's own best-seller flag */
+    if (PAGESCOPE === 'best') {
+      all = all.filter(function (d) { return d.p.best; }).sort(newestFirst);
+    }
+    /* a sale page may only carry products that really show a struck price */
+    if (PAGESCOPE === 'sale') {
+      /* range products show a from-price with no struck price, so they stay off */
+      all = all.filter(function (d) {
+        var v = window.DV_VARIANTS || {};
+        return !v[d.p.id] && struckOf(d.p) > d.price;
+      }).sort(newestFirst);
     }
     if (PAGESCOPE === 'static' && grid) {
       var keepIds = [].map.call(grid.querySelectorAll('.card[data-id]'), function (c) { return c.getAttribute('data-id'); });

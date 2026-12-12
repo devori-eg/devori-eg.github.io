@@ -246,6 +246,7 @@
      shows the lowest price on its card and no add button. The list itself
      lives in products.json, so a new size range is data, not code. */
   var VARIANTS = {};
+  window.DV_VARIANTS = VARIANTS;
   function rangeOf(id) { return VARIANTS[id] || null; }
 
   function cardHTML(r) {
