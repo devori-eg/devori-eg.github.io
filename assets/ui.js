@@ -433,6 +433,6 @@
     return d;
   }
   var to = ship(5);
-  el.textContent = 'اطلبي دلوقتي واستلم قبل ' + arNum(to.getDate()) + ' ' + MONTHS[to.getMonth()];
+  el.textContent = 'اطلبي دلوقتي واستلمي قبل ' + arNum(to.getDate()) + ' ' + MONTHS[to.getMonth()];
   el.hidden = false;
 })();
