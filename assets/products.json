@@ -16235,6 +16235,108 @@
      "strike": 163
     }
    ]
+  },
+  {
+   "id": "n891",
+   "name": "طقم استكانة زجاج ٦ قطع بقواعد خشب",
+   "price": 800,
+   "priceText": "800 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n891-1.jpg"
+   ],
+   "photo": "n891-1.jpg"
+  },
+  {
+   "id": "n893",
+   "name": "براد صاج مستورد ١٢٠٠ مللي",
+   "price": 649,
+   "priceText": "649 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n893-1.jpg"
+   ],
+   "photo": "n893-1.jpg"
+  },
+  {
+   "id": "n894",
+   "name": "طقم سيليكون للفرن قفاز وحامل أواني",
+   "price": 340,
+   "priceText": "340 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n894-1.jpg"
+   ],
+   "photo": "n894-1.jpg"
+  },
+  {
+   "id": "n895",
+   "name": "طقم كاسات زجاج ٦ قطع ٣٠٠ مل",
+   "price": 850,
+   "priceText": "850 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n895-1.jpg"
+   ],
+   "photo": "n895-1.jpg"
+  },
+  {
+   "id": "n896",
+   "name": "طقم علب حفظ طعام فريش بوكس",
+   "price": 540,
+   "priceText": "540 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n896-1.jpg"
+   ],
+   "photo": "n896-1.jpg"
+  },
+  {
+   "id": "n892",
+   "name": "براد صاج بيد خشب",
+   "price": 800,
+   "priceText": "800 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n892-1.jpg"
+   ],
+   "photo": "n892-1.jpg",
+   "variants": [
+    {
+     "size": "١٣٠٠ مللي",
+     "price": 800,
+     "strike": 1000
+    },
+    {
+     "size": "٢ لتر",
+     "price": 900,
+     "strike": 1125
+    }
+   ]
   }
  ]
 }
