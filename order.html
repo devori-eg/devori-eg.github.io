@@ -20,7 +20,7 @@
 <script>(function(){var bar=document.querySelector(".annbar");if(!bar)return;var run=bar.querySelector(".annbar-run");var seq=run.innerHTML;function expired(){var e=bar.querySelectorAll(".annbar-item[data-until]");for(var i=0;i<e.length;i++){var u=e[i].getAttribute("data-until");if(Date.now()>new Date(u).getTime()){e[i].parentNode.removeChild(e[i])}}}expired();if(!run.querySelector(".annbar-item")){if(bar.parentNode)bar.parentNode.removeChild(bar);return}if(!run.querySelector(".annbar-item.first")){var f0=run.querySelector(".annbar-item");if(f0){f0.className+=" first"}}var clean=run.innerHTML;function fill(){var vw=document.documentElement.clientWidth||window.innerWidth||390;if(!(vw>0)||vw>700){vw=390}run.style.setProperty("--shift","0px");run.innerHTML=clean;var one=run.scrollWidth||1;var need=vw*2+one;var copies=Math.min(4,Math.max(2,Math.ceil(need/one)));var html="";for(var i=0;i<copies;i++){html+=clean}run.innerHTML=html;run.style.setProperty("--shift",one+"px");run.style.setProperty("--dur",Math.max(20,Math.round(one/40))+"s")}fill();var t=null;window.addEventListener("resize",function(){clearTimeout(t);t=setTimeout(fill,300)});})();</script><header class="stick"><button class="iconbtn menuopen" type="button" aria-label="الأقسام" aria-controls="menu" aria-expanded="false">☰</button><a class="brandmark" href="index.html">ديفوري</a><button class="iconbtn searchopen" type="button" aria-label="ابحثي" aria-controls="searchov" aria-expanded="false">⌕</button><a class="cartlink" href="cart.html" data-cartopen>السلة <b id="cartn" hidden>0</b></a></header>
 <script>window.DEVORI_PROMO={code:"DEVORI50",amt:50,api:"https://fhxkxqmuhucsmydbicsn.supabase.co",key:"sb_publishable_U168ErbWs0fp0SvNoAPR3A_6TCQqtOL"};window.DEVORI_CMP=20;window.DVSETOLD={"set-clean":480,"set-breakfast":1306,"set-coffee":764};window.dvOld=function(n,id){var m=window.DVSETOLD||{};if(id&&m[id]){return m[id];}n=+n||0;return Math.floor(n*1.25+0.5);};window.dvHasSet=function(list){return (list||[]).some(function(it){return it&&String(it.id||"").indexOf("set-")===0;});};</script>
 <script defer src="assets/match.js?v=7155bbc0"></script>
-<script defer src="assets/promo.js?v=41f6b355"></script>
+<script defer src="assets/promo.js?v=0f927e4c"></script>
 <div class="menuwrap" id="menu" hidden><div class="scrim" data-menuclose></div><nav class="menu" aria-label="أقسام المتجر"><div class="menuhead"><span>الأقسام</span><button class="iconbtn" type="button" data-menuclose aria-label="اقفلي">×</button></div><ul class="menulist"><li><a href="c/ramadan.html"><span>رمضان والفوانيس</span><b>32</b></a></li>
 <li><a href="c/cups.html"><span>أكواب وزجاجات</span><b>187</b></a></li>
 <li><a href="c/serve.html"><span>تقديم وسرفيس</span><b>176</b></a></li>
@@ -36,7 +36,7 @@
 <p class="desc">اكتبي بياناتك وهنسجل الأوردر هنا. الدفع عند الاستلام، وهتاخدي خصم ٥٪ لو دفعتِ بإنستا باي. وهنكلمك خلال ساعة نأكد العنوان.</p>
 <form id="orderform" class="orderform">
 <label>الاسم<input name="name" required autocomplete="name" placeholder="اسمك زي ما تحبي نناديكي بيه"></label>
-<label>رقم الموبايل<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" pattern="[0-9 +]{10,15}"></label>
+<label>رقم الموبايل<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" pattern="[0-9 +٠-٩۰-۹]{10,15}"></label>
 <label>المحافظة<select name="gov" required><option value="القاهرة">القاهرة</option><option value="الجيزة">الجيزة</option><option value="الإسكندرية">الإسكندرية</option><option value="القليوبية">القليوبية</option><option value="الدقهلية">الدقهلية</option><option value="الشرقية">الشرقية</option><option value="الغربية">الغربية</option><option value="المنوفية">المنوفية</option><option value="البحيرة">البحيرة</option><option value="كفر الشيخ">كفر الشيخ</option><option value="دمياط">دمياط</option><option value="بورسعيد">بورسعيد</option><option value="الإسماعيلية">الإسماعيلية</option><option value="السويس">السويس</option><option value="شمال سيناء">شمال سيناء</option><option value="جنوب سيناء">جنوب سيناء</option><option value="الفيوم">الفيوم</option><option value="بني سويف">بني سويف</option><option value="المنيا">المنيا</option><option value="أسيوط">أسيوط</option><option value="سوهاج">سوهاج</option><option value="قنا">قنا</option><option value="الأقصر">الأقصر</option><option value="أسوان">أسوان</option><option value="البحر الأحمر">البحر الأحمر</option><option value="الوادي الجديد">الوادي الجديد</option><option value="مطروح">مطروح</option></select></label>
 <p class="note" id="govfee" hidden></p>
 <label>العنوان بالتفصيل<textarea name="addr" required rows="3" placeholder="الشارع، رقم العمارة، الدور، رقم الشقة"></textarea></label>
@@ -46,6 +46,7 @@
 <div class="hp" aria-hidden="true"><label>لو إنتِ شركة اكتبي اسمها<input name="company" type="text" tabindex="-1" autocomplete="off"></label></div>
 <div class="promoline"><input name="code" autocomplete="off" placeholder="كود الهدية (اختياري)" aria-label="كود الهدية"><button type="button" id="applycode">تطبيق</button></div>
 <p class="promoerr" id="promoerr" hidden></p>
+<p class="promoskip" id="promoskip" hidden><button type="button" id="skipgift">كمّلي من غير كود الهدية</button></p>
 <div id="lastorder" class="lastorder" hidden>
 <h2>طلبي الأخير</h2>
 <p class="lastmeta" id="lastmeta"></p>
@@ -96,7 +97,9 @@
     +'.payopt input{margin:4px 0 0;width:18px;height:18px;accent-color:var(--accent,#8a5a2b);flex:0 0 auto}'
     +'.payopt b{display:block;font-size:14px;font-weight:600}'
     +'.payopt small{display:block;color:var(--ink2,#6b6259);font-size:12px;margin-top:2px;line-height:1.5}'
-    +'.payopt.on{border-color:var(--accent,#8a5a2b);box-shadow:0 0 0 1px var(--accent,#8a5a2b) inset}';
+    +'.payopt.on{border-color:var(--accent,#8a5a2b);box-shadow:0 0 0 1px var(--accent,#8a5a2b) inset}'
+    +'.promoskip{margin:6px 0 0}'
+    +'.promoskip button{border:1px solid #cbb9a4;background:#fff;color:#4a3a28;border-radius:10px;padding:8px 12px;font:inherit;font-size:13px;cursor:pointer}';
   document.head.appendChild(st);
   var KEY='devori_cart_v1', CODE='DEVORI50', AMT=50, FREE=999;
   var WA='201157443823', FKEY='devori_form_v1', LKEY='devori_lastorder_v1', LOADTS=Date.now();
@@ -235,37 +238,95 @@
   });
   summary();
 
-  /* a press must always answer with something on the page, never silence */
-  function applyCode(){
-    var f=document.getElementById('orderform');
-    if(!window.DVPromo){err('الصفحة محتاجة تحديث. اعملي ريفريش وجربي تاني.');return}
-    var codeEl=f.querySelector('input[name=code]'), phEl=f.querySelector('input[name=phone]');
-    var code=((codeEl&&codeEl.value)||'').replace(/\s+/g,'').toUpperCase();
-    var typed=(phEl&&phEl.value)||'';
-    var phone=window.DVPromo.normalize(typed);
-    if(code!==CODE){err('الكود مش صح');return}
-    if(phone.length<8){err('اكتبي رقم الموبايل الأول');return}
-    err('');
-    var p=window.DVPromo.used(phone);
-    if(!p||typeof p.then!=='function'){
-      err('مش قادرين نتأكد من الكود دلوقتي. جربي تاني بعد شوية.');return;
-    }
-    p.then(function(used){
-      if(used){err('الكود ده اتستخدم قبل كده');summary();return}
+  /* the gift: one public yes/no for this code and this number, nothing else.
+     Asked only once the number is complete, and the answer is never assumed:
+     a check that cannot be made says so instead of claiming a discount. */
+  var promoTimer=null, promoBusy=false, giftSkip=false, sending=false;
+  function codeValue(){var el=document.querySelector('#orderform [name=code]');return ((el&&el.value)||'').replace(/\s+/g,'').toUpperCase()}
+  function phoneRaw(){var el=document.querySelector('#orderform [name=phone]');return (el&&el.value)||''}
+  function phoneValue(){return window.DVPromo?window.DVPromo.normalize(phoneRaw()):''}
+  function phoneOK(p){return /^1\d{9}$/.test(p)}
+  function dropCode(){if(window.DVPromo&&window.DVPromo.on()){window.DVPromo.clear()}}
+  function promoOk(){return !!(window.DVPromo&&window.DVPromo.on()&&window.DVPromo.phone()===phoneValue())}
+  function skipShow(on){var b=document.getElementById('promoskip'); if(b){b.hidden=!on}}
+  /* one message, one place. A rejected code is never wiped out of the field:
+     the customer keeps what she typed and decides what happens next. */
+  function promoMsg(text,kind){err(text,kind==='ok');skipShow(kind==='bad'||kind==='offline')}
+  function offNow(){try{return totals().off}catch(e){return 0}}
+  function okMsg(){
+    var off=offNow(), amt=(window.DVPromo&&window.DVPromo.amount)||0;
+    return (off>=amt&&amt>0)?('مبروك، خصم '+money(amt)+' متطبّق على الطلب.'):'مبروك، الخصم اتطبّق على الطلب، وشوفي الإجمالي تحت.';
+  }
+  /* state: ok | used | wrong | nophone | offline | none */
+  function checkCode(done){
+    done=done||function(){};
+    if(!window.DVPromo){promoMsg('الصفحة محتاجة تحديث. اعملي ريفريش وجربي تاني.','bad');done('offline');return}
+    var code=codeValue(), phone=phoneValue(), typed=phoneRaw();
+    if(!code){dropCode();promoMsg('');summary();done('none');return}
+    if(code!==CODE){dropCode();promoMsg('الكود مش صح. راجعي الكود أو كمّلي من غيره.','bad');summary();done('wrong');return}
+    if(!phoneOK(phone)){dropCode();promoMsg('اكتبي رقم الموبايل كامل، والكود هيتحقق لوحده.','bad');summary();done('nophone');return}
+    if(promoOk()){promoMsg(okMsg(),'ok');done('ok');return}
+    /* the answer is used only if the code and the number are still the ones we
+     asked about: an edit while the check is in flight cancels its effect */
+    var want=code+'|'+phone;
+    promoMsg('بنتأكد من الكود…','wait');
+    window.DVPromo.check(phone).then(function(used){
+      if(want!==(codeValue()+'|'+phoneValue())){return}
+      if(used){dropCode();summary();promoMsg('الكود ده اتستخدم قبل كده على الرقم ده.','bad');done('used');return}
       window.DVPromo.apply(phone,typed);
-      err('مبروك تم خصم ٥٠ جنيه',true);
       summary();
+      promoMsg(okMsg(),'ok');
+      done('ok');
     },function(){
-      err('مش قادرين نتأكد من الكود دلوقتي. جربي تاني بعد شوية.');
-    }).catch(function(){
-      err('مش قادرين نتأكد من الكود دلوقتي. جربي تاني بعد شوية.');
+      if(want!==(codeValue()+'|'+phoneValue())){return}
+      dropCode();summary();
+      promoMsg('مش قادرين نتأكد من الكود دلوقتي، جرّبي تاني بعد شوية.','offline');done('offline');
     });
   }
+  /* asked on its own once the code and the number are both complete:
+     nothing is checked while the customer is still typing */
+  function autoCheck(){
+    clearTimeout(promoTimer);
+    promoTimer=setTimeout(function(){
+      try{
+        var code=codeValue(), phone=phoneValue();
+        if(!code){dropCode();promoMsg('');summary();return}
+        if(code!==CODE){
+          if(code.length>=CODE.length){dropCode();summary();promoMsg('الكود مش صح. راجعي الكود أو كمّلي من غيره.','bad')}
+          else{skipShow(false);promoMsg('');summary()}
+          return;
+        }
+        if(!phoneOK(phone)){
+          dropCode();summary();
+          if(phone.length>=8){promoMsg('اكتبي رقم الموبايل كامل، والكود هيتحقق لوحده.','bad')}
+          else{promoMsg('')}
+          return;
+        }
+        checkCode();
+      }catch(e){}
+    },600);
+  }
+  (function(){
+    var c=document.querySelector('#orderform [name=code]');
+    if(c){
+      c.addEventListener('input',function(){giftSkip=false;dropCode();skipShow(false);promoMsg('');summary();autoCheck()});
+      c.addEventListener('blur',function(){try{if(codeValue()&&codeValue()!==CODE){dropCode();summary();promoMsg('الكود مش صح. راجعي الكود أو كمّلي من غيره.','bad')}}catch(e){}});
+    }
+    var p=document.querySelector('#orderform [name=phone]');
+    if(p){p.addEventListener('input',function(){giftSkip=false;if(window.DVPromo&&window.DVPromo.on()){dropCode();summary();skipShow(false);promoMsg('')}autoCheck()})}
+  })();
   var govSel=document.querySelector('#orderform [name=gov]');
   if(govSel){govSel.addEventListener('change',function(){try{summary()}catch(e){}})}
   document.getElementById('applycode').addEventListener('click',function(){
-    try{applyCode()}catch(e){err('حصلت مشكلة في الصفحة. حدّثيها وجربي تاني.')}
+    try{clearTimeout(promoTimer);checkCode(function(){var e=document.getElementById('promoerr');if(e&&!e.hidden){try{e.scrollIntoView({block:'center'})}catch(x){}}})}
+    catch(e){promoMsg('حصلت مشكلة في الصفحة. حدّثيها وجربي تاني.','bad')}
   });
+  var _sg=document.getElementById('skipgift');
+  if(_sg){_sg.addEventListener('click',function(){
+    giftSkip=true;dropCode();summary();skipShow(false);
+    promoMsg('تمام، هنكمل من غير كود الهدية.','ok');
+    var b=document.getElementById('sendbtn'); if(b){try{b.scrollIntoView({block:'center'})}catch(e){}}
+  })}
   window.addEventListener('error',function(){
     try{err('حصلت مشكلة في الصفحة. حدّثيها وجربي تاني.')}catch(e){}
   });
@@ -273,7 +334,7 @@
   function payload(t,d){
     return {
       items:t.v.map(function(it){return {code:it.id,name:it.name,price:it.price,qty:it.qty,size:it.size||'',colour:it.colour||''}}),
-      customer:{name:d.get('name'),phone:d.get('phone'),gov:d.get('gov'),address:(d.get('addr')||'').trim(),landmark:(d.get('landmark')||'').trim(),phone2:(d.get('phone2')||'').trim(),note:d.get('note')||'',shipping_fee:(t.ship||0)},
+      customer:{name:d.get('name'),phone:(window.DVPromo?window.DVPromo.digits(d.get('phone')):d.get('phone')),gov:d.get('gov'),address:(d.get('addr')||'').trim(),landmark:(d.get('landmark')||'').trim(),phone2:(d.get('phone2')||'').trim(),note:d.get('note')||'',shipping_fee:(t.ship||0)},
       promo:promoOn()?{code:CODE,phone:window.DVPromo.phone()}:null,
       payment:{method:t.pay,discount:t.payOff},
       totals:{subtotal:t.sub,discount:t.off,total:t.total},
@@ -332,7 +393,7 @@
     try{if(window.crypto&&crypto.randomUUID){return crypto.randomUUID()}}catch(e){}
     return 'k'+Date.now()+'-'+Math.random().toString(36).slice(2,10);
   }
-  function unlock(){var b=document.getElementById('sendbtn'); if(b){b.disabled=false} try{sendLabel(totals())}catch(e){}}
+  function unlock(){sending=false;var b=document.getElementById('sendbtn'); if(b){b.disabled=false} try{sendLabel(totals())}catch(e){}}
   function focusField(n){var el=document.querySelector('#orderform [name='+n+']'); if(el){try{el.focus()}catch(e){}}}
   function showFail(msg, nogift){
     var p=document.getElementById('failmsg');
@@ -342,8 +403,32 @@
     f.hidden=false; unlock(); f.scrollIntoView({block:'center'});
   }
   function submitOrder(){
+    var f0=document.getElementById('orderform');
+    if(!f0||promoBusy||sending){return}
+    if(giftSkip){submitNow();return}
+    var code=codeValue();
+    if(code&&!promoOk()){
+      var b0=document.getElementById('sendbtn');
+      promoBusy=true;
+      if(b0){b0.disabled=true;b0.textContent='بنتأكد من الكود…'}
+      checkCode(function(state){
+        promoBusy=false;
+        var b1=document.getElementById('sendbtn');
+        if(b1){b1.disabled=false;try{sendLabel(totals())}catch(e){}}
+        if(state==='ok'||state==='none'){submitNow();return}
+        /* the code did not go through: nothing is sent until she sees the total
+           and decides what to do about the gift */
+        var e=document.getElementById('promoerr');
+        if(e&&!e.hidden){try{e.scrollIntoView({block:'center'})}catch(x){}}
+      });
+      return;
+    }
+    submitNow();
+  }
+  function submitNow(){
+    if(sending){return}
     var f=document.getElementById('orderform'), d=new FormData(f), t=totals();
-    err('');
+    if(!promoOk()){promoMsg('');skipShow(false)}
     var hp=document.querySelector('#orderform [name=company]');
     if(hp&&hp.value){return}
     if(Date.now()-LOADTS<2500){err('استني لحظة وجرّب تاني.');return}
@@ -352,24 +437,32 @@
     if(!ENDPOINT){showFail();return}
     if(!attemptKey){attemptKey=newKey()}
     var b=document.getElementById('sendbtn');
+    sending=true;
     if(b){b.disabled=true; b.textContent='بنبعت…';}
     document.getElementById('failed').hidden=true;
-    fetch(ENDPOINT,{
+    var ctl=null,timer=null;
+    try{if(window.AbortController){ctl=new AbortController();timer=setTimeout(function(){try{ctl.abort()}catch(e){}},30000)}}catch(e){}
+    var opts={
       method:'POST',
       headers:{'Content-Type':'application/json','apikey':WKEY,'Idempotency-Key':attemptKey},
       body:JSON.stringify(payload(t,d))
-    }).then(function(r){
+    };
+    if(ctl){opts.signal=ctl.signal}
+    fetch(ENDPOINT,opts).then(function(r){
       return r.text().then(function(txt){
         var j={}; try{j=JSON.parse(txt)}catch(e){}
         return {s:r.status,j:j};
       });
     },function(){return {s:0,j:{}}}).then(function(res){
+      if(timer){clearTimeout(timer)}
       var st=res.s, j=res.j||{};
-      if((st===201||st===200)&&j.ok&&j.order_number){attemptKey=null; succeed(j.order_number); return}
-      if(st===409||j.error==='code_already_used'){
+      if((st===201||st===200)&&j.ok&&j.order_number){attemptKey=null; sending=false; succeed(j.order_number); return}
+      /* the server says this phone already took the gift: keep every field,
+         show the full price, and offer one tap to order without it */
+      if(j.error==='code_already_used'){
         if(window.DVPromo){window.DVPromo.clear()}
         summary();
-        err('إنتِ استخدمتي الكود بتاعك قبل كده');
+        promoMsg('الكود ده اتستخدم قبل كده على الرقم ده.','bad');
         showFail('إنتِ استخدمتي الكود بتاعك قبل كده، فمش هننزّل الهدية على الرقم ده. تحبي نأكد الأوردر من غير الهدية؟',true);
         return;
       }
@@ -387,7 +480,10 @@
         return;
       }
       showFail();
-    }).catch(function(){showFail()});
+    }).catch(function(){
+      if(timer){clearTimeout(timer)}
+      showFail('معلش، النت قطع والطلب ماسجلش عندنا. بياناتك لسه على الشاشة زي ما هي.');
+    });
   }
   document.getElementById('orderform').addEventListener('submit',function(ev){ev.preventDefault();submitOrder()});
   document.getElementById('orderform').addEventListener('input',function(){attemptKey=null; saveForm()});
@@ -449,10 +545,15 @@
     submitOrder();
   });
   var ng=document.getElementById('nogift');
-  if(ng){ng.addEventListener('click',function(){attemptKey=null; submitOrder()})}
+  if(ng){ng.addEventListener('click',function(){
+    giftSkip=true;dropCode();summary();skipShow(false);promoMsg('');
+    attemptKey=null;                       /* the amount changed: this is a new attempt */
+    document.getElementById('failed').hidden=true;
+    submitNow();
+  })}
 })();
 </script><footer class="foot"><div class="footgrid"><div><h3>مين إحنا</h3><p>ديفوري متجر مصري بيوفر أدوات البيت والمطبخ والعناية، والطلب من الموقع والدفع عند الاستلام.</p></div><div><h3>الاسترجاع</h3><p>في حالة وجود عيب بالمنتج لا تستلمي ولا تدفعي أي مصاريف <a href="returns.html">التفاصيل</a></p></div><div><h3>تواصل معانا</h3><p>الدعم على <a href="https://wa.me/201157443823">واتساب</a> · <a href="https://instagram.com/devori.eg">إنستجرام</a> · <a href="https://tiktok.com/@devori.eg">تيك توك</a> · <a href="https://www.facebook.com/people/Devori/61596918406737/">فيسبوك</a></p></div></div><nav class="footcats" aria-label="الأقسام"><h3>الأقسام</h3><a href="c/ramadan.html">رمضان والفوانيس</a><a href="c/cups.html">أكواب وزجاجات</a><a href="c/serve.html">تقديم وسرفيس</a><a href="c/storage.html">التخزين والتنظيم</a><a href="c/clean.html">النظافة والغسيل</a><a href="c/bath.html">الحمام والعناية</a><a href="c/kitchen.html">أدوات المطبخ</a><a href="c/decor.html">البيت والديكور</a><a href="c/other.html">متفرقات</a></nav><nav class="footnav"><a href="index.html">كل المنتجات</a><a href="best.html">الأكثر مبيعًا</a><a href="new.html">وصل حديثًا</a><a href="index.html#faq">أسئلة شائعة</a><a href="sale.html">تخفيضات</a><a href="favourites.html">المفضلة</a><a href="cart.html">السلة</a><a href="track.html">تابعي أوردرك</a><a href="shipping.html">الشحن والاسترجاع</a><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a></nav><p class="fine">ديفوري · الدفع عند الاستلام · التوصيل لكل محافظات مصر</p></footer>
 <nav class="botbar" aria-label="تنقل سريع"><a href="index.html"><span class="bi">⌂</span>الرئيسية</a><a href="#" data-searchopen><span class="bi">⌕</span>بحث</a><a href="favourites.html"><span class="bi">♡</span>المفضلة</a><a href="cart.html" data-cartopen><span class="bi">▤</span>السلة <b id="cartn2" hidden>0</b></a></nav>
 
-<script defer src="assets/i18n-ui.js?v=b7f856a2"></script>
+<script defer src="assets/i18n-ui.js?v=94b6c9f6"></script>
 <script defer src="assets/i18n.js?v=20c77034"></script>

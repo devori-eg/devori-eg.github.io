@@ -1,11 +1,5 @@
 /* Devori UI strings: Arabic (site copy) to English. Generated from tools-i18n/ui.tsv */
 window.DVI18N_UI = {
-"نتائج البحث": "Search results",
-"الأقرب للبحث": "Relevance",
-"جاري البحث…": "Searching…",
-"مفيش منتجات مطابقة للبحث.": "No products match your search.",
-"اكتبي كلمة في خانة البحث.": "Enter a search term.",
-"إلغاء": "Cancel",
 "ديفوري": "Devori",
 "الرئيسية": "Home",
 "بحث": "Search",
@@ -419,5 +413,21 @@ window.DVI18N_UI = {
 "التخزين والتنظيم من ديفوري: اختاري اللي يعجبك واطلبيه من الموقع. التوصيل لكل محافظات مصر والدفع عند الاستلام.": "Storage and organisation from Devori: choose what you like and order it from the site. Delivery to every governorate in Egypt, cash on delivery.",
 "ديفوري — أدوات البيت والمطبخ والعناية": "Devori — tools for the home, kitchen and care",
 "التوصيل لكل محافظات مصر": "Delivery to every governorate in Egypt",
-"أطقم حمام ودسبنر وموازين": "Bath sets, dispensers and scales"
+"أطقم حمام ودسبنر وموازين": "Bath sets, dispensers and scales",
+"نتائج البحث": "Search results",
+"الأقرب للبحث": "Relevance",
+"جاري البحث…": "Searching…",
+"مفيش منتجات مطابقة للبحث.": "No products match your search.",
+"اكتبي كلمة في خانة البحث.": "Enter a search term.",
+"إلغاء": "Cancel",
+"اكتبي رقم الموبايل كامل، والكود هيتحقق لوحده.": "Enter your full mobile number and the code is checked automatically.",
+"الكود ده اتستخدم قبل كده على الرقم ده.": "This code has already been used on this number.",
+"مش قادرين نتأكد من الكود دلوقتي، جرّبي تاني بعد شوية.": "We can't check the code right now, try again in a moment.",
+"بنتأكد من الكود…": "Checking the code…",
+"الكود مش صح. راجعي الكود أو كمّلي من غيره.": "The code isn't valid. Check it, or carry on without it.",
+"مبروك، خصم 50 جنيه متطبّق على الطلب.": "Congrats, 50 EGP is taken off this order.",
+"مبروك، الخصم اتطبّق على الطلب، وشوفي الإجمالي تحت.": "Congrats, the discount is applied. See the total below.",
+"كمّلي من غير كود الهدية": "Carry on without the gift code",
+"تمام، هنكمل من غير كود الهدية.": "Fine, we'll carry on without the gift code.",
+"معلش، النت قطع والطلب ماسجلش عندنا. بياناتك لسه على الشاشة زي ما هي.": "Sorry, the connection dropped and the order didn't reach us. Your details are still on the screen as they are."
 };
