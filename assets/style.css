@@ -633,3 +633,8 @@ html[dir=ltr] body{text-align:left}
 .qchip:hover{border-color:var(--accent,#8a5a3b)}
 .qclear{border:0;background:none;color:var(--muted,#6b6358);font:inherit;font-size:12px;padding:2px 0;cursor:pointer;text-decoration:underline}
 .sovbody .qhist{padding:0 14px}
+
+.checkbefore{margin:20px 0 0;padding:14px 16px;border:1px solid var(--hairline);border-radius:14px;background:#fff}
+.checkbefore h2{margin:0 0 6px;font-size:15px;line-height:1.4;font-weight:700;color:var(--ink)}
+.checkbefore p{margin:0;font-size:14px;line-height:1.75;color:var(--ink)}
+.checkbefore a{color:var(--accent,#8a5a3b)}
