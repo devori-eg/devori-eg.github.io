@@ -85,7 +85,7 @@
       ort.env.wasm.wasmPaths = ORT_BASE;
       ort.env.wasm.numThreads = 1;  /* GitHub Pages cannot send COOP/COEP, so no threads */
       return fetchProgress(MODEL, function (got, total) {
-        say(root, 'بنجهّز البحث بالصورة...', total ? ' ' + Math.round(100 * got / total) + '%' : '');
+        say(root, 'بنجهّز البحث بالصورة...', total ? ' ' + Math.min(100, Math.round(100 * got / total)) + '%' : '');
       });
     }).then(function (buf) {
       return ort.InferenceSession.create(new Uint8Array(buf), { executionProviders: ['wasm'], graphOptimizationLevel: 'all' });
