@@ -15875,6 +15875,81 @@
     "n871-1.jpg"
    ],
    "photo": "n871-1.jpg"
+  },
+  {
+   "id": "n872",
+   "name": "طقم فوانيس مودرن مفرغة ٣ قطع",
+   "price": 1250,
+   "priceText": "1250 جنيه",
+   "cat": "decor",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n872-1.jpg"
+   ],
+   "photo": "n872-1.jpg"
+  },
+  {
+   "id": "n873",
+   "name": "لافتة ديكور شرفتونا زجاج ومعدن",
+   "price": 275,
+   "priceText": "275 جنيه",
+   "cat": "decor",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n873-1.jpg"
+   ],
+   "photo": "n873-1.jpg"
+  },
+  {
+   "id": "n874",
+   "name": "فانوس رمضان مربع خشب وزجاج",
+   "price": 449,
+   "priceText": "449 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n874-1.jpg"
+   ],
+   "photo": "n874-1.jpg"
+  },
+  {
+   "id": "n875",
+   "name": "طقم ديكور فوانيس ٢ قطع أبيض وجولد",
+   "price": 460,
+   "priceText": "460 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n875-1.jpg"
+   ],
+   "photo": "n875-1.jpg"
+  },
+  {
+   "id": "n876",
+   "name": "راديو فينتاج بتصميم جرامافون",
+   "price": 789,
+   "priceText": "789 جنيه",
+   "cat": "decor",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n876-1.jpg"
+   ],
+   "photo": "n876-1.jpg"
   }
  ]
 }
