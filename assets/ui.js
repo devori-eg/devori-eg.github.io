@@ -419,33 +419,3 @@
     write(SKEY, seen.slice(0, 8));
   }
 })();
-
-/* ---------- delivery estimate on the product page ----------
-   Two dates counted from the day the visitor is looking, computed here so a
-   cached page never shows yesterday's dates. Everything that decides when a
-   parcel can move lives in ship(): one place to change if delivery ever stops
-   counting every day as a working day. */
-(function () {
-  var el = document.getElementById('eta');
-  if (!el) { return; }
-  var MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
-  function arNum(n) {
-    return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
-  }
-  var today = new Date();
-  /* Friday is the courier's day off and the only one: every other day counts.
-     To change the rule, change isOff and nothing else. */
-  function isOff(d) { return d.getDay() === 5; }
-  function ship(days) {
-    var d = new Date(today.getFullYear(), today.getMonth(), today.getDate());
-    var left = days;
-    while (left > 0) {
-      d.setDate(d.getDate() + 1);
-      if (!isOff(d)) { left -= 1; }
-    }
-    return d;
-  }
-  var to = ship(5);
-  el.textContent = 'اطلبي دلوقتي واستلمي قبل ' + arNum(to.getDate()) + ' ' + MONTHS[to.getMonth()];
-  el.hidden = false;
-})();
