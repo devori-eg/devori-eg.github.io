@@ -143,7 +143,7 @@
     isLoaded = true;
     var sc = document.createElement('script');
     sc.defer = true;
-    sc.src = BASE + 'assets/imgsearch.js?v=2dc2a8e5';
+    sc.src = BASE + 'assets/imgsearch.js?v=d3da75c2';
     sc.onload = function () { if (window.__IS) { window.__IS.init(); } };
     document.head.appendChild(sc);
   }

@@ -6,7 +6,17 @@
 (function () {
   var ORT_VER = '1.22.0';
   var ORT_BASE = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@' + ORT_VER + '/dist/';
-  var MODEL = 'assets/models/mobileclip-s0/vision_model.onnx';
+  /* the same file runs on the search page and inside the panel on every other
+     page, so every path is resolved from where this script itself sits */
+  var BASE = (function () {
+    var sc = document.currentScript;
+    if (!sc || !sc.src) {
+      var all = document.querySelectorAll('script[src*="imgsearch.js"]');
+      sc = all[all.length - 1];
+    }
+    return sc && sc.src ? sc.src.replace(/assets\/imgsearch\.js.*$/, '') : '';
+  })();
+  var MODEL = BASE + 'assets/models/mobileclip-s0/vision_model.onnx';
   var DIM = 512, TOPK = 24;
   var session = null, ort = null, vecs = null, index = null, prodList = null;
   var busy = {};
@@ -65,9 +75,9 @@
 
   function loadIndex() {
     if (index) { return Promise.resolve(); }
-    return fetch('assets/imgindex.json').then(function (r) { return r.json(); }).then(function (j) {
+    return fetch(BASE + 'assets/imgindex.json').then(function (r) { return r.json(); }).then(function (j) {
       index = j;
-      return fetch('assets/imgvecs.bin').then(function (r) { return r.arrayBuffer(); }).then(function (buf) {
+      return fetch(BASE + 'assets/imgvecs.bin').then(function (r) { return r.arrayBuffer(); }).then(function (buf) {
         var q = new Int8Array(buf), n = j.photos.length, f = new Float32Array(n * DIM);
         for (var i = 0; i < n; i++) {
           var s = j.photos[i].s, base = i * DIM;
@@ -130,15 +140,18 @@
       else if (dot > best[pid]) { best[pid] = dot; }
     }
     order.sort(function (a, b) { return best[b] - best[a]; });
-    return order.slice(0, TOPK);
+    return order;
   }
 
+  function photoSrc(photo) {
+    return /^https?:\/\//i.test(photo || '') ? photo : BASE + 'assets/photos/' + photo;
+  }
   function card(prod) {
     var photo = (prod.photos && prod.photos[0]) || prod.photo;
     var name = String(prod.name || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
-    var href = (prod.has_page === false ? 'p.html?id=' + encodeURIComponent(prod.id) : 'p/' + prod.id + '.html');
+    var href = BASE + (prod.has_page === false ? 'p.html?id=' + encodeURIComponent(prod.id) : 'p/' + prod.id + '.html');
     return '<li class="card"><a class="tile" href="' + href + '">'
-      + '<span class="thumb"><img src="assets/photos/' + photo + '" alt="' + name + '" loading="lazy" decoding="async"></span>'
+      + '<span class="thumb"><img src="' + photoSrc(photo) + '" alt="' + name + '" loading="lazy" decoding="async"></span>'
       + '<span class="name">' + name + '</span><span class="price">' + (prod.priceText || (prod.price + ' جنيه')) + '</span></a></li>';
   }
 
@@ -161,11 +174,12 @@
       say(root, 'بندوّر على أقرب حاجة...');
       return embed(file);
     }).then(function (u) {
-      var hits = search(u);
-      var get = prodList ? Promise.resolve(prodList) : fetch('assets/products.json').then(function (r) { return r.json(); }).then(function (j) { prodList = j; return j; });
+      var get = prodList ? Promise.resolve(prodList) : fetch(BASE + 'assets/products.json').then(function (r) { return r.json(); }).then(function (j) { prodList = j; return j; });
       return get.then(function (j) {
         var byId = {};
-        j.products.forEach(function (p) { byId[p.id] = p; });
+        j.products.forEach(function (p) { if (p.live !== false) { byId[p.id] = p; } });
+        /* only products the shop is actually showing take a slot */
+        var hits = search(u).filter(function (id) { return !!byId[id]; }).slice(0, TOPK);
         var grid = pick(root, '.isresults ul');
         if (grid) { grid.innerHTML = hits.map(function (id) { return byId[id] ? card(byId[id]) : ''; }).join(''); }
         var box = pick(root, '.isresults');
