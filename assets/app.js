@@ -100,7 +100,16 @@
     var q = document.getElementById('q');
     if (resultsPage && q) { q.value = (new URLSearchParams(location.search).get('q') || '').trim(); }
     var sort = document.getElementById('sort');
-    function syncNewTag() { if (sort && grid) { grid.classList.toggle('hide-new', sort.value === 'new'); } }
+    function hasOption(v) {
+      if (!sort || !v) { return false; }
+      for (var i = 0; i < sort.options.length; i++) { if (sort.options[i].value === v) { return true; } }
+      return false;
+    }
+    function syncNewTag() {
+      /* a menu that shows nothing is a bug: fall back to its own first choice */
+      if (sort && !sort.value && sort.options.length) { sort.value = sort.options[0].value; }
+      if (sort && grid) { grid.classList.toggle('hide-new', sort.value === 'new'); }
+    }
     if (sort) { sort.addEventListener('change', syncNewTag); }
     syncNewTag();
     var pmin = document.getElementById('pmin');
@@ -159,7 +168,9 @@
     function gridState() {
       return { y: window.pageYOffset || document.documentElement.scrollTop || 0,
                q: q ? q.value : '', lo: pmin ? pmin.value : '', hi: pmax ? pmax.value : '',
-               order: order, cat: cat, shown: shown };
+               /* "keep" is a page's own order, not a choice: never carry it to
+                  another page, where it matches no option and blanks the menu */
+               order: (order === 'keep' ? '' : order), cat: cat, shown: shown };
     }
     function saveState() { try { sessionStorage.setItem(SKEY, JSON.stringify(gridState())); } catch (e) {} }
     function applyState(st) {
@@ -169,7 +180,7 @@
       if (qq && st.q) { qq.value = st.q; }
       if (pmin && st.lo) { pmin.value = st.lo; }
       if (pmax && st.hi) { pmax.value = st.hi; }
-      if (st.order) { order = st.order; if (sort) { sort.value = st.order; } }
+      if (st.order && (!sort || hasOption(st.order))) { order = st.order; if (sort) { sort.value = st.order; } }
       if (st.cat) {
         cat = st.cat;
         chips.forEach(function (x) { x.classList.toggle('is-on', x.getAttribute('data-cat') === cat); });
