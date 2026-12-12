@@ -109,7 +109,15 @@
     if (!basePromise) {
       basePromise = origFetch(BASE + 'assets/products.json')
         .then(function (r) { return r.json(); })
-        .then(function (j) { baseJson = j; return j; });
+        .then(function (j) {
+          baseJson = j;
+          (((j && j.products) || [])).forEach(function (q) {
+            if (q.variants && q.variants.length) { VARIANTS[q.id] = q.variants; }
+          });
+          applySoon();
+          syncSizePick();
+          return j;
+        });
     }
     return basePromise;
   }
@@ -187,7 +195,7 @@
     var isRange = card.hasAttribute('data-range');
     var nm = card.querySelector('.name');
     if (nm && r.name && nm.textContent !== r.name) { nm.textContent = r.name; }
-    if (RANGE[id]) {
+    if (rangeOf(id)) {
       var prr = card.querySelector('.price');
       if (prr && r.price != null) { prr.textContent = 'من ' + r.price + ' جنيه'; }
       var ab = card.querySelector('[data-add]');
@@ -234,8 +242,11 @@
     var m = /\/c\/([a-z]+)\.html$/.exec(location.pathname);
     return m ? m[1] : '';
   }
-  /* one page, many sizes: the card shows the lowest price and no add button */
-  var RANGE = { n850: 1 };
+  /* one page, many sizes: a product whose base entry carries a variants list
+     shows the lowest price on its card and no add button. The list itself
+     lives in products.json, so a new size range is data, not code. */
+  var VARIANTS = {};
+  function rangeOf(id) { return VARIANTS[id] || null; }
 
   function cardHTML(r) {
     var href = (r.has_page === false)
@@ -243,7 +254,7 @@
       : BASE + 'p/' + r.id + '.html';
     var ph = imgSrc(r.photo || (r.photos && r.photos[0]));
     var price = (r.price == null ? 0 : r.price);
-    if (RANGE[r.id]) {
+    if (rangeOf(r.id)) {
       return '<li class="card" data-id="' + r.id + '" data-range="1" data-live-new="1">'
         + (r.is_new ? '<span class="newtag">جديد</span>' : '')
         + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(r.name) + '" loading="lazy" decoding="async"></span>'
@@ -530,6 +541,32 @@
     }).catch(function () {});
   }
 
+  /* the size buttons come from the product's variants list, so a price or a size
+     change is one edit in products.json and nothing here */
+  function syncSizePick() {
+    var pick = document.querySelector('.sizepick');
+    if (!pick) { return; }
+    var pid = document.body.getAttribute('data-pid') || '';
+    var vs = VARIANTS[pid];
+    if (!vs || !vs.length) { return; }
+    var want = vs.map(function (v) { return v.size + '|' + v.price + '|' + (v.strike || ''); }).join(',');
+    var have = [].slice.call(pick.querySelectorAll('.cchip')).map(function (c) {
+      return c.getAttribute('data-size') + '|' + c.getAttribute('data-price') + '|' + (c.getAttribute('data-strike') || '');
+    }).join(',');
+    if (want === have) { return; }
+    var on = pick.querySelector('.cchip.is-on');
+    var keep = on ? on.getAttribute('data-size') : '';
+    var chips = vs.map(function (v, i) {
+      var sel = (v.size === keep) || (!keep && i === 0);
+      return '<button type="button" class="cchip' + (sel ? ' is-on' : '') + '" data-size="' + v.size
+        + '" data-price="' + v.price + '" data-strike="' + (v.strike || '') + '">' + v.size + '</button>';
+    }).join('');
+    var label = pick.querySelector('.clabel');
+    pick.innerHTML = (label ? label.outerHTML : '<span class="clabel">المقاس</span>') + chips;
+    var act = pick.querySelector('.cchip.is-on');
+    if (act && window.DVApplySize) { window.DVApplySize(act); }
+  }
+
   /* a colour chip brings that colour's own shot into view, so a buyer who
      picks a colour is looking at that colour and not the first photo */
   function wireColourPick() {
@@ -578,6 +615,7 @@
   function start() {
     applySoon();
     wireColourPick();
+    syncSizePick();
     sizeGallery();
     watch();
     catalog();
