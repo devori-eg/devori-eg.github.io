@@ -77,7 +77,7 @@
     + '<input type="file" accept="image/*" hidden><p class="isstatus" hidden></p></div>'
     + '<div class="isresults" hidden><h2>أقرب المنتجات لصورتك <button type="button" class="isclear">امسحي الصورة</button></h2>'
     + '<ul class="grid"></ul></div></div>'
-    + '<div id="sovseen"></div><ul class="sovres" id="sovres"></ul>'
+    + '<div id="qhist"></div><div id="sovseen"></div><ul class="sovres" id="sovres"></ul>'
     + '<p class="sovempty" id="sovempty" hidden>مفيش منتج بالاسم ده. جرّبي كلمة تانية.</p></div>';
   document.body.appendChild(sov);
   var sovq = sov.querySelector('#sovq');
@@ -437,4 +437,107 @@
     seen.unshift(pid);
     write(SKEY, seen.slice(0, 8));
   }
+})();
+
+/* ---------- what this visitor typed in search before ----------
+   Kept in the visitor's own browser only: nothing is sent anywhere. */
+(function () {
+  var KEY = 'devori_qhist_v1';
+  var MAX = 8;
+
+  function list() {
+    try {
+      var a = JSON.parse(localStorage.getItem(KEY) || '[]');
+      return Object.prototype.toString.call(a) === '[object Array]'
+        ? a.filter(function (s) { return typeof s === 'string' && s; }) : [];
+    } catch (e) { return []; }
+  }
+  function keep(q) {
+    q = String(q == null ? '' : q).replace(/\s+/g, ' ').trim();
+    if (q.length < 2) { return; }
+    var a = list().filter(function (s) { return s.toLowerCase() !== q.toLowerCase(); });
+    a.unshift(q);
+    if (a.length > MAX) { a = a.slice(0, MAX); }
+    try { localStorage.setItem(KEY, JSON.stringify(a)); } catch (e) {}
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"]/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c];
+    });
+  }
+  function fill(node) {
+    if (!node) { return; }
+    var a = list();
+    if (!a.length) { node.innerHTML = ''; node.hidden = true; return; }
+    node.hidden = false;
+    node.innerHTML = '<h3 class="sovh">بحثك الأخير</h3><ul class="qrow">'
+      + a.map(function (q) {
+          return '<li><button type="button" class="qchip" data-q="' + esc(q) + '">' + esc(q) + '</button></li>';
+        }).join('')
+      + '</ul><button type="button" class="qclear">امسحي</button>';
+  }
+  function paintPanel() { fill(document.getElementById('qhist')); }
+  function paintPage() { fill(document.getElementById('qhistpage')); }
+  function paint() { paintPanel(); paintPage(); }
+
+  /* a submitted search is a search this visitor made */
+  document.addEventListener('submit', function (ev) {
+    var f = ev.target;
+    var i = f && f.querySelector ? f.querySelector('#sovq, #q') : null;
+    if (!i) { return; }
+    keep(i.value);
+    setTimeout(paint, 0);
+  }, true);
+
+  /* opening a result from the panel counts too: the panel searches as you type */
+  document.addEventListener('click', function (ev) {
+    var t = ev.target;
+    if (!t || !t.closest) { return; }
+
+    var chip = t.closest('.qchip');
+    if (chip) {
+      var q = chip.getAttribute('data-q') || '';
+      var sovq = document.getElementById('sovq');
+      if (sovq) {
+        sovq.value = q;
+        sovq.dispatchEvent(new Event('input', { bubbles: true }));
+        paintPanel();
+      } else {
+        location.href = 'search.html?q=' + encodeURIComponent(q);
+      }
+      return;
+    }
+
+    if (t.closest('.qclear')) {
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      paint();
+      return;
+    }
+
+    if (t.closest('#sovres a')) {
+      var inp = document.getElementById('sovq');
+      if (inp) { keep(inp.value); }
+    }
+  });
+
+  /* the panel is built the first time it opens */
+  document.addEventListener('click', function () { setTimeout(paintPanel, 60); }, true);
+
+  /* search.html: the term in the address bar is a search this visitor made */
+  function page() {
+    var form = document.querySelector('form.search-query');
+    if (!form || document.getElementById('qhistpage')) { return; }
+    var wrap = document.createElement('div');
+    wrap.id = 'qhistpage';
+    wrap.className = 'qhist';
+    form.parentNode.insertBefore(wrap, form.nextSibling);
+    var q = '';
+    try { q = (location.search.match(/[?&]q=([^&]*)/) || [])[1] || ''; } catch (e) {}
+    if (q) {
+      try { q = decodeURIComponent(q.replace(/\+/g, ' ')); } catch (e) {}
+      keep(q);
+    }
+    paintPage();
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', page); } else { page(); }
 })();

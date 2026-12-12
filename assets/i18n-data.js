@@ -2558,4 +2558,6 @@ window.DVI18N_SENT = {
 "رقم المتجر على واتساب:": "Shop number on WhatsApp:",
 "رقم الأوردر بيظهر لك آخر ما تسجلي الطلب. لو مش لاقيته، ابعتي لنا اسمك ورقم الموبايل اللي طلبتي بيه.": "Your order number appears when you place the order. If you can't find it, send us your name and the mobile number you ordered with.",
 "ابعتي رقم الأوردر على واتساب وهنقولك أوردرك وصل لفين.": "Send the order number on WhatsApp and we'll tell you where your order has got to.",
+"بحثك الأخير": "Your recent searches",
+"امسحي": "Clear",
 };
