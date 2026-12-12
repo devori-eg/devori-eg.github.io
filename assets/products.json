@@ -16133,6 +16133,36 @@
     "n884-1.jpg"
    ],
    "photo": "n884-1.jpg"
+  },
+  {
+   "id": "n885",
+   "name": "مطبقية أطباق دورين",
+   "price": 1299,
+   "priceText": "1299 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n885-1.jpg"
+   ],
+   "photo": "n885-1.jpg"
+  },
+  {
+   "id": "n886",
+   "name": "مكواة شعر دوارة",
+   "price": 749,
+   "priceText": "749 جنيه",
+   "cat": "other",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n886-1.jpg"
+   ],
+   "photo": "n886-1.jpg"
   }
  ]
 }
