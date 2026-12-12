@@ -288,6 +288,18 @@
         cards[i].parentNode.removeChild(cards[i]);
       }
     }
+    /* a size-range product shows its lowest price and no add button on the card.
+       A card drawn before the range list arrived would offer the base price as a
+       single size, so redraw it in place once the list is known. */
+    for (var i2 = 0; i2 < cards.length; i2++) {
+      var card = cards[i2];
+      var rid = card.getAttribute('data-id');
+      var rr = byId[rid];
+      if (rr && rangeOf(rid) && !card.hasAttribute('data-range') && card.parentNode) {
+        card.insertAdjacentHTML('afterend', cardHTML(rr));
+        card.parentNode.removeChild(card);
+      }
+    }
     var add = [];
     for (var k = 0; k < rows.length; k++) {
       var r = rows[k];
