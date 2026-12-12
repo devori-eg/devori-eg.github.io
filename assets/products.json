@@ -16410,6 +16410,21 @@
     "n900-1.jpg"
    ],
    "photo": "n900-1.jpg"
+  },
+  {
+   "id": "n901",
+   "name": "مقشة بالعصاية",
+   "price": 225,
+   "priceText": "225 جنيه",
+   "cat": "clean",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n901-1.jpg"
+   ],
+   "photo": "n901-1.jpg"
   }
  ]
 }
