@@ -76,26 +76,29 @@
 
   /* ---------- grid ---------- */
   function tileHTML(p) {
+    var src = /^https?:\/\//i.test(p.photo || '') ? p.photo : BASE + 'assets/photos/' + (p.photo || '');
     var on = isFav(p.id) ? ' on' : '';
     var fresh = p.new ? '<span class="newtag">جديد</span>' : '';
     if (p.best) { fresh += '<span class="newtag besttag">الأكثر مبيعًا</span>'; }
     if (p.range) {
       return '<li class="card" data-id="' + p.id + '" data-range="1">' + fresh +
         '<a class="tile" href="' + BASE + 'p/' + p.id + '.html">' +
-        '<span class="thumb"><img src="' + BASE + 'assets/photos/' + p.photo + '" alt="' + p.name.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
+        '<span class="thumb"><img src="' + src + '" alt="' + p.name.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
         '<span class="name">' + p.name + '</span><span class="price">من ' + p.price + ' جنيه</span></a>' +
         '<button class="fav' + on + '" type="button" data-fav="' + p.id + '" aria-label="ضيفي للمفضلة">' + (on ? '♥' : '♡') + '</button></li>';
     }
     return '<li class="card" data-id="' + p.id + '">' + fresh +
       '<a class="tile" href="' + BASE + 'p/' + p.id + '.html">' +
-      '<span class="thumb"><img src="' + BASE + 'assets/photos/' + p.photo + '" alt="' + p.name.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
+      '<span class="thumb"><img src="' + src + '" alt="' + p.name.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
       '<span class="name">' + p.name + '</span><span class="price">' + (window.dvOld ? '<s>' + dvOld(p.price) + ' جنيه</s> ' : '') + p.priceText + '</span></a>' +
       '<button class="fav' + on + '" type="button" data-fav="' + p.id + '" aria-label="ضيفي للمفضلة">' + (on ? '♥' : '♡') + '</button>' +
-      '<button class="addbtn" type="button" data-add="' + p.id + '" data-name="' + p.name.replace(/"/g, '&quot;') + '" data-price="' + p.price + '" data-pricetext="' + p.priceText + '" data-photo="' + BASE + 'assets/photos/' + p.photo + '">أضيفي للسلة</button></li>';
+      '<button class="addbtn" type="button" data-add="' + p.id + '" data-name="' + p.name.replace(/"/g, '&quot;') + '" data-price="' + p.price + '" data-pricetext="' + p.priceText + '" data-photo="' + src + '">أضيفي للسلة</button></li>';
   }
 
   if (grid && DATA) {
+    var resultsPage = PAGESCOPE === 'search';
     var q = document.getElementById('q');
+    if (resultsPage && q) { q.value = (new URLSearchParams(location.search).get('q') || '').trim(); }
     var sort = document.getElementById('sort');
     function syncNewTag() { if (sort && grid) { grid.classList.toggle('hide-new', sort.value === 'new'); } }
     if (sort) { sort.addEventListener('change', syncNewTag); }
@@ -158,8 +161,8 @@
         if (cat !== 'all' && d.p.cat !== cat) { return; }
         if (!isNaN(lo) && d.price < lo) { return; }
         if (!isNaN(hi) && d.price > hi) { return; }
-        if (!qv.trim()) { strict.push(d); return; }
-        var sc = window.DVMatch.score(qv, d.hay);
+        if (!qv.trim()) { if (!resultsPage) { strict.push(d); } return; }
+        var sc = resultsPage ? window.DVMatch.scoreProduct(qv, d.p, d.hay) : window.DVMatch.score(qv, d.hay);
         if (sc === 3) { return; }
         (sc <= 1 ? strict : near).push(d);
       });
@@ -178,10 +181,12 @@
       var html = s.slice(0, shown).map(function (d) { return tileHTML(d.p); }).join('');
       if (qv.trim() && n.length) {
         html += '<div class="gridhead">قريب من اللي كتبتيه</div>';
-        html += n.slice(0, 6).map(function (d) { return tileHTML(d.p); }).join('');
+        html += n.slice(0, resultsPage ? n.length : 6).map(function (d) { return tileHTML(d.p); }).join('');
       }
       var total = s.length + n.length;
-      if (!total) {
+      if (resultsPage && !total) {
+        if (empty) { empty.textContent = qv.trim() ? 'مفيش منتجات مطابقة للبحث.' : 'اكتبي كلمة في خانة البحث.'; }
+      } else if (!total) {
         /* nothing matched: show four best sellers and a way out instead of a bare no-results line */
         var byId = {};
         all.forEach(function (d) { byId[d.p.id] = d; });
@@ -198,11 +203,11 @@
       });
       var cntEl = document.getElementById('count');
       if (cntEl) { cntEl.textContent = total + ' منتج'; }
-      if (empty) { empty.hidden = true; }
+      if (empty) { empty.hidden = !(resultsPage && !total); }
       if (more) { more.hidden = s.length <= shown; }
       paintHearts();
     }
-    if (q) { q.addEventListener('input', function () { shown = PAGE; paint(); }); }
+    if (q && !resultsPage) { q.addEventListener('input', function () { shown = PAGE; paint(); }); }
     if (sort) { sort.addEventListener('change', function () { order = sort.value; paint(); }); }
     if (pmin) { pmin.addEventListener('input', function () { shown = PAGE; paint(); }); }
     if (pmax) { pmax.addEventListener('input', function () { shown = PAGE; paint(); }); }
@@ -247,10 +252,22 @@
         if (ev.key === 'Enter' || ev.keyCode === 13) { ev.preventDefault(); goResults(); }
       });
     }
-    if (q) {
+    if (q && !q.form) {
       q.addEventListener('keydown', function (ev) {
-        if (ev.key === 'Enter' || ev.keyCode === 13) { ev.preventDefault(); goResults(); }
+        if (ev.key === 'Enter' || ev.keyCode === 13) {
+          var term = q.value.trim();
+          if (term) { ev.preventDefault(); location.href = BASE + 'search.html?q=' + encodeURIComponent(term); }
+        }
       });
+    }
+    if (resultsPage) {
+      paint();
+      var searchQuery = document.getElementById('q');
+      if (searchQuery && searchQuery.form) { searchQuery.form.addEventListener('submit', function (ev) {
+        var term = searchQuery.value.trim();
+        if (!term) { ev.preventDefault(); searchQuery.focus(); } else { searchQuery.value = term; }
+      }); }
+      return;
     }
     history.scrollRestoration = 'manual';
     /* a #hash in the URL wins over the remembered scroll position, so a footer

@@ -106,5 +106,11 @@
     return worst;
   }
 
-  window.DVMatch = { norm: norm, stem: stem, rank: rank, score: score };
+  function scoreProduct(query, product, normalizedName) {
+    var s = score(query, normalizedName == null ? norm(product.name) : normalizedName);
+    var desc = product.desc || product.description;
+    if (s === 3 && desc) { var d = score(query, norm(desc)); if (d !== 3) { s = Math.max(d, 1); } }
+    return s;
+  }
+  window.DVMatch = { norm: norm, stem: stem, rank: rank, score: score, scoreProduct: scoreProduct };
 })();

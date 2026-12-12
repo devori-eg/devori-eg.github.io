@@ -65,7 +65,9 @@
   sov.id = 'searchov';
   sov.hidden = true;
   sov.innerHTML = '<div class="sovhead">'
-    + '<input id="sovq" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="دوّري على منتج" aria-label="ابحثي في المنتجات">'
+    + '<form class="search-query" action="' + BASE + 'search.html" method="get">'
+    + '<input id="sovq" name="q" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="دوّري على منتج" aria-label="ابحثي في المنتجات">'
+    + '<button class="search-submit" type="submit">بحث</button></form>'
     + '<button class="sovcancel" type="button" data-searchclose>إلغاء</button></div>'
     + '<div class="sovbody"><div id="sovseen"></div><ul class="sovres" id="sovres"></ul>'
     + '<p class="sovempty" id="sovempty" hidden>مفيش منتج بالاسم ده. جرّبي كلمة تانية.</p></div>';
@@ -76,9 +78,11 @@
   var sovempty = sov.querySelector('#sovempty');
 
   var BEST = ['n443','m049','p04','n189','n252','m091','n044','n136','n168','m102','n326','p44'];
+  function resultPhoto(p) { return /^https?:\/\//i.test(p.photo || '') ? p.photo : BASE + 'assets/photos/' + (p.photo || ''); }
+  function resultHref(p) { return BASE + (p.has_page === false ? 'p.html?id=' : 'p/') + encodeURIComponent(p.id) + (p.has_page === false ? '' : '.html'); }
   function row(p) {
-    return '<li><a href="' + BASE + 'p/' + p.id + '.html">'
-      + '<img src="' + BASE + 'assets/photos/' + esc(p.photo) + '" alt="" loading="lazy" decoding="async">'
+    return '<li><a href="' + resultHref(p) + '">'
+      + '<img src="' + esc(resultPhoto(p)) + '" alt="" loading="lazy" decoding="async">'
       + '<span class="srname">' + esc(p.name) + '</span>'
       + '<span class="srprice">' + (window.dvOld ? '<s>' + dvOld(p.price, p.id) + ' جنيه</s> ' : '') + esc(p.priceText) + '</span></a></li>';
   }
@@ -93,7 +97,7 @@
     sovseen.innerHTML = '<h3 class="sovh">شوفتيه قبل كده</h3><ul class="sovrow">'
       + picked.map(function (p) {
           return '<li><a href="' + BASE + 'p/' + p.id + '.html">'
-            + '<img src="' + BASE + 'assets/photos/' + esc(p.photo) + '" alt="" loading="lazy">'
+            + '<img src="' + esc(resultPhoto(p)) + '" alt="" loading="lazy">'
             + '<span>' + esc(p.name) + '</span></a></li>';
         }).join('') + '</ul>';
   }
@@ -103,12 +107,7 @@
       if (!q || !q.trim()) { sovres.innerHTML = ''; sovempty.hidden = true; return; }
       var strict = [], near = [];
       list.forEach(function (p) {
-        var s = window.DVMatch.score(q, window.DVMatch.norm(p.name));
-        if (s === 3 && p.desc) {
-          /* a word that only lives in the description still has to find the product */
-          var sd = window.DVMatch.score(q, window.DVMatch.norm(p.desc));
-          if (sd !== 3) { s = Math.max(sd, 1); }
-        }
+        var s = window.DVMatch.scoreProduct(q, p);
         if (s === 3) { return; }
         (s <= 1 ? strict : near).push(p);
       });
@@ -136,10 +135,9 @@
     var b = document.querySelector('.searchopen');
     if (b) { b.setAttribute('aria-expanded', on ? 'true' : 'false'); }
     if (on) {
-      sovq.value = '';
-      products().then(function (list) { paintSeen(list); });
-      sovres.innerHTML = '';
-      sovempty.hidden = true;
+      var q = new URLSearchParams(location.search).get('q') || '';
+      sovq.value = q;
+      search(q);
       setTimeout(function () { try { sovq.focus(); } catch (e) {} }, 60);
     }
   }
@@ -150,13 +148,23 @@
     searchOpen(t.hasAttribute('data-searchclose') ? false : sov.hidden);
   });
   sovq.addEventListener('input', function () { search(sovq.value); });
-  sovq.addEventListener('keydown', function (ev) {
-    if (ev.key !== 'Enter') { return; }
-    ev.preventDefault();
+  var searchForm = sov.querySelector('form');
+  searchForm.addEventListener('submit', function (ev) {
     var q = sovq.value.trim();
-    if (!q) { return; }
-    try { sessionStorage.setItem('devori_grid_state_v1', JSON.stringify({ y: 0, q: q, shown: 24 })); } catch (e) {}
-    location.href = BASE + 'index.html';
+    if (!q) { ev.preventDefault(); sovq.focus(); return; }
+    sovq.value = q;
+    try { history.replaceState(Object.assign({}, history.state, { dvSearchOpen: q }), ''); } catch (e) {}
+  });
+  window.addEventListener('pageshow', function (ev) {
+    var nav = performance.getEntriesByType('navigation')[0];
+    var st = history.state;
+    if ((ev.persisted || (nav && nav.type === 'back_forward')) && st && typeof st.dvSearchOpen === 'string') {
+      sov.hidden = false; lock(true);
+      var b = document.querySelector('.searchopen');
+      if (b) { b.setAttribute('aria-expanded', 'true'); }
+      sovq.value = st.dvSearchOpen; search(sovq.value);
+      try { var next = Object.assign({}, st); delete next.dvSearchOpen; history.replaceState(next, ''); } catch (e) {}
+    }
   });
 
   /* ---------- cart drawer ---------- */
@@ -181,11 +189,11 @@
   }
   function cartCard(p) {
     return '<li class="card"><a class="tile" href="' + BASE + 'p/' + p.id + '.html">'
-      + '<span class="thumb"><img src="' + BASE + 'assets/photos/' + esc(p.photo) + '" alt="" loading="lazy" decoding="async"></span>'
+      + '<span class="thumb"><img src="' + esc(resultPhoto(p)) + '" alt="" loading="lazy" decoding="async"></span>'
       + '<span class="name">' + esc(p.name) + '</span>'
       + '<span class="price">' + (window.dvOld ? '<s>' + dvOld(p.price, p.id) + ' جنيه</s> ' : '') + esc(p.priceText) + '</span></a>'
       + '<button class="addbtn" type="button" data-add="' + p.id + '" data-name="' + esc(p.name) + '" data-price="' + p.price
-      + '" data-pricetext="' + esc(p.priceText) + '" data-photo="' + BASE + 'assets/photos/' + esc(p.photo) + '">أضيفي للسلة</button></li>';
+      + '" data-pricetext="' + esc(p.priceText) + '" data-photo="' + esc(resultPhoto(p)) + '">أضيفي للسلة</button></li>';
   }
   function paintCart() {
     var t = totals();
@@ -276,7 +284,7 @@
       box.innerHTML = '<h3 class="xselh">كمّلي طلبك</h3><ul class="xsell">'
         + pick.map(function (p) {
             return '<li><a href="' + BASE + 'p/' + p.id + '.html">'
-              + '<img src="' + BASE + 'assets/photos/' + esc(p.photo) + '" alt="" loading="lazy">'
+              + '<img src="' + esc(resultPhoto(p)) + '" alt="" loading="lazy">'
               + '<span>' + esc(p.name) + '</span><b>' + (window.dvOld ? '<s>' + dvOld(p.price, p.id) + ' جنيه</s> ' : '') + esc(p.priceText) + '</b></a></li>';
           }).join('') + '</ul>';
     });
