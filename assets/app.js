@@ -117,6 +117,15 @@
     var all = DATA.products.map(function (p) {
       return { p: p, hay: NORM(p.name), price: p.price, date: p.date || '' };
     });
+    /* "new arrivals" is drawn from the same catalogue as the home page, newest
+       first, so the page never needs a manual rebuild when products are added */
+    if (PAGESCOPE === 'new') {
+      all.sort(function (a, b) {
+        if (a.date !== b.date) { return a.date < b.date ? 1 : -1; }
+        return a.p.id < b.p.id ? 1 : (a.p.id > b.p.id ? -1 : 0);
+      });
+      all = all.slice(0, 96);
+    }
     if (PAGESCOPE === 'static' && grid) {
       var keepIds = [].map.call(grid.querySelectorAll('.card[data-id]'), function (c) { return c.getAttribute('data-id'); });
       var byId0 = {};
