@@ -16337,6 +16337,21 @@
      "strike": 1125
     }
    ]
+  },
+  {
+   "id": "n897",
+   "name": "حامل مجات خشب ٦ مجات",
+   "price": 220,
+   "priceText": "220 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n897-1.jpg"
+   ],
+   "photo": "n897-1.jpg"
   }
  ]
 }
