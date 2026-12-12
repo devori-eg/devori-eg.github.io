@@ -15623,6 +15623,321 @@
     "n792": "٢ لتر",
     "n791": "٣ لتر"
    }
+  },
+  {
+   "id": "n851",
+   "name": "طقم ٣ أطباق غويطة كبيرة زجاج منقوش",
+   "price": 250,
+   "priceText": "250 جنيه",
+   "cat": "serve",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n851-1.jpg"
+   ],
+   "photo": "n851-1.jpg"
+  },
+  {
+   "id": "n852",
+   "name": "حافظ كيك زجاجي ٣٣ سم",
+   "price": 400,
+   "priceText": "400 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n852-1.jpg"
+   ],
+   "photo": "n852-1.jpg"
+  },
+  {
+   "id": "n853",
+   "name": "طقم ٦ بولات تيولين زجاج",
+   "price": 210,
+   "priceText": "210 جنيه",
+   "cat": "serve",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n853-1.jpg"
+   ],
+   "photo": "n853-1.jpg"
+  },
+  {
+   "id": "n854",
+   "name": "طقم شربات ٧ قطع دورق و٦ شوب",
+   "price": 290,
+   "priceText": "290 جنيه",
+   "cat": "cups",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n854-1.jpg"
+   ],
+   "photo": "n854-1.jpg"
+  },
+  {
+   "id": "n855",
+   "name": "طقم دورق ١.٥ لتر و٦ كوب",
+   "price": 290,
+   "priceText": "290 جنيه",
+   "cat": "cups",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n855-1.jpg"
+   ],
+   "photo": "n855-1.jpg"
+  },
+  {
+   "id": "n856",
+   "name": "طقم ٦ كاسات نقشة مربعات ٣٠٠ مل",
+   "price": 135,
+   "priceText": "135 جنيه",
+   "cat": "cups",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n856-1.jpg"
+   ],
+   "photo": "n856-1.jpg"
+  },
+  {
+   "id": "n857",
+   "name": "طقم ٦ شوب نقشة مربعات ٣٠٠ مل",
+   "price": 210,
+   "priceText": "210 جنيه",
+   "cat": "cups",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n857-1.jpg"
+   ],
+   "photo": "n857-1.jpg"
+  },
+  {
+   "id": "n858",
+   "name": "مساحة F6 بالجردل مع عصارة",
+   "price": 750,
+   "priceText": "750 جنيه",
+   "cat": "clean",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n858-1.jpg"
+   ],
+   "photo": "n858-1.jpg"
+  },
+  {
+   "id": "n859",
+   "name": "طقم تسالي خشب ٥ قطع",
+   "price": 260,
+   "priceText": "260 جنيه",
+   "cat": "serve",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n859-1.jpg"
+   ],
+   "photo": "n859-1.jpg"
+  },
+  {
+   "id": "n860",
+   "name": "دلاية رمضان كريم نجمة خشب بإطار جولد",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n860-1.jpg"
+   ],
+   "photo": "n860-1.jpg"
+  },
+  {
+   "id": "n861",
+   "name": "دلاية رمضان كريم فريم مدور خشب",
+   "price": 95,
+   "priceText": "95 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n861-1.jpg"
+   ],
+   "photo": "n861-1.jpg"
+  },
+  {
+   "id": "n862",
+   "name": "دلاية درويش تنورة خشب جولد",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n862-1.jpg"
+   ],
+   "photo": "n862-1.jpg"
+  },
+  {
+   "id": "n863",
+   "name": "دلاية رمضان يجمعنا خشب",
+   "price": 110,
+   "priceText": "110 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n863-1.jpg"
+   ],
+   "photo": "n863-1.jpg"
+  },
+  {
+   "id": "n864",
+   "name": "طقم تابلوه رمضان مبارك خشب هلال ونجوم",
+   "price": 130,
+   "priceText": "130 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n864-1.jpg"
+   ],
+   "photo": "n864-1.jpg"
+  },
+  {
+   "id": "n865",
+   "name": "تعليقة خشب جولد رمضان كريم",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n865-1.jpg"
+   ],
+   "photo": "n865-1.jpg"
+  },
+  {
+   "id": "n866",
+   "name": "تقويم رمضان كريم خشب جولد بأرقام أيام الشهر",
+   "price": 130,
+   "priceText": "130 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n866-1.jpg"
+   ],
+   "photo": "n866-1.jpg"
+  },
+  {
+   "id": "n867",
+   "name": "فرع زينة رمضان خشب ٢.٥ م ١٠ أشكال",
+   "price": 110,
+   "priceText": "110 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n867-1.jpg"
+   ],
+   "photo": "n867-1.jpg"
+  },
+  {
+   "id": "n868",
+   "name": "زجاجة مياه زجاج بغطاء كبس ١ لتر",
+   "price": 95,
+   "priceText": "95 جنيه",
+   "cat": "cups",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n868-1.jpg"
+   ],
+   "photo": "n868-1.jpg"
+  },
+  {
+   "id": "n869",
+   "name": "ترمس حراري بشاشة ديجيتال بيد خشب",
+   "price": 375,
+   "priceText": "375 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n869-1.jpg"
+   ],
+   "photo": "n869-1.jpg"
+  },
+  {
+   "id": "n870",
+   "name": "طبق تقديم زجاج بوهيمي بقاعدة",
+   "price": 200,
+   "priceText": "200 جنيه",
+   "cat": "serve",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n870-1.jpg"
+   ],
+   "photo": "n870-1.jpg"
+  },
+  {
+   "id": "n871",
+   "name": "طقم ٦ كوبايات عصير زجاج",
+   "price": 330,
+   "priceText": "330 جنيه",
+   "cat": "cups",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n871-1.jpg"
+   ],
+   "photo": "n871-1.jpg"
   }
  ]
 }
