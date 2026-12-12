@@ -48,6 +48,21 @@
 </div>
 
 
+<figure class="pvideo"><button class="videoplay" type="button" data-video="../assets/video/salad-dryer.mp4?v=6c19c113" aria-label="شغل فيديو المنتج"><img src="../assets/photos/salad-dryer-video.jpg" alt="" loading="lazy" decoding="async" width="540" height="960"><span class="playicon" aria-hidden="true">▶</span></button><figcaption>فيديو المنتج</figcaption></figure>
+<script>
+(function(){
+  var b=document.querySelector('.pvideo [data-video]');
+  if(!b) return;
+  b.addEventListener('click',function(ev){
+    ev.preventDefault(); ev.stopPropagation();
+    var v=document.createElement('video');
+    v.className='clip'; v.controls=true; v.autoplay=true; v.playsInline=true;
+    v.muted=true; v.defaultMuted=true; v.loop=true; v.preload='auto';
+    v.src=b.getAttribute('data-video'); b.replaceWith(v);
+    var play=v.play(); if(play) play.catch(function(){});
+  });
+})();
+</script>
 <p class="price"><s>469 جنيه</s> 375 جنيه</p>
 <p class="eta" id="eta" hidden></p>
 <p class="colourline">اللون بيتأكد معاكي بالتليفون قبل الشحن</p>
