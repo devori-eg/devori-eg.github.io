@@ -15950,6 +15950,144 @@
     "n876-1.jpg"
    ],
    "photo": "n876-1.jpg"
+  },
+  {
+   "id": "n877",
+   "name": "فانوس مسجد أوف وايت وجولد",
+   "price": 700,
+   "priceText": "700 جنيه",
+   "cat": "decor",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n877-1.jpg"
+   ],
+   "photo": "n877-1.jpg",
+   "variants": [
+    {
+     "size": "صغير",
+     "price": 700,
+     "strike": 875
+    },
+    {
+     "size": "وسط",
+     "price": 800,
+     "strike": 1000
+    },
+    {
+     "size": "كبير",
+     "price": 875,
+     "strike": 1094
+    }
+   ]
+  },
+  {
+   "id": "n878",
+   "name": "فانوس مسجد أوف وايت مفرغ بالكامل",
+   "price": 700,
+   "priceText": "700 جنيه",
+   "cat": "decor",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n878-1.jpg"
+   ],
+   "photo": "n878-1.jpg",
+   "variants": [
+    {
+     "size": "صغير",
+     "price": 700,
+     "strike": 875
+    },
+    {
+     "size": "وسط",
+     "price": 800,
+     "strike": 1000
+    },
+    {
+     "size": "كبير",
+     "price": 875,
+     "strike": 1094
+    }
+   ]
+  },
+  {
+   "id": "n879",
+   "name": "فانوس مضيء دوار",
+   "price": 1100,
+   "priceText": "1100 جنيه",
+   "cat": "decor",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n879-1.jpg"
+   ],
+   "photo": "n879-1.jpg",
+   "variants": [
+    {
+     "size": "صغير",
+     "price": 1100,
+     "strike": 1375
+    },
+    {
+     "size": "وسط",
+     "price": 1150,
+     "strike": 1438
+    },
+    {
+     "size": "كبير",
+     "price": 1200,
+     "strike": 1500
+    }
+   ]
+  },
+  {
+   "id": "n880",
+   "name": "فانوس معدني مفرغ",
+   "price": 675,
+   "priceText": "675 جنيه",
+   "cat": "decor",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n880-1.jpg"
+   ],
+   "photo": "n880-1.jpg",
+   "variants": [
+    {
+     "size": "صغير",
+     "price": 675,
+     "strike": 844
+    },
+    {
+     "size": "مقاس ٣٥ سم",
+     "price": 825,
+     "strike": 1031
+    }
+   ]
+  },
+  {
+   "id": "n881",
+   "name": "طقم ٣ فوانيس مضيئة دوارة",
+   "price": 2250,
+   "priceText": "2250 جنيه",
+   "cat": "decor",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n881-1.jpg"
+   ],
+   "photo": "n881-1.jpg"
   }
  ]
 }
