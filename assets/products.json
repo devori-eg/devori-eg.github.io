@@ -16451,6 +16451,52 @@
     "n901-1.jpg"
    ],
    "photo": "n901-1.jpg"
+  },
+  {
+   "id": "n902",
+   "name": "ملقط بخور معدن ذهبي",
+   "price": 85,
+   "priceText": "85 جنيه",
+   "cat": "decor",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n902-1.jpg"
+   ],
+   "photo": "n902-1.jpg"
+  },
+  {
+   "id": "n903",
+   "name": "غطا غسالة بفتحة أمامية ‭٥٨×٦٢×٨٥‬ سم",
+   "price": 105,
+   "priceText": "105 جنيه",
+   "cat": "clean",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n903-1.jpg"
+   ],
+   "photo": "n903-1.jpg"
+  },
+  {
+   "id": "n904",
+   "name": "رف علاقات للباب ٦ خطافات ذهبي",
+   "price": 135,
+   "priceText": "135 جنيه",
+   "cat": "storage",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n904-1.jpg",
+    "n904-2.jpg"
+   ],
+   "photo": "n904-1.jpg"
   }
  ]
 }
