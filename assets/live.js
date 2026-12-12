@@ -75,14 +75,25 @@
   function writeCache(list) {
     try { localStorage.setItem(CACHE, JSON.stringify({ t: Date.now(), rows: list })); } catch (e) {}
   }
+  /* the products table answers at most 1000 rows per request, so the catalogue
+     is fetched a page at a time: a short page means the end of the list */
   function fetchRows() {
-    var url = API + '/rest/v1/products?select=' + SEL + '&order=sort.asc&limit=3000';
-    return origFetch(url, { headers: { apikey: KEY, Accept: 'application/json' } })
-      .then(function (r) { if (!r.ok) { throw new Error('http ' + r.status); } return r.json(); })
-      .then(function (list) {
-        if (!list || !list.length) { throw new Error('empty'); }
-        return list;
-      });
+    var PAGE = 1000, MAX = 20, all = [];
+    function page(offset) {
+      var url = API + '/rest/v1/products?select=' + SEL + '&order=sort.asc&limit=' + PAGE + '&offset=' + offset;
+      return origFetch(url, { headers: { apikey: KEY, Accept: 'application/json' } })
+        .then(function (r) { if (!r.ok) { throw new Error('http ' + r.status); } return r.json(); })
+        .then(function (list) {
+          if (!list || !list.length) { return all; }
+          all = all.concat(list);
+          if (list.length < PAGE || offset / PAGE + 1 >= MAX) { return all; }
+          return page(offset + PAGE);
+        });
+    }
+    return page(0).then(function (list) {
+      if (!list || !list.length) { throw new Error('empty'); }
+      return list;
+    });
   }
   function catalog() {
     if (ready) { return ready; }
@@ -464,26 +475,51 @@
       if (!list) { return; }
       var live = {};
       list.forEach(function (r) { if (r.live !== false) { live[r.id] = r; } });
-      var vmap = {};
+      /* products.json is the second source of truth: a product that is missing
+         from the fetched page is still on sale, so its line is kept, not dropped */
+      var baseById = {}, vmap = {}, retired = {};
       (((j && j.products) || [])).forEach(function (p) {
+        baseById[p.id] = p;
         if (p.variants && p.variants.length) {
           var m = {};
           p.variants.forEach(function (v) { m[v.size] = Number(v.price); });
           vmap[p.id] = m;
         }
+        if (p.retired) {
+          Object.keys(p.retired).forEach(function (oldId) {
+            var size = p.retired[oldId];
+            retired[oldId] = { id: p.id, size: size, price: (vmap[p.id] && vmap[p.id][size]) || Number(p.price), name: p.name };
+          });
+        }
       });
       var changed = false, gone = [], next = [];
       cart.forEach(function (it) {
         var r = live[it.id];
-        if (!r) { changed = true; gone.push(it.name || it.id); return; }
-        var want = Number(r.price);
+        var bp = baseById[it.id];
+        if (!r && !bp && retired[it.id]) {
+          /* a line saved before its size rows were merged into one product */
+          var mv = retired[it.id];
+          it.id = mv.id;
+          it.size = mv.size;
+          it.price = mv.price;
+          it.priceText = mv.price + ' جنيه';
+          it.name = mv.name + ' ' + mv.size;
+          it.k = mv.id + '|' + mv.size;
+          changed = true;
+          next.push(it);
+          return;
+        }
+        if (!r && !bp) { changed = true; gone.push(it.name || it.id); return; }
+        var want = r ? Number(r.price) : Number(bp.price);
         if (it.size && vmap[it.id] && vmap[it.id][it.size] != null) { want = vmap[it.id][it.size]; }
         if (want !== Number(it.price)) {
           it.price = want;
           it.priceText = want + ' جنيه';
           changed = true;
         }
-        if (r.name && r.name !== it.name) { it.name = r.name; changed = true; }
+        /* a size line carries its size in the name: never overwrite it with the bare product name */
+        if (!it.size && r && r.name && r.name !== it.name) { it.name = r.name; changed = true; }
+        if (!it.size && !r && bp && bp.name && bp.name !== it.name) { it.name = bp.name; changed = true; }
         next.push(it);
       });
       try { sessionStorage.setItem(CARTSYNC, changed ? String(tries + 1) : '0'); } catch (e) {}

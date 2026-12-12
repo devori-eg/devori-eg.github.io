@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css?v=7278f447">
-<script defer src="assets/live.js?v=e49c232b"></script>
+<script defer src="assets/live.js?v=9744e935"></script>
 <script defer src="assets/app.js?v=b80e6cf8"></script>
 <script defer src="assets/ui.js?v=e5913c7d"></script>
 </head>
@@ -69,7 +69,7 @@
 <p>رقم الأوردر: <b id="ordernum"></b> <button type="button" class="copybtn" id="copyord">نسخ</button></p>
 <div id="confirmsum" class="ordersum"></div>
 <p class="nextstep">هنكلمك على الموبايل نأكد العنوان قبل الشحن.</p>
-<p class="note" id="paynote" hidden>اخترتي انستا باي: هنبعتلك تفاصيل التحويل على واتساب.</p>
+<p class="note" id="paynote" hidden></p>
 <p class="note">لو محتاجة تعدّلي حاجة، الدعم على واتساب.</p>
 <p class="note" id="shipnote">رقم الشحنة هيوصلك على الموبايل أول ما الأوردر يتشحن.</p>
 <a class="order" href="track.html" id="tracklink">تابعي أوردرك</a>
@@ -300,7 +300,12 @@
   function succeed(num){
     var tt=totals();
     var pn=document.getElementById('paynote');
-    if(pn){pn.hidden=(tt.pay!=='instapay')}
+    if(pn){
+      pn.textContent=(tt.pay==='instapay')
+        ? 'اخترتي انستا باي: هنبعتلك تفاصيل التحويل على واتساب.'
+        : 'الدفع عند الاستلام: هتدفعي للمندوب وقت التسليم.';
+      pn.hidden=false;
+    }
     try{
       localStorage.setItem(LKEY, JSON.stringify({num:num, items:tt.v, total:tt.total, date:new Date().toISOString()}));
     }catch(e){}
