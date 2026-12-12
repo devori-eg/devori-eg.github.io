@@ -109,6 +109,10 @@
     var more = document.getElementById('more');
     var chips = [].slice.call(document.querySelectorAll('.chip'));
     var PAGE = (PAGECAT || PAGESCOPE) ? 100000 : 24, shown = PAGE, cat = PAGECAT || 'all', order = PAGESCOPE ? 'keep' : 'new';
+    if (resultsPage && sort) {
+      var savedOrder = new URLSearchParams(location.search).get('sort');
+      if (savedOrder === 'asc' || savedOrder === 'desc') { order = sort.value = savedOrder; }
+    }
     var NORM = (window.DVMatch && window.DVMatch.norm) || norm;
     var all = DATA.products.map(function (p) {
       return { p: p, hay: NORM(p.name), price: p.price, date: p.date || '' };
@@ -184,6 +188,9 @@
         html += n.slice(0, resultsPage ? n.length : 6).map(function (d) { return tileHTML(d.p); }).join('');
       }
       var total = s.length + n.length;
+      if (resultsPage && (order === 'asc' || order === 'desc')) {
+        html = sortList(m.strict.concat(m.near)).map(function (d) { return tileHTML(d.p); }).join('');
+      }
       if (resultsPage && !total) {
         if (empty) { empty.textContent = qv.trim() ? 'مفيش منتجات مطابقة للبحث.' : 'اكتبي كلمة في خانة البحث.'; }
       } else if (!total) {
@@ -208,7 +215,15 @@
       paintHearts();
     }
     if (q && !resultsPage) { q.addEventListener('input', function () { shown = PAGE; paint(); }); }
-    if (sort) { sort.addEventListener('change', function () { order = sort.value; paint(); }); }
+    if (sort) { sort.addEventListener('change', function () {
+      order = sort.value;
+      if (resultsPage) {
+        var url = new URL(location.href);
+        if (order === 'keep') { url.searchParams.delete('sort'); } else { url.searchParams.set('sort', order); }
+        history.replaceState(history.state, '', url);
+      }
+      paint();
+    }); }
     if (pmin) { pmin.addEventListener('input', function () { shown = PAGE; paint(); }); }
     if (pmax) { pmax.addEventListener('input', function () { shown = PAGE; paint(); }); }
     chips.forEach(function (c) {

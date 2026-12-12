@@ -1,5 +1,11 @@
 /* Devori UI strings: Arabic (site copy) to English. Generated from tools-i18n/ui.tsv */
 window.DVI18N_UI = {
+"نتائج البحث": "Search results",
+"الأقرب للبحث": "Relevance",
+"جاري البحث…": "Searching…",
+"مفيش منتجات مطابقة للبحث.": "No products match your search.",
+"اكتبي كلمة في خانة البحث.": "Enter a search term.",
+"إلغاء": "Cancel",
 "ديفوري": "Devori",
 "الرئيسية": "Home",
 "بحث": "Search",
