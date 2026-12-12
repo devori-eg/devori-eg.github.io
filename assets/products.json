@@ -16193,6 +16193,48 @@
     "n888-1.jpg"
    ],
    "photo": "n888-1.jpg"
+  },
+  {
+   "id": "n890",
+   "name": "شريط ليد ملون بالريموت",
+   "price": 230,
+   "priceText": "230 جنيه",
+   "cat": "other",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n890-1.jpg"
+   ],
+   "photo": "n890-1.jpg"
+  },
+  {
+   "id": "n889",
+   "name": "رول ورق زبدة ٣٠ سم",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-12",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n889-1.jpg"
+   ],
+   "photo": "n889-1.jpg",
+   "variants": [
+    {
+     "size": "١٠ متر",
+     "price": 100,
+     "strike": 125
+    },
+    {
+     "size": "٢٠ متر",
+     "price": 130,
+     "strike": 163
+    }
+   ]
   }
  ]
 }
