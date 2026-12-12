@@ -104,6 +104,11 @@
       var strict = [], near = [];
       list.forEach(function (p) {
         var s = window.DVMatch.score(q, window.DVMatch.norm(p.name));
+        if (s === 3 && p.desc) {
+          /* a word that only lives in the description still has to find the product */
+          var sd = window.DVMatch.score(q, window.DVMatch.norm(p.desc));
+          if (sd !== 3) { s = Math.max(sd, 1); }
+        }
         if (s === 3) { return; }
         (s <= 1 ? strict : near).push(p);
       });
