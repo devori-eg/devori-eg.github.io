@@ -44,7 +44,7 @@
 <p class="crumb"><a href="../c/serve.html">تقديم وسرفيس</a></p>
 <h1>طبق تقديم بطبعة فيونكة وردية</h1>
 <div class="photowrap">
-<img class="photo" src="../assets/photos/n938-1.jpg" alt="طبق تقديم بطبعة فيونكة وردية" data-zoom width="600" height="800">
+<div class="pslider" id="pslider" style="aspect-ratio:515/525"><figure class="pslide"><img class="photo" src="../assets/photos/n938-1.jpg" alt="طبق تقديم بطبعة فيونكة وردية — صورة 1" data-zoom width="515" height="525"></figure><figure class="pslide"><img class="photo" src="../assets/photos/n938-2.jpg" alt="طبق تقديم بطبعة فيونكة وردية — صورة 2" data-zoom loading="lazy" width="600" height="800"></figure></div><div class="pdots"><button class="pdot is-on" type="button" aria-label="صورة 1"></button><button class="pdot" type="button" aria-label="صورة 2"></button></div>
 <button class="fav big" type="button" data-fav="n938" aria-label="ضيفي للمفضلة">♡</button>
 </div>
 
@@ -216,6 +216,27 @@
   im.addEventListener('dblclick', function (ev) { ev.preventDefault(); scale = scale > 1 ? 1 : 2.6; tx = 0; ty = 0; apply(); });
 })();
 </script><script>
+(function(){
+  var sl=document.getElementById('pslider');
+  if(!sl){return}
+  var dots=[].slice.call(document.querySelectorAll('.pdot'));
+  var slides=[].slice.call(sl.querySelectorAll('.pslide'));
+  function paint(){
+    var w=sl.clientWidth||1;
+    var i=Math.round(Math.abs(sl.scrollLeft)/w);
+    if(i<0){i=0} if(i>dots.length-1){i=dots.length-1}
+    dots.forEach(function(d,k){d.classList.toggle('is-on',k===i)});
+  }
+  sl.addEventListener('scroll',paint,{passive:true});
+  dots.forEach(function(d,k){
+    d.addEventListener('click',function(){
+      if(slides[k]){slides[k].scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'})}
+    });
+  });
+  paint();
+})();
+</script>
+<script>
 (function(){
   var sl=document.getElementById('pslider');
   if(!sl){return}

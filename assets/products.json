@@ -17020,9 +17020,20 @@
    "best": false,
    "specs": {},
    "photos": [
-    "n936-1.jpg"
+    "n936-1.jpg",
+    "n936-2.jpg"
    ],
-   "photo": "n936-1.jpg"
+   "photo": "n936-1.jpg",
+   "photo_sizes": {
+    "n936-1.jpg": [
+     270,
+     455
+    ],
+    "n936-2.jpg": [
+     800,
+     600
+    ]
+   }
   },
   {
    "id": "n937",
@@ -17050,9 +17061,20 @@
    "best": false,
    "specs": {},
    "photos": [
-    "n938-1.jpg"
+    "n938-1.jpg",
+    "n938-2.jpg"
    ],
-   "photo": "n938-1.jpg"
+   "photo": "n938-1.jpg",
+   "photo_sizes": {
+    "n938-1.jpg": [
+     515,
+     525
+    ],
+    "n938-2.jpg": [
+     600,
+     800
+    ]
+   }
   }
  ]
 }
