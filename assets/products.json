@@ -16770,6 +16770,81 @@
     "n920-1.jpg"
    ],
    "photo": "n920-1.jpg"
+  },
+  {
+   "id": "n921",
+   "name": "طقم برطمانات سيراميك سكر وقهوة وشاي على صينية",
+   "price": 700,
+   "priceText": "700 جنيه",
+   "cat": "storage",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n921-1.jpg"
+   ],
+   "photo": "n921-1.jpg"
+  },
+  {
+   "id": "n922",
+   "name": "مج سيراميك بنقشة قلوب",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n922-1.jpg"
+   ],
+   "photo": "n922-1.jpg"
+  },
+  {
+   "id": "n923",
+   "name": "مج سيراميك مضلع",
+   "price": 95,
+   "priceText": "95 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n923-1.jpg"
+   ],
+   "photo": "n923-1.jpg"
+  },
+  {
+   "id": "n924",
+   "name": "زجاجة زجاج منقوشة بغطا ستانلس",
+   "price": 130,
+   "priceText": "130 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n924-1.jpg"
+   ],
+   "photo": "n924-1.jpg"
+  },
+  {
+   "id": "n925",
+   "name": "منظم برطمانات خشب دوار",
+   "price": 790,
+   "priceText": "790 جنيه",
+   "cat": "storage",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n925-1.jpg"
+   ],
+   "photo": "n925-1.jpg"
   }
  ]
 }
