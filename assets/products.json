@@ -17210,6 +17210,36 @@
     "n947-1.jpg"
    ],
    "photo": "n947-1.jpg"
+  },
+  {
+   "id": "n948",
+   "name": "طقم بورسلين سمايل ١٠ قطع",
+   "price": 549,
+   "priceText": "549 جنيه",
+   "cat": "serve",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n948-1.jpg"
+   ],
+   "photo": "n948-1.jpg"
+  },
+  {
+   "id": "n949",
+   "name": "استاند معدني مطوي بعجل ٥ أدوار",
+   "price": 1385,
+   "priceText": "1385 جنيه",
+   "cat": "storage",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n949-1.jpg"
+   ],
+   "photo": "n949-1.jpg"
   }
  ]
 }
