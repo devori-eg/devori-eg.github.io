@@ -17135,6 +17135,81 @@
     "n942-1.jpg"
    ],
    "photo": "n942-1.jpg"
+  },
+  {
+   "id": "n943",
+   "name": "مج مضلع بمقبض معقود",
+   "price": 95,
+   "priceText": "95 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n943-1.jpg"
+   ],
+   "photo": "n943-1.jpg"
+  },
+  {
+   "id": "n944",
+   "name": "مج بطبعة فيونكات بمقبض قلب",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n944-1.jpg"
+   ],
+   "photo": "n944-1.jpg"
+  },
+  {
+   "id": "n945",
+   "name": "مج بنقشة هندسية",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n945-1.jpg"
+   ],
+   "photo": "n945-1.jpg"
+  },
+  {
+   "id": "n946",
+   "name": "مج بمجسم أرنب من الداخل",
+   "price": 95,
+   "priceText": "95 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n946-1.jpg"
+   ],
+   "photo": "n946-1.jpg"
+  },
+  {
+   "id": "n947",
+   "name": "مج بطبعة بنت وكتابة",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n947-1.jpg"
+   ],
+   "photo": "n947-1.jpg"
   }
  ]
 }
