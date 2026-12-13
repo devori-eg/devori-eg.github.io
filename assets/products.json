@@ -17075,6 +17075,66 @@
      800
     ]
    }
+  },
+  {
+   "id": "n939",
+   "name": "طقم توابل زجاج ٢٤ برطمان بغطا خشب",
+   "price": 650,
+   "priceText": "650 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n939-1.jpg"
+   ],
+   "photo": "n939-1.jpg"
+  },
+  {
+   "id": "n940",
+   "name": "طقم علب حفظ طعام زجاج",
+   "price": 549,
+   "priceText": "549 جنيه",
+   "cat": "storage",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n940-1.jpg"
+   ],
+   "photo": "n940-1.jpg"
+  },
+  {
+   "id": "n941",
+   "name": "طقم معيار ٤ قطع",
+   "price": 375,
+   "priceText": "375 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n941-1.jpg"
+   ],
+   "photo": "n941-1.jpg"
+  },
+  {
+   "id": "n942",
+   "name": "زجاجة مياه ٥٠٠ مللي",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n942-1.jpg"
+   ],
+   "photo": "n942-1.jpg"
   }
  ]
 }
