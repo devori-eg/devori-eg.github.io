@@ -17240,6 +17240,36 @@
     "n949-1.jpg"
    ],
    "photo": "n949-1.jpg"
+  },
+  {
+   "id": "n950",
+   "name": "ترابيزة جانبية ٢ في ١ بعجل ومخزن",
+   "price": 720,
+   "priceText": "720 جنيه",
+   "cat": "decor",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n950-1.jpg"
+   ],
+   "photo": "n950-1.jpg"
+  },
+  {
+   "id": "n951",
+   "name": "خزانة أحذية ٤ أرفف ودرجين",
+   "price": 649,
+   "priceText": "649 جنيه",
+   "cat": "storage",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n951-1.jpg"
+   ],
+   "photo": "n951-1.jpg"
   }
  ]
 }
