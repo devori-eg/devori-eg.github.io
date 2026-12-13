@@ -17270,6 +17270,36 @@
     "n951-1.jpg"
    ],
    "photo": "n951-1.jpg"
+  },
+  {
+   "id": "n952",
+   "name": "شيالة دورين بمقبض ذهبي",
+   "price": 390,
+   "priceText": "390 جنيه",
+   "cat": "serve",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n952-1.jpg"
+   ],
+   "photo": "n952-1.jpg"
+  },
+  {
+   "id": "n953",
+   "name": "طقم شوب زجاج ٦ قطع ٣٠٠ مل",
+   "price": 200,
+   "priceText": "200 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n953-1.jpg"
+   ],
+   "photo": "n953-1.jpg"
   }
  ]
 }
