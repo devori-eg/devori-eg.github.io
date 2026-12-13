@@ -16845,6 +16845,154 @@
     "n925-1.jpg"
    ],
    "photo": "n925-1.jpg"
+  },
+  {
+   "id": "n926",
+   "name": "براد صاج منقوش ٢ لتر",
+   "price": 620,
+   "priceText": "620 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n926-1.jpg"
+   ],
+   "photo": "n926-1.jpg"
+  },
+  {
+   "id": "n927",
+   "name": "مقلاية جرانيت بمقاسين ٢٤ و ٢٨ سم",
+   "price": 720,
+   "priceText": "720 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n927-1.jpg"
+   ],
+   "photo": "n927-1.jpg",
+   "range": true,
+   "variants": [
+    {
+     "size": "٢٤ سم",
+     "price": 720,
+     "strike": 900
+    },
+    {
+     "size": "٢٨ سم",
+     "price": 800,
+     "strike": 1000
+    }
+   ]
+  },
+  {
+   "id": "n928",
+   "name": "بولة سلطة مربعة بغطا خشب وستاند",
+   "price": 1399,
+   "priceText": "1399 جنيه",
+   "cat": "serve",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n928-1.jpg"
+   ],
+   "photo": "n928-1.jpg"
+  },
+  {
+   "id": "n929",
+   "name": "بولة سلطة مدورة بغطا خشب وستاند",
+   "price": 1399,
+   "priceText": "1399 جنيه",
+   "cat": "serve",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n929-1.jpg"
+   ],
+   "photo": "n929-1.jpg"
+  },
+  {
+   "id": "n930",
+   "name": "علب ثلاجة مربعة سيليكون ٤ قطع قابلة للطي",
+   "price": 529,
+   "priceText": "529 جنيه",
+   "cat": "storage",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n930-1.jpg"
+   ],
+   "photo": "n930-1.jpg"
+  },
+  {
+   "id": "n931",
+   "name": "علب ثلاجة مستطيلة سيليكون ٤ قطع قابلة للطي",
+   "price": 529,
+   "priceText": "529 جنيه",
+   "cat": "storage",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n931-1.jpg"
+   ],
+   "photo": "n931-1.jpg"
+  },
+  {
+   "id": "n932",
+   "name": "قالب كب كيك ١٢ كوب",
+   "price": 149,
+   "priceText": "149 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n932-1.jpg"
+   ],
+   "photo": "n932-1.jpg"
+  },
+  {
+   "id": "n933",
+   "name": "كوب زجاج بفراشة وردية",
+   "price": 260,
+   "priceText": "260 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n933-1.jpg"
+   ],
+   "photo": "n933-1.jpg"
+  },
+  {
+   "id": "n934",
+   "name": "أكواب تقديم زجاج بحواف ذهبية على صينية خشب",
+   "price": 375,
+   "priceText": "375 جنيه",
+   "cat": "serve",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n934-1.jpg"
+   ],
+   "photo": "n934-1.jpg"
   }
  ]
 }
