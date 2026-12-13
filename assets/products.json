@@ -16497,6 +16497,144 @@
     "n904-2.jpg"
    ],
    "photo": "n904-1.jpg"
+  },
+  {
+   "id": "n905",
+   "name": "براد شاي بورسلين بنقشة ورد ٧٠٠ مل",
+   "price": 299,
+   "priceText": "299 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n905-1.jpg"
+   ],
+   "photo": "n905-1.jpg"
+  },
+  {
+   "id": "n906",
+   "name": "طقم صواني خشب أكاسيا بنقشة أندلسية",
+   "price": 1195,
+   "priceText": "1195 جنيه",
+   "cat": "serve",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n906-1.jpg"
+   ],
+   "photo": "n906-1.jpg"
+  },
+  {
+   "id": "n907",
+   "name": "فانوس مئذنة زجاج مضيء بزخارف عربية",
+   "price": 650,
+   "priceText": "650 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n907-1.jpg",
+    "n907-2.jpg",
+    "n907-3.jpg"
+   ],
+   "photo": "n907-1.jpg",
+   "range": true,
+   "variants": [
+    {
+     "size": "صغير أزرق",
+     "price": 650,
+     "strike": 813
+    },
+    {
+     "size": "صغير أبيض",
+     "price": 650,
+     "strike": 813
+    },
+    {
+     "size": "كبير أزرق",
+     "price": 725,
+     "strike": 906
+    }
+   ]
+  },
+  {
+   "id": "n908",
+   "name": "قطعة ديكور درويش تنورة مضيئة باللون الأبيض",
+   "price": 600,
+   "priceText": "600 جنيه",
+   "cat": "decor",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n908-1.jpg"
+   ],
+   "photo": "n908-1.jpg"
+  },
+  {
+   "id": "n909",
+   "name": "طاسة ستانلس بطبقة جرانيت من الداخل",
+   "price": 900,
+   "priceText": "900 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n909-1.jpg"
+   ],
+   "photo": "n909-1.jpg",
+   "range": true,
+   "variants": [
+    {
+     "size": "٢٠ سم",
+     "price": 900,
+     "strike": 1125
+    },
+    {
+     "size": "٢٦ سم",
+     "price": 1150,
+     "strike": 1438
+    }
+   ]
+  },
+  {
+   "id": "n910",
+   "name": "طاسة كريب بان كيك جرانيت بمقبض خشبي",
+   "price": 625,
+   "priceText": "625 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n910-1.jpg"
+   ],
+   "photo": "n910-1.jpg"
+  },
+  {
+   "id": "n911",
+   "name": "طاسة بان كيك مقسمة ثلاثة أقسام",
+   "price": 699,
+   "priceText": "699 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n911-1.jpg"
+   ],
+   "photo": "n911-1.jpg"
   }
  ]
 }
