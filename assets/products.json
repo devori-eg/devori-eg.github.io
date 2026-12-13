@@ -16993,6 +16993,66 @@
     "n934-1.jpg"
    ],
    "photo": "n934-1.jpg"
+  },
+  {
+   "id": "n935",
+   "name": "طبق تسالي زجاج شكل نجمة ٦ خانات",
+   "price": 310,
+   "priceText": "310 جنيه",
+   "cat": "serve",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n935-1.jpg"
+   ],
+   "photo": "n935-1.jpg"
+  },
+  {
+   "id": "n936",
+   "name": "قارورة زجاج بغطا فلين",
+   "price": 85,
+   "priceText": "85 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n936-1.jpg"
+   ],
+   "photo": "n936-1.jpg"
+  },
+  {
+   "id": "n937",
+   "name": "زجاجة مياه بغطا استانلس",
+   "price": 125,
+   "priceText": "125 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n937-1.jpg"
+   ],
+   "photo": "n937-1.jpg"
+  },
+  {
+   "id": "n938",
+   "name": "طبق تقديم بطبعة فيونكة وردية",
+   "price": 125,
+   "priceText": "125 جنيه",
+   "cat": "serve",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n938-1.jpg"
+   ],
+   "photo": "n938-1.jpg"
   }
  ]
 }
