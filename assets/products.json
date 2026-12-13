@@ -16635,6 +16635,141 @@
     "n911-1.jpg"
    ],
    "photo": "n911-1.jpg"
+  },
+  {
+   "id": "n912",
+   "name": "طقم مغناطيس تلاجة ١٢ قطعة",
+   "price": 75,
+   "priceText": "75 جنيه",
+   "cat": "decor",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n912-1.jpg"
+   ],
+   "photo": "n912-1.jpg"
+  },
+  {
+   "id": "n913",
+   "name": "اباجورة أطفال ٣ في ١",
+   "price": 215,
+   "priceText": "215 جنيه",
+   "cat": "decor",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n913-1.jpg"
+   ],
+   "photo": "n913-1.jpg"
+  },
+  {
+   "id": "n914",
+   "name": "ماسك سيليكون للتقديم",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n914-1.jpg"
+   ],
+   "photo": "n914-1.jpg"
+  },
+  {
+   "id": "n915",
+   "name": "طقم دواسات ٢ قطعة",
+   "price": 250,
+   "priceText": "250 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n915-1.jpg"
+   ],
+   "photo": "n915-1.jpg"
+  },
+  {
+   "id": "n916",
+   "name": "مج زجاج بالقش والغطا",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n916-1.jpg"
+   ],
+   "photo": "n916-1.jpg"
+  },
+  {
+   "id": "n917",
+   "name": "ميني كوفي كورنر خشب",
+   "price": 390,
+   "priceText": "390 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n917-1.jpg"
+   ],
+   "photo": "n917-1.jpg"
+  },
+  {
+   "id": "n918",
+   "name": "طقم علب صاج ٣ قطع",
+   "price": 360,
+   "priceText": "360 جنيه",
+   "cat": "storage",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n918-1.jpg"
+   ],
+   "photo": "n918-1.jpg"
+  },
+  {
+   "id": "n919",
+   "name": "طقم أطباق زجاج مضلع ٦ قطع",
+   "price": 200,
+   "priceText": "200 جنيه",
+   "cat": "serve",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n919-1.jpg"
+   ],
+   "photo": "n919-1.jpg"
+  },
+  {
+   "id": "n920",
+   "name": "طقم شربات زجاج ٧ قطع شفشق و٦ كوب",
+   "price": 310,
+   "priceText": "310 جنيه",
+   "cat": "cups",
+   "date": "2026-12-13",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n920-1.jpg"
+   ],
+   "photo": "n920-1.jpg"
   }
  ]
 }
