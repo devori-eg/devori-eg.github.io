@@ -245,3 +245,14 @@
 </script>
 <script defer src="../assets/i18n-ui.js?v=00d4e208"></script>
 <script defer src="../assets/i18n.js?v=f19d2940"></script>
+<script>(function(){var pick=document.querySelector('.colourpick.sizepick');if(!pick)return;
+function set(b){var pr=b.getAttribute('data-price'),st=b.getAttribute('data-strike')||pr,sz=b.getAttribute('data-size');
+var p=document.querySelector('p.price'),bar=document.querySelector('b.barprice');
+if(p){p.innerHTML='<s>'+st+' جنيه</s> '+pr+' جنيه';}
+if(bar){bar.innerHTML='<s>'+st+' جنيه</s> '+pr+' جنيه';}
+var adds=document.querySelectorAll('[data-add]');
+for(var i=0;i<adds.length;i++){var a=adds[i];if(a.closest&&a.closest('.card'))continue;
+a.setAttribute('data-price',pr);a.setAttribute('data-pricetext',pr+' جنيه');a.setAttribute('data-size',sz);}}
+pick.addEventListener('click',function(e){var b=e.target.closest?e.target.closest('.cchip'):null;if(!b)return;
+var c=pick.querySelectorAll('.cchip');for(var i=0;i<c.length;i++)c[i].classList.remove('is-on');
+b.classList.add('is-on');set(b);});})();</script>
