@@ -17599,7 +17599,7 @@
   },
   {
    "id": "n977",
-   "name": "طقم ٤ بولات بورسلين ميني",
+   "name": "طقم بولات بورسلين ميني",
    "price": 135,
    "priceText": "135 جنيه",
    "cat": "serve",
@@ -17608,24 +17608,22 @@
    "best": false,
    "specs": {},
    "photos": [
-    "n977-1.jpg"
-   ],
-   "photo": "n977-1.jpg"
-  },
-  {
-   "id": "n978",
-   "name": "طقم ٣ بولات ميني ١٠ سم",
-   "price": 135,
-   "priceText": "135 جنيه",
-   "cat": "serve",
-   "date": "2026-12-14",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
+    "n977-1.jpg",
     "n978-1.jpg"
    ],
-   "photo": "n978-1.jpg"
+   "photo": "n977-1.jpg",
+   "variants": [
+    {
+     "size": "٤ بولات",
+     "price": 135,
+     "strike": 169
+    },
+    {
+     "size": "٣ بولات ١٠ سم",
+     "price": 135,
+     "strike": 169
+    }
+   ]
   },
   {
    "id": "n979",
