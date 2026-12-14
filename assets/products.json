@@ -17744,6 +17744,189 @@
     "n985-1.jpg"
    ],
    "photo": "n985-1.jpg"
+  },
+  {
+   "id": "n987",
+   "name": "طقم توابل بورسلين ٧ قطع بغطاء خشب بامبو",
+   "price": 1750,
+   "priceText": "1750 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {
+    "code": "T286607"
+   },
+   "photos": [
+    "n987-1.jpg"
+   ],
+   "photo": "n987-1.jpg"
+  },
+  {
+   "id": "n988",
+   "name": "طقم ٣ قطع بورسلين قهوة وشاي وسكر بغطاء خشب بامبو",
+   "price": 1175,
+   "priceText": "1175 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {
+    "code": "T286610"
+   },
+   "photos": [
+    "n988-1.jpg"
+   ],
+   "photo": "n988-1.jpg"
+  },
+  {
+   "id": "n989",
+   "name": "طقم زيت وخل بورسلين بحامل خشب",
+   "price": 490,
+   "priceText": "490 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {
+    "code": "T286617"
+   },
+   "photos": [
+    "n989-1.jpg"
+   ],
+   "photo": "n989-1.jpg"
+  },
+  {
+   "id": "n990",
+   "name": "طقم ملاحات بورسلين بحامل خشب",
+   "price": 260,
+   "priceText": "260 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {
+    "code": "T286620"
+   },
+   "photos": [
+    "n990-1.jpg"
+   ],
+   "photo": "n990-1.jpg"
+  },
+  {
+   "id": "n991",
+   "name": "علبة مناديل أكريليك بابلز بغطاء",
+   "price": 120,
+   "priceText": "120 جنيه",
+   "cat": "decor",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {
+    "code": "T205764"
+   },
+   "photos": [
+    "n991-1.jpg"
+   ],
+   "photo": "n991-1.jpg"
+  },
+  {
+   "id": "n992",
+   "name": "طقم مصفاة قلب بيد ٣ في ١",
+   "price": 115,
+   "priceText": "115 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {
+    "code": "T10953"
+   },
+   "photos": [
+    "n992-1.jpg"
+   ],
+   "photo": "n992-1.jpg"
+  },
+  {
+   "id": "n993",
+   "name": "دورق غسيل رز وفاكهة بغطاء مصفاة",
+   "price": 110,
+   "priceText": "110 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {
+    "code": "T10958"
+   },
+   "photos": [
+    "n993-1.jpg"
+   ],
+   "photo": "n993-1.jpg"
+  },
+  {
+   "id": "n994",
+   "name": "طبق تسالي أكريليك مقسم بغطاء",
+   "price": 300,
+   "priceText": "300 جنيه",
+   "cat": "serve",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {
+    "code": "T10966"
+   },
+   "photos": [
+    "n994-1.jpg"
+   ],
+   "photo": "n994-1.jpg"
+  },
+  {
+   "id": "n995",
+   "name": "علبة بيض أكريليك بغطاء ١٢ بيضة",
+   "price": 220,
+   "priceText": "220 جنيه",
+   "cat": "storage",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {
+    "code": "T10986"
+   },
+   "photos": [
+    "n995-1.jpg"
+   ],
+   "photo": "n995-1.jpg"
+  },
+  {
+   "id": "n996",
+   "name": "منظم مكياج أكريليك ٢ أو ٣ أدوار",
+   "price": 330,
+   "priceText": "330 جنيه",
+   "cat": "storage",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {
+    "code": "T10995"
+   },
+   "photos": [
+    "n996-1.jpg",
+    "n996-2.jpg"
+   ],
+   "photo": "n996-1.jpg",
+   "variants": [
+    {
+     "size": "دورين",
+     "price": 330,
+     "strike": 413
+    },
+    {
+     "size": "٣ أدوار",
+     "price": 480,
+     "strike": 600
+    }
+   ]
   }
  ]
 }
