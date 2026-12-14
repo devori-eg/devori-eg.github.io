@@ -17613,6 +17613,66 @@
     "n975-1.jpg"
    ],
    "photo": "n975-1.jpg"
+  },
+  {
+   "id": "n976",
+   "name": "مبخرة على شكل كعبة",
+   "price": 200,
+   "priceText": "200 جنيه",
+   "cat": "decor",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n976-1.jpg"
+   ],
+   "photo": "n976-1.jpg"
+  },
+  {
+   "id": "n977",
+   "name": "طقم ٤ بولات بورسلين ميني",
+   "price": 135,
+   "priceText": "135 جنيه",
+   "cat": "serve",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n977-1.jpg"
+   ],
+   "photo": "n977-1.jpg"
+  },
+  {
+   "id": "n978",
+   "name": "طقم ٣ بولات ميني ١٠ سم",
+   "price": 135,
+   "priceText": "135 جنيه",
+   "cat": "serve",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n978-1.jpg"
+   ],
+   "photo": "n978-1.jpg"
+  },
+  {
+   "id": "n979",
+   "name": "صينية هرمية بغطاء ٣٠ سم",
+   "price": 500,
+   "priceText": "500 جنيه",
+   "cat": "serve",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n979-1.jpg"
+   ],
+   "photo": "n979-1.jpg"
   }
  ]
 }
