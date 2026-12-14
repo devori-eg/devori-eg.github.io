@@ -17493,6 +17493,66 @@
     "n967-1.jpg"
    ],
    "photo": "n967-1.jpg"
+  },
+  {
+   "id": "n968",
+   "name": "طقم دورق و٦ كاسات",
+   "price": 700,
+   "priceText": "700 جنيه",
+   "cat": "cups",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n968-1.jpg"
+   ],
+   "photo": "n968-1.jpg"
+  },
+  {
+   "id": "n969",
+   "name": "طقم إبريق و٦ كاسات",
+   "price": 800,
+   "priceText": "800 جنيه",
+   "cat": "cups",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n969-1.jpg"
+   ],
+   "photo": "n969-1.jpg"
+  },
+  {
+   "id": "n970",
+   "name": "طقم دورق و٦ كاسات بنقشة زهور",
+   "price": 900,
+   "priceText": "900 جنيه",
+   "cat": "cups",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n970-1.jpg"
+   ],
+   "photo": "n970-1.jpg"
+  },
+  {
+   "id": "n971",
+   "name": "طقم دورق و٦ كاسات بنقشة الكرز",
+   "price": 950,
+   "priceText": "950 جنيه",
+   "cat": "cups",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n971-1.jpg"
+   ],
+   "photo": "n971-1.jpg"
   }
  ]
 }
