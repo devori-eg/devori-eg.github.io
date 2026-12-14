@@ -489,7 +489,10 @@
     mo.observe(document.body, { childList: true, subtree: true });
   }
 
-  /* ---------- cart: a saved line must not keep a price the panel changed ---- */
+  /* ---------- cart: a saved line must not keep a price the panel changed ----
+     the same number the product page shows is the one the cart holds, so what
+     is charged cannot drift from what was shown. products.json answers only
+     for a line whose row could not be read. */
   var CART = 'devori_cart_v1', CARTNOTE = 'devori_cart_note', CARTSYNC = 'devori_cart_sync';
   function readCart() { try { return JSON.parse(localStorage.getItem(CART) || '[]'); } catch (e) { return []; } }
   function writeCart(v) { try { localStorage.setItem(CART, JSON.stringify(v)); } catch (e) {} }
@@ -559,7 +562,7 @@
           return;
         }
         if (!r && !bp) { changed = true; gone.push(it.name || it.id); return; }
-        var want = bp ? Number(bp.price) : Number(r.price);
+        var want = (r && Number(r.price) > 0) ? Number(r.price) : (bp ? Number(bp.price) : NaN);
         if (it.size && vmap[it.id] && vmap[it.id][it.size] != null) { want = vmap[it.id][it.size]; }
         if (want !== Number(it.price)) {
           it.price = want;
