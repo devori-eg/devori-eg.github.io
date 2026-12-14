@@ -17688,6 +17688,51 @@
     "n980-1.jpg"
    ],
    "photo": "n980-1.jpg"
+  },
+  {
+   "id": "n981",
+   "name": "مكبس برجر ستانلس ستيل ١٢ سم",
+   "price": 140,
+   "priceText": "140 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n981-1.jpg"
+   ],
+   "photo": "n981-1.jpg"
+  },
+  {
+   "id": "n982",
+   "name": "طقم ديكورات رمضان ٨ قطع",
+   "price": 130,
+   "priceText": "130 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n982-1.jpg"
+   ],
+   "photo": "n982-1.jpg"
+  },
+  {
+   "id": "n983",
+   "name": "طبلية رمضان ٨٠ سم بـ ٨ بولات ستانلس",
+   "price": 1280,
+   "priceText": "1280 جنيه",
+   "cat": "ramadan",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n983-1.jpg"
+   ],
+   "photo": "n983-1.jpg"
   }
  ]
 }
