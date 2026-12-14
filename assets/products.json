@@ -3300,21 +3300,6 @@
    "photo": "p16.jpg"
   },
   {
-   "id": "p17",
-   "name": "طقم جاروف ومقشة 2 في 1",
-   "price": 350,
-   "priceText": "350 جنيه",
-   "cat": "other",
-   "date": "",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "p17.jpg"
-   ],
-   "photo": "p17.jpg"
-  },
-  {
    "id": "p18",
    "name": "حامل راوتر أسود",
    "price": 110,
@@ -13216,21 +13201,6 @@
    "photo": "m018.jpg"
   },
   {
-   "id": "m019",
-   "name": "فرشة تواليت بحامل",
-   "price": 149,
-   "priceText": "149 جنيه",
-   "cat": "clean",
-   "date": "2026-11-20",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "m019.jpg"
-   ],
-   "photo": "m019.jpg"
-  },
-  {
    "id": "m020",
    "name": "طقم صواني ميلامين بيضاوي 3 قطع",
    "price": 375,
@@ -13383,21 +13353,6 @@
    "photo": "m029.jpg"
   },
   {
-   "id": "m030",
-   "name": "طقم توابل استاند",
-   "price": 265,
-   "priceText": "265 جنيه",
-   "cat": "kitchen",
-   "date": "2026-11-19",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "m030.jpg"
-   ],
-   "photo": "m030.jpg"
-  },
-  {
    "id": "m031",
    "name": "صفاية معالق بورسلين بحامل خشب",
    "price": 260,
@@ -13488,21 +13443,6 @@
    "photo": "m036.jpg"
   },
   {
-   "id": "m037",
-   "name": "طقم توابل استاند",
-   "price": 265,
-   "priceText": "265 جنيه",
-   "cat": "kitchen",
-   "date": "2026-11-18",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "m037.jpg"
-   ],
-   "photo": "m037.jpg"
-  },
-  {
    "id": "m038",
    "name": "ترمس سلسلة للمدرسة",
    "price": 275,
@@ -13516,21 +13456,6 @@
     "m038.jpg"
    ],
    "photo": "m038.jpg"
-  },
-  {
-   "id": "m039",
-   "name": "صفاية معالق ستانلس",
-   "price": 295,
-   "priceText": "295 جنيه",
-   "cat": "kitchen",
-   "date": "2026-11-18",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "m039.jpg"
-   ],
-   "photo": "m039.jpg"
   },
   {
    "id": "m040",
@@ -14112,36 +14037,6 @@
     "m078.jpg"
    ],
    "photo": "m078.jpg"
-  },
-  {
-   "id": "m080",
-   "name": "طقم علب تلاجة بورسلين 3 قطع",
-   "price": 300,
-   "priceText": "300 جنيه",
-   "cat": "storage",
-   "date": "2026-11-12",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "m080.jpg"
-   ],
-   "photo": "m080.jpg"
-  },
-  {
-   "id": "m081",
-   "name": "غطاء بديل لمج ستانلي",
-   "price": 149,
-   "priceText": "149 جنيه",
-   "cat": "cups",
-   "date": "2026-11-12",
-   "new": false,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "m081.jpg"
-   ],
-   "photo": "m081.jpg"
   },
   {
    "id": "m082",
@@ -15033,21 +14928,6 @@
    "photo": "n476.jpg"
   },
   {
-   "id": "n152",
-   "name": "علبة مناديل أكريليك حجري بغطاء خشب",
-   "price": 225,
-   "priceText": "225 جنيه",
-   "cat": "storage",
-   "date": "2026-12-03",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "n152.jpg"
-   ],
-   "photo": "n152.jpg"
-  },
-  {
    "id": "n543",
    "name": "علبة مناديل بدبدوب متحرك",
    "price": 225,
@@ -15310,21 +15190,6 @@
     "m139-3.jpg"
    ],
    "photo": "m139-1.jpg"
-  },
-  {
-   "id": "m140",
-   "name": "طقم فوط مطبخ مخطط 10 قطع",
-   "price": 140,
-   "priceText": "140 جنيه",
-   "cat": "kitchen",
-   "date": "2026-12-09",
-   "new": true,
-   "best": false,
-   "specs": {},
-   "photos": [
-    "m140-1.jpg"
-   ],
-   "photo": "m140-1.jpg"
   },
   {
    "id": "m142",
