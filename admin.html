@@ -235,6 +235,7 @@
     <div class="field">
       <label for="f_price">السعر (جنيه)</label>
       <input id="f_price" type="number" inputmode="numeric" min="1" step="1">
+      <p class="hint" id="pubnote">السعر اللي في الكتالوج هو اللي الزباين بيشوفوه. لو غيّرته هنا، بيتنشر لوحده على الموقع في خلال ٥ دقايق، واللوحة بتقولك لما ينشر.</p>
     </div>
     <div class="field">
       <label for="f_old">السعر قبل الخصم (جنيه)</label>
@@ -376,6 +377,74 @@
   }
 
   /* ---------- ui helpers ---------- */
+  /* ---------- published price ---------- */
+  /* the catalogue is what the shop reads, so the panel checks it before it
+     claims a price is live, and keeps checking after a save until the new
+     number is really there. */
+  var PUB = null;
+  function loadPublished() {
+    if (PUB) { return Promise.resolve(PUB); }
+    return fetch('assets/products.json?t=' + Date.now())
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        var map = {};
+        ((j && j.products) || []).forEach(function (q) { map[q.id] = q.price; });
+        PUB = map;
+        return map;
+      })
+      .catch(function () { PUB = PUB || {}; return PUB; });
+  }
+  function notePrice(id) {
+    var el = $('pubnote');
+    if (!el) { return; }
+    loadPublished().then(function (map) {
+      if (Object.prototype.hasOwnProperty.call(map, id)) {
+        el.textContent = 'المنشور على الموقع دلوقتي: ' + map[id] + ' جنيه. لو غيّرت السعر هنا، بيتنشر لوحده في خلال ٥ دقايق واللوحة بتقولك لما ينشر.';
+      } else {
+        el.textContent = 'المنتج ده مش في كتالوج الموقع، فالسعر بيظهر من اللوحة على طول من غير نشر.';
+      }
+    });
+  }
+  function watchPublish(id, price) {
+    var tries = 0;
+    var timer = setInterval(function () {
+      tries++;
+      fetch('assets/products.json?t=' + Date.now())
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          var list = (j && j.products) || [];
+          for (var i = 0; i < list.length; i++) {
+            if (list[i].id === id && list[i].price === price) {
+              clearInterval(timer);
+              if (PUB) { PUB[id] = price; }
+              toast('اتنشر على الموقع ✓ السعر بقى ' + price + ' جنيه.');
+              notePrice(id);
+              return;
+            }
+          }
+        })
+        .catch(function () {});
+      if (tries > 40) {
+        clearInterval(timer);
+        toast('السعر اتحفظ في اللوحة، والنشر اتأخر. هينشر لوحده.');
+      }
+    }, 30000);
+  }
+  function afterSavePrice(id, price) {
+    return loadPublished().then(function (map) {
+      if (!Object.prototype.hasOwnProperty.call(map, id)) {
+        toast('اتحفظ. المنتج مش في كتالوج الموقع، فالسعر ظاهر من اللوحة على طول.');
+        return;
+      }
+      if (map[id] === price) {
+        toast('اتحفظ، والسعر على الموقع زي ما هو.');
+        return;
+      }
+      toast('اتحفظ في اللوحة. السعر بينشر على الموقع في خلال ٥ دقايق…');
+      watchPublish(id, price);
+    });
+  }
+
   function toast(msg) {
     var t = $('toast');
     t.querySelector('span').textContent = msg;
@@ -579,6 +648,7 @@
         renderThumbs();
         showActions(p);
         showEditorShell(p.name);
+        notePrice(p.id);
       })
       .catch(function () { toast('مش عارف أفتح المنتج.'); });
   }
@@ -783,7 +853,7 @@
       }).then(function (rows) {
         if (!rows || !rows.length) { throw new Error('مفيش صف اتحدّث'); }
         state.cur = rows[0];
-        toast('اتحفظ، والتغيير ظاهر على الموقع.');
+        afterSavePrice(state.cur.id, price);
         $('undo').hidden = false;
         state.server = { name: name, price: price, old: specs.old_price || '', cat: cat, desc: desc, live: live, photos: state.photos.slice(), sizes: JSON.parse(JSON.stringify(state.sizes)) };
         $('f_meta').textContent = 'الكود: ' + state.cur.id + ' · آخر تعديل: ' + new Date(state.cur.updated_at).toLocaleString('ar-EG');

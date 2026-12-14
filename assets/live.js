@@ -107,7 +107,7 @@
   function base() {
     if (baseJson) { return Promise.resolve(baseJson); }
     if (!basePromise) {
-      basePromise = origFetch(BASE + 'assets/products.json')
+      basePromise = origFetch(BASE + 'assets/products.json', { cache: 'no-cache' })
         .then(function (r) { return r.json(); })
         .then(function (j) {
           baseJson = j;
