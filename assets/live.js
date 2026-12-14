@@ -242,9 +242,10 @@
     var btn = card.querySelector('[data-add]');
     if (btn) {
       if (r.name) { btn.setAttribute('data-name', r.name); }
-      if (r.price != null && !isRange) {
-        btn.setAttribute('data-price', r.price);
-        btn.setAttribute('data-pricetext', r.price + ' جنيه');
+      var gp = priceFor(r);
+      if (gp != null && !isRange) {
+        btn.setAttribute('data-price', gp);
+        btn.setAttribute('data-pricetext', gp + ' جنيه');
       }
       if (r.photo || (r.photos && r.photos[0])) {
         btn.setAttribute('data-photo', imgSrc(r.photo || r.photos[0]));
