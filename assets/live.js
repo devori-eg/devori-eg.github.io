@@ -125,7 +125,6 @@
     var q = {};
     for (var k in p) { if (Object.prototype.hasOwnProperty.call(p, k)) { q[k] = p[k]; } }
     if (r.name) { q.name = r.name; }
-    if (r.price != null) { q.price = r.price; q.priceText = r.price + ' جنيه'; }
     if (r.cat) { q.cat = r.cat; }
     if (r.photos && r.photos.length) {
       q.photos = r.photos;
@@ -137,6 +136,24 @@
     if (r.description) { q.desc = r.description; }
     return q;
   }
+  /* one price, one source: products.json is the only place a price is read
+     from, so a stale admin row can never put a different number on a card or
+     on the product page. A row only supplies the price for a product that has
+     no entry in products.json at all. */
+  function basePriceOf(id) {
+    var j = baseJson;
+    if (!j) { return null; }
+    var list = j.products || [];
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].id === id) { return list[i].price; }
+    }
+    return null;
+  }
+  function priceFor(r) {
+    var b = basePriceOf(r.id);
+    return (b == null) ? null : b;
+  }
+
   function fromRow(r) {
     return {
       id: r.id, name: r.name, price: r.price, priceText: r.price + ' جنيه',
@@ -197,14 +214,16 @@
     if (nm && r.name && nm.textContent !== r.name) { nm.textContent = r.name; }
     if (rangeOf(id)) {
       var prr = card.querySelector('.price');
-      if (prr && r.price != null) { prr.textContent = 'من ' + r.price + ' جنيه'; }
+      var rp = priceFor(r);
+      if (prr && rp != null) { prr.textContent = 'من ' + rp + ' جنيه'; }
       var ab = card.querySelector('[data-add]');
       if (ab && ab.parentNode) { ab.parentNode.removeChild(ab); }
       return;
     }
     var pr = card.querySelector('.price');
-    if (pr && !isRange) {
-      var h = priceHTML(pr.innerHTML, r.price, r);
+    var cp = priceFor(r);
+    if (pr && !isRange && cp != null) {
+      var h = priceHTML(pr.innerHTML, cp, r);
       if (pr.innerHTML !== h) { pr.innerHTML = h; }
     }
     var img = card.querySelector('.thumb img');
@@ -374,14 +393,15 @@
       if (h1 && h1.textContent.trim() !== name) { h1.textContent = name; }
       if (document.title.indexOf(name) !== 0) { document.title = name + ' — ديفوري'; }
     }
+    var pp = priceFor(r);
     var pr = document.querySelector('.price');
-    if (pr && !hasSizes) {
-      var h = priceHTML(pr.innerHTML, r.price, r);
+    if (pr && !hasSizes && pp != null) {
+      var h = priceHTML(pr.innerHTML, pp, r);
       if (pr.innerHTML !== h) { pr.innerHTML = h; }
     }
     var bp = document.querySelector('.barprice');
-    if (bp && !hasSizes) {
-      var hb = priceHTML(bp.innerHTML, r.price, r);
+    if (bp && !hasSizes && pp != null) {
+      var hb = priceHTML(bp.innerHTML, pp, r);
       if (bp.innerHTML !== hb) { bp.innerHTML = hb; }
     }
     if (r.description) {
@@ -395,9 +415,9 @@
     var adders = document.querySelectorAll('[data-add="' + pid + '"]');
     for (var i = 0; i < adders.length; i++) {
       if (name) { adders[i].setAttribute('data-name', name); }
-      if (r.price != null && !hasSizes) {
-        adders[i].setAttribute('data-price', r.price);
-        adders[i].setAttribute('data-pricetext', r.price + ' جنيه');
+      if (pp != null && !hasSizes) {
+        adders[i].setAttribute('data-price', pp);
+        adders[i].setAttribute('data-pricetext', pp + ' جنيه');
       }
     }
 
@@ -534,7 +554,7 @@
           return;
         }
         if (!r && !bp) { changed = true; gone.push(it.name || it.id); return; }
-        var want = r ? Number(r.price) : Number(bp.price);
+        var want = bp ? Number(bp.price) : Number(r.price);
         if (it.size && vmap[it.id] && vmap[it.id][it.size] != null) { want = vmap[it.id][it.size]; }
         if (want !== Number(it.price)) {
           it.price = want;
