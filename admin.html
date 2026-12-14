@@ -235,7 +235,7 @@
     <div class="field">
       <label for="f_price">السعر (جنيه)</label>
       <input id="f_price" type="number" inputmode="numeric" min="1" step="1">
-      <p class="hint" id="pubnote">السعر اللي في الكتالوج هو اللي الزباين بيشوفوه. لو غيّرته هنا، بيتنشر لوحده على الموقع في خلال ٥ دقايق، واللوحة بتقولك لما ينشر.</p>
+      <p class="hint" id="pubnote">السعر اللي هنا هو اللي الزباين بيشوفوه على الموقع على طول.</p>
     </div>
     <div class="field">
       <label for="f_old">السعر قبل الخصم (جنيه)</label>
@@ -399,50 +399,14 @@
     if (!el) { return; }
     loadPublished().then(function (map) {
       if (Object.prototype.hasOwnProperty.call(map, id)) {
-        el.textContent = 'المنشور على الموقع دلوقتي: ' + map[id] + ' جنيه. لو غيّرت السعر هنا، بيتنشر لوحده في خلال ٥ دقايق واللوحة بتقولك لما ينشر.';
+        el.textContent = 'السعر اللي هنا هو اللي بيظهر على الموقع على طول. النسخة الثابتة في الكتالوج: ' + map[id] + ' جنيه، وبتشتغل لو النت قطع.';
       } else {
-        el.textContent = 'المنتج ده مش في كتالوج الموقع، فالسعر بيظهر من اللوحة على طول من غير نشر.';
+        el.textContent = 'المنتج ده مش في كتالوج الموقع، والسعر اللي هنا هو اللي بيظهر.';
       }
     });
-  }
-  function watchPublish(id, price) {
-    var tries = 0;
-    var timer = setInterval(function () {
-      tries++;
-      fetch('assets/products.json?t=' + Date.now())
-        .then(function (r) { return r.json(); })
-        .then(function (j) {
-          var list = (j && j.products) || [];
-          for (var i = 0; i < list.length; i++) {
-            if (list[i].id === id && list[i].price === price) {
-              clearInterval(timer);
-              if (PUB) { PUB[id] = price; }
-              toast('اتنشر على الموقع ✓ السعر بقى ' + price + ' جنيه.');
-              notePrice(id);
-              return;
-            }
-          }
-        })
-        .catch(function () {});
-      if (tries > 40) {
-        clearInterval(timer);
-        toast('السعر اتحفظ في اللوحة، والنشر اتأخر. هينشر لوحده.');
-      }
-    }, 30000);
   }
   function afterSavePrice(id, price) {
-    return loadPublished().then(function (map) {
-      if (!Object.prototype.hasOwnProperty.call(map, id)) {
-        toast('اتحفظ. المنتج مش في كتالوج الموقع، فالسعر ظاهر من اللوحة على طول.');
-        return;
-      }
-      if (map[id] === price) {
-        toast('اتحفظ، والسعر على الموقع زي ما هو.');
-        return;
-      }
-      toast('اتحفظ في اللوحة. السعر بينشر على الموقع في خلال ٥ دقايق…');
-      watchPublish(id, price);
-    });
+    toast('اتحفظ. السعر ' + price + ' جنيه ظاهر على الموقع على طول.');
   }
 
   function toast(msg) {

@@ -126,6 +126,8 @@
     for (var k in p) { if (Object.prototype.hasOwnProperty.call(p, k)) { q[k] = p[k]; } }
     if (r.name) { q.name = r.name; }
     if (r.cat) { q.cat = r.cat; }
+    var rp = parseInt(r.price, 10);
+    if (!isNaN(rp) && rp > 0) { q.price = rp; q.priceText = rp + ' جنيه'; }
     if (r.photos && r.photos.length) {
       q.photos = r.photos;
       q.photo = r.photo || r.photos[0];
@@ -136,10 +138,11 @@
     if (r.description) { q.desc = r.description; }
     return q;
   }
-  /* one price, one source: products.json is the only place a price is read
-     from, so a stale admin row can never put a different number on a card or
-     on the product page. A row only supplies the price for a product that has
-     no entry in products.json at all. */
+  /* one price, one place: the products table is what the admin panel writes,
+     so the row's price is the number the shop shows, on the page, on the cards
+     and in the buy bar. products.json stays behind it for the first paint and
+     for anything that fails to load, so a blocked request or a slow connection
+     still shows a price instead of a blank. */
   function basePriceOf(id) {
     var j = baseJson;
     if (!j) { return null; }
@@ -150,8 +153,9 @@
     return null;
   }
   function priceFor(r) {
-    var b = basePriceOf(r.id);
-    return (b == null) ? null : b;
+    var rp = r ? parseInt(r.price, 10) : NaN;
+    if (!isNaN(rp) && rp > 0) { return rp; }
+    return basePriceOf(r.id);
   }
 
   function fromRow(r) {
