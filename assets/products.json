@@ -17300,6 +17300,96 @@
     "n953-1.jpg"
    ],
    "photo": "n953-1.jpg"
+  },
+  {
+   "id": "n954",
+   "name": "مج زجاج بكفر جلد",
+   "price": 70,
+   "priceText": "70 جنيه",
+   "cat": "cups",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n954-1.jpg"
+   ],
+   "photo": "n954-1.jpg"
+  },
+  {
+   "id": "n955",
+   "name": "دواسة حمام",
+   "price": 100,
+   "priceText": "100 جنيه",
+   "cat": "bath",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n955-1.jpg"
+   ],
+   "photo": "n955-1.jpg"
+  },
+  {
+   "id": "n956",
+   "name": "طقم قطعتين سيراميك على استاند خشب",
+   "price": 295,
+   "priceText": "295 جنيه",
+   "cat": "decor",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n956-1.jpg"
+   ],
+   "photo": "n956-1.jpg"
+  },
+  {
+   "id": "n957",
+   "name": "طقم ٣ زجاجات بعلامات قياس ومقبض حمل",
+   "price": 250,
+   "priceText": "250 جنيه",
+   "cat": "cups",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n957-1.jpg"
+   ],
+   "photo": "n957-1.jpg"
+  },
+  {
+   "id": "n958",
+   "name": "ولاعة معدن",
+   "price": 90,
+   "priceText": "90 جنيه",
+   "cat": "other",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n958-1.jpg"
+   ],
+   "photo": "n958-1.jpg"
+  },
+  {
+   "id": "n959",
+   "name": "هلال زجاج أزرق بإضاءة",
+   "price": 475,
+   "priceText": "475 جنيه",
+   "cat": "decor",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n959-1.jpg"
+   ],
+   "photo": "n959-1.jpg"
   }
  ]
 }
