@@ -17388,6 +17388,111 @@
     "n960-1.jpg"
    ],
    "photo": "n960-1.jpg"
+  },
+  {
+   "id": "n961",
+   "name": "ترمس أطفال ستانلس ٥٠٠ مل بأشكال حيوانات",
+   "price": 340,
+   "priceText": "340 جنيه",
+   "cat": "cups",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n961-1.jpg"
+   ],
+   "photo": "n961-1.jpg"
+  },
+  {
+   "id": "n962",
+   "name": "ستارة مغناطيس للناموس",
+   "price": 135,
+   "priceText": "135 جنيه",
+   "cat": "other",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n962-1.jpg"
+   ],
+   "photo": "n962-1.jpg"
+  },
+  {
+   "id": "n963",
+   "name": "حامل ومحرك أثاث بعجل",
+   "price": 225,
+   "priceText": "225 جنيه",
+   "cat": "other",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n963-1.jpg"
+   ],
+   "photo": "n963-1.jpg"
+  },
+  {
+   "id": "n964",
+   "name": "مضرب بيض ٥ سرعات ٤٠٠ وات",
+   "price": 849,
+   "priceText": "849 جنيه",
+   "cat": "kitchen",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n964-1.jpg"
+   ],
+   "photo": "n964-1.jpg"
+  },
+  {
+   "id": "n965",
+   "name": "شريط ليد ٥ متر",
+   "price": 105,
+   "priceText": "105 جنيه",
+   "cat": "other",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n965-1.jpg"
+   ],
+   "photo": "n965-1.jpg"
+  },
+  {
+   "id": "n966",
+   "name": "شريط ليد كوكتيل ٥ متر",
+   "price": 105,
+   "priceText": "105 جنيه",
+   "cat": "other",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n966-1.jpg"
+   ],
+   "photo": "n966-1.jpg"
+  },
+  {
+   "id": "n967",
+   "name": "ستارة نور LED شبك 3×3 م",
+   "price": 500,
+   "priceText": "500 جنيه",
+   "cat": "decor",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n967-1.jpg"
+   ],
+   "photo": "n967-1.jpg"
   }
  ]
 }
