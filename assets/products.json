@@ -17568,6 +17568,51 @@
     "n972-1.jpg"
    ],
    "photo": "n972-1.jpg"
+  },
+  {
+   "id": "n973",
+   "name": "حامل مصحف خشب ٣٨×٢٠ سم",
+   "price": 250,
+   "priceText": "250 جنيه",
+   "cat": "decor",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n973-1.jpg"
+   ],
+   "photo": "n973-1.jpg"
+  },
+  {
+   "id": "n974",
+   "name": "مبخرة خشب هرمية بطبق معدن",
+   "price": 225,
+   "priceText": "225 جنيه",
+   "cat": "decor",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n974-1.jpg"
+   ],
+   "photo": "n974-1.jpg"
+  },
+  {
+   "id": "n975",
+   "name": "مبخرة خشب مشغولة",
+   "price": 220,
+   "priceText": "220 جنيه",
+   "cat": "decor",
+   "date": "2026-12-14",
+   "new": true,
+   "best": false,
+   "specs": {},
+   "photos": [
+    "n975-1.jpg"
+   ],
+   "photo": "n975-1.jpg"
   }
  ]
 }
