@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css?v=ef4f91a8">
-<script defer src="assets/live.js?v=56ce02a6"></script>
+<script defer src="assets/live.js?v=2548df18"></script>
 <script defer src="assets/app.js?v=044110e8"></script>
 <script defer src="assets/ui.js?v=d92a6a02"></script>
 <script src="assets/delivery.js?v=d33606dd"></script>
@@ -433,6 +433,21 @@
     if(hp&&hp.value){return}
     if(Date.now()-LOADTS<2500){err('استني لحظة وجرّب تاني.');return}
     if(!t.v.length){err('السلة فاضية. اختاري منتج الأول.');return}
+    /* the catalogue is the only thing that says a product still exists. When this
+       visit could not read it, we say so and send nothing rather than guess from
+       an old cache: a price can be a little stale, an existence cannot. */
+    var dv=window.DVLive;
+    if(!dv||dv.ok!==true){
+      showFail('معلش، مش قادرين نتأكد من المنتجات دلوقتي، فما سجلناش الأوردر. بياناتك زي ما هي على الشاشة، اعملي تحديث للصفحة وجرّبي تاني.');
+      return;
+    }
+    var gone=t.v.filter(function(it){return !dv.has(it.id)});
+    if(gone.length){
+      save(read().filter(function(it){return dv.has(it.id)}));
+      summary();
+      showFail('معلش، '+gone.map(function(it){return it.name||it.id}).join('، ')+' مش متاح دلوقتي، فشلناه من سلتك وما سجلناش الأوردر. سلتك اتظبطت، راجعيها وجرّبي تاني.');
+      return;
+    }
     if(!d.get('name')||!d.get('phone')||!d.get('addr')){err('كمّلي الاسم والموبايل والعنوان.');return}
     if(!ENDPOINT){showFail();return}
     if(!attemptKey){attemptKey=newKey()}

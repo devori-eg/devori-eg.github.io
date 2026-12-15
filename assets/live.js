@@ -13,6 +13,10 @@
   var KEY = 'sb_publishable_U168ErbWs0fp0SvNoAPR3A_6TCQqtOL';
   var SEL = 'id,name,price,cat,description,photos,photo,specs,is_new,is_best,live,sort,has_page';
   var CACHE = 'devori_live_v2';
+  /* the order page asks this before it sends anything: ok is true only when
+     the catalogue came back from the server in this visit. Cached rows are
+     fine for a price, never for whether a product still exists. */
+  window.DVLive = { ok: false, count: 0, has: function (id) { return !!(byId && byId[id]); } };
   var BASE = /\/(p|c)\//.test(location.pathname) ? '../' : '';
 
   var CATNAME = {
@@ -100,8 +104,13 @@
     var cached = readCache();
     if (cached) { rows = cached; index(); applySoon(); }
     ready = fetchRows().then(function (list) {
-      rows = list; index(); writeCache(list); applySoon(); return list;
-    }).catch(function () { return rows; });
+      rows = list; index(); writeCache(list); applySoon();
+      window.DVLive.ok = true; window.DVLive.count = list.length;
+      return list;
+    }).catch(function () {
+      window.DVLive.ok = false;
+      return rows;
+    });
     return ready;
   }
   function base() {
