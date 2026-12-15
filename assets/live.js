@@ -16,7 +16,7 @@
   /* the order page asks this before it sends anything: ok is true only when
      the catalogue came back from the server in this visit. Cached rows are
      fine for a price, never for whether a product still exists. */
-  window.DVLive = { ok: false, count: 0, has: function (id) { return !!(byId && byId[id]); } };
+  window.DVLive = { ok: false, count: 0, has: function (id) { var r = byId && byId[id]; return !!r && r.live !== false; } };
   var BASE = /\/(p|c)\//.test(location.pathname) ? '../' : '';
 
   var CATNAME = {
