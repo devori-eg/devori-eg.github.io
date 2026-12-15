@@ -571,6 +571,11 @@
           return;
         }
         if (!r && !bp) { changed = true; gone.push(it.name || it.id); return; }
+        /* a size the product does not offer is not a price we can honour: drop the
+           line the same way we drop a product that is gone */
+        if (it.size && vmap[it.id] && vmap[it.id][it.size] == null) {
+          changed = true; gone.push(it.name || it.id); return;
+        }
         var want = (r && Number(r.price) > 0) ? Number(r.price) : (bp ? Number(bp.price) : NaN);
         if (it.size && vmap[it.id] && vmap[it.id][it.size] != null) { want = vmap[it.id][it.size]; }
         if (want !== Number(it.price)) {
