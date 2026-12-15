@@ -34,11 +34,22 @@
     var ge = ['Cairo','Giza','Alexandria','Qalyubia','Dakahlia','Sharqia','Gharbia','Monufia','Beheira','Kafr El Sheikh','Damietta','Port Said','Ismailia','Suez','North Sinai','South Sinai','Faiyum','Beni Suef','Minya','Asyut','Sohag','Qena','Luxor','Aswan','Red Sea','New Valley','Matrouh'];
     Object.keys(ranges).forEach(function (g,i) { select.add(new Option(en?ge[i]:g,g)); });
     try { var saved = localStorage.getItem(areaKey) || JSON.parse(localStorage.getItem('devori_form_v1') || '{}').gov; if (saved && ranges[saved]) select.value = saved; } catch (e) {}
+    function dayMonth(d) {
+      var loc = en?'en-GB':'ar-EG';
+      return [new Intl.DateTimeFormat(loc,{day:'numeric',timeZone:'UTC'}).format(d),
+              new Intl.DateTimeFormat(loc,{month:'long',timeZone:'UTC'}).format(d)];
+    }
+    function fmtRange(from,to) {
+      var a=dayMonth(from), b=dayMonth(to);
+      if (en) { return a[1]===b[1] ? 'Estimated arrival: '+a[0]+'\u2013'+b[0]+' '+b[1]
+                                   : 'Estimated arrival: '+a[0]+' '+a[1]+' \u2013 '+b[0]+' '+b[1]; }
+      return a[1]===b[1] ? 'التوصيل المتوقع: من '+a[0]+' إلى '+b[0]+' '+b[1]
+                         : 'التوصيل المتوقع: من '+a[0]+' '+a[1]+' إلى '+b[0]+' '+b[1];
+    }
+    window.DVDelivery.fmtRange = fmtRange;
     function paint() {
       var r=range(select.value), base=egyptDate();
-      var f=new Intl.DateTimeFormat(en?'en-GB':'ar-EG',{day:'numeric',month:'short',timeZone:'UTC'});
-      var from=f.format(addBusinessDays(base,r[0])), to=f.format(addBusinessDays(base,r[1]));
-      dates.textContent=en?'Estimated arrival: '+from+' to '+to:'التوصيل المتوقع: '+from+' لـ '+to;
+      dates.textContent=fmtRange(addBusinessDays(base,r[0]), addBusinessDays(base,r[1]));
     }
     select.addEventListener('change',function(){try { if (select.value) localStorage.setItem(areaKey,select.value); else localStorage.removeItem(areaKey); } catch(e) {} paint(); });
     row.append(dates,select); strip.appendChild(row);
