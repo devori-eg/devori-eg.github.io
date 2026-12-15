@@ -129,8 +129,13 @@
     };
     var chip = document.querySelector('.colourpick .cchip.is-on');
     var pagePid = document.body.getAttribute('data-pid') || '';
-    if (chip && pagePid && item.id === pagePid) { item.colour = chip.getAttribute('data-colour'); }
-    item.k = item.id + (item.colour ? '|' + item.colour : '');
+    if (chip && pagePid && item.id === pagePid) {
+      var chipColour = chip.getAttribute('data-colour'); if (chipColour) { item.colour = chipColour; }
+      var chipSize = chip.getAttribute('data-size'); if (chipSize) { item.size = chipSize; }
+    }
+    if (!item.size) { var btnSize = btn.getAttribute('data-size'); if (btnSize) { item.size = btnSize; } }
+    if (item.size) { item.name = item.name + ' ' + item.size; }
+    item.k = item.id + (item.size ? '|' + item.size : '') + (item.colour ? '|' + item.colour : '');
     return item;
   }
   document.addEventListener('click', function (ev) {
