@@ -259,9 +259,11 @@
     var w=sl.clientWidth||1;
     var i=Math.round(Math.abs(sl.scrollLeft)/w);
     var img=figs[i]; if(!img) return;
-    var src=img.getAttribute('src');
+    var src=img.getAttribute('src')||'';
+    var file=src.split('/').pop();
     for(var k=0;k<chips.length;k++){
-      if(chips[k].getAttribute('data-photo')===src && !chips[k].classList.contains('is-on')){
+      var ph=(chips[k].getAttribute('data-photo')||'');
+      if(ph && ph.split('/').pop()===file && !chips[k].classList.contains('is-on')){
         for(var j=0;j<chips.length;j++){chips[j].classList.remove('is-on')}
         chips[k].classList.add('is-on');
         return;
