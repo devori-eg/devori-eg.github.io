@@ -248,3 +248,29 @@
 </script>
 <script defer src="../assets/i18n-ui.js?v=00d4e208"></script>
 <script defer src="../assets/i18n.js?v=f19d2940"></script>
+<script>
+(function(){
+  var sl=document.getElementById('pslider'); if(!sl) return;
+  var pick=document.querySelector('.colourpick'); if(!pick) return;
+  var chips=[].slice.call(pick.querySelectorAll('.cchip'));
+  var figs=[].slice.call(sl.querySelectorAll('img.photo'));
+  if(chips.length<2||figs.length<2) return;
+  function sync(){
+    var w=sl.clientWidth||1;
+    var i=Math.round(Math.abs(sl.scrollLeft)/w);
+    var img=figs[i]; if(!img) return;
+    var src=img.getAttribute('src');
+    for(var k=0;k<chips.length;k++){
+      if(chips[k].getAttribute('data-photo')===src && !chips[k].classList.contains('is-on')){
+        for(var j=0;j<chips.length;j++){chips[j].classList.remove('is-on')}
+        chips[k].classList.add('is-on');
+        return;
+      }
+    }
+  }
+  var q=false;
+  sl.addEventListener('scroll',function(){ if(q) return; q=true; setTimeout(function(){q=false;sync()},120); },{passive:true});
+  var dots=document.querySelector('.pdots');
+  if(dots){dots.addEventListener('click',function(){setTimeout(sync,320)});}
+})();
+</script>
