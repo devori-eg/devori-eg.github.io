@@ -3,6 +3,14 @@
   var grid = document.getElementById('grid');
   var PAGECAT = document.documentElement.getAttribute('data-cat') || '';
   var PAGESCOPE = document.documentElement.getAttribute('data-scope') || '';
+  /* Subcategory of each product, read off the server-rendered cards before the
+     grid is re-painted from the catalogue. Category pages ship the mapping on
+     the cards; pages that build their grid from scratch simply get none. */
+  var TYPEMAP = {};
+  [].forEach.call(document.querySelectorAll('#grid .card[data-id][data-type]'), function (c) {
+    var t = c.getAttribute('data-type');
+    if (t) { TYPEMAP[c.getAttribute('data-id')] = t; }
+  });
   function boot(DATA) {
 
   function norm(v) {
@@ -81,13 +89,13 @@
     var fresh = p.new ? '<span class="newtag">جديد</span>' : '';
     if (p.best) { fresh += '<span class="newtag besttag">الأكثر مبيعًا</span>'; }
     if (p.range) {
-      return '<li class="card" data-id="' + p.id + '" data-range="1">' + fresh +
+      return '<li class="card" data-id="' + p.id + '" data-type="' + (TYPEMAP[p.id] || '') + '" data-range="1">' + fresh +
         '<a class="tile" href="' + BASE + 'p/' + p.id + '.html">' +
         '<span class="thumb"><img src="' + src + '" alt="' + p.name.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
         '<span class="name">' + p.name + '</span><span class="price">من ' + p.price + ' جنيه</span></a>' +
         '<button class="fav' + on + '" type="button" data-fav="' + p.id + '" aria-label="ضيفي للمفضلة">' + (on ? '♥' : '♡') + '</button></li>';
     }
-    return '<li class="card" data-id="' + p.id + '">' + fresh +
+    return '<li class="card" data-id="' + p.id + '" data-type="' + (TYPEMAP[p.id] || '') + '">' + fresh +
       '<a class="tile" href="' + BASE + 'p/' + p.id + '.html">' +
       '<span class="thumb"><img src="' + src + '" alt="' + p.name.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
       '<span class="name">' + p.name + '</span><span class="price">' + (window.dvOld ? '<s>' + dvOld(p.price) + ' جنيه</s> ' : '') + p.priceText + '</span></a>' +
@@ -117,6 +125,28 @@
     var empty = document.getElementById('empty');
     var more = document.getElementById('more');
     var chips = [].slice.call(document.querySelectorAll('.chip'));
+    /* subcategory chips and price bands sit under the header on category pages */
+    var tchips = [].slice.call(document.querySelectorAll('.tchip'));
+    var bchips = [].slice.call(document.querySelectorAll('.bchip'));
+    var ptype = '', band = '', onlyOff = false;
+    /* a filtered category is linkable: ?type=set or ?band=lt300 open on that view */
+    var sp0 = null;
+    try { sp0 = new URLSearchParams(location.search || ''); } catch (e) { sp0 = null; }
+    if (sp0) {
+      var vt = sp0.get('type') || '';
+      if (vt && tchips.some(function (x) { return x.getAttribute('data-type') === vt; })) { ptype = vt; }
+      var vb = sp0.get('band') || '';
+      if (vb === 'off') { onlyOff = true; }
+      else if (vb === 'lt300' || vb === 'mid' || vb === 'gt600') { band = vb; }
+      if (ptype || band || onlyOff) {
+        tchips.forEach(function (x) { x.classList.toggle('is-on', (x.getAttribute('data-type') || '') === ptype); });
+        bchips.forEach(function (x) {
+          var bv = x.getAttribute('data-band');
+          if (bv === 'off') { x.classList.toggle('is-on', onlyOff); }
+          else { x.classList.toggle('is-on', bv === band); }
+        });
+      }
+    }
     var PAGE = (PAGECAT || PAGESCOPE) ? 100000 : 24, shown = PAGE, cat = PAGECAT || 'all', order = PAGESCOPE ? 'keep' : 'new';
     if (resultsPage && sort) {
       var savedOrder = new URLSearchParams(location.search).get('sort');
@@ -202,6 +232,11 @@
       var lo = parseInt(pmin && pmin.value, 10), hi = parseInt(pmax && pmax.value, 10);
       all.forEach(function (d) {
         if (cat !== 'all' && d.p.cat !== cat) { return; }
+        if (ptype && TYPEMAP[d.p.id] !== ptype) { return; }
+        if (band === 'lt300' && d.price >= 300) { return; }
+        if (band === 'mid' && (d.price < 300 || d.price > 600)) { return; }
+        if (band === 'gt600' && d.price <= 600) { return; }
+        if (onlyOff && !(struckOf(d.p) > d.price)) { return; }
         if (!isNaN(lo) && d.price < lo) { return; }
         if (!isNaN(hi) && d.price > hi) { return; }
         if (!qv.trim()) { if (!resultsPage) { strict.push(d); } return; }
@@ -249,6 +284,10 @@
       });
       var cntEl = document.getElementById('count');
       if (cntEl) { cntEl.textContent = total + ' منتج'; }
+      /* a filtered grid is the answer to a tap: live.js must not top it back up
+         with the products the filter just took out */
+      window.__DVFilterState = (ptype || band || onlyOff ||
+        (q && q.value.trim()) || (pmin && pmin.value) || (pmax && pmax.value)) ? 1 : 0;
       if (empty) { empty.hidden = !(resultsPage && !total); }
       if (more) { more.hidden = s.length <= shown; }
       paintHearts();
@@ -272,6 +311,36 @@
         cat = c.getAttribute('data-cat');
         shown = PAGE;
         paint();
+      });
+    });
+    tchips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        var v = c.getAttribute('data-type') || '';
+        ptype = (ptype === v) ? '' : v;
+        tchips.forEach(function (x) {
+          x.classList.toggle('is-on', (x.getAttribute('data-type') || '') === ptype);
+        });
+        shown = PAGE;
+        paint();
+        saveState();
+      });
+    });
+    bchips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        var v = c.getAttribute('data-band');
+        if (v === 'off') {
+          onlyOff = !onlyOff;
+          c.classList.toggle('is-on', onlyOff);
+        } else {
+          band = (band === v) ? '' : v;
+          bchips.forEach(function (x) {
+            var bv = x.getAttribute('data-band');
+            if (bv !== 'off') { x.classList.toggle('is-on', bv === band); }
+          });
+        }
+        shown = PAGE;
+        paint();
+        saveState();
       });
     });
     if (more) { more.addEventListener('click', function () { shown += PAGE; paint(); }); }

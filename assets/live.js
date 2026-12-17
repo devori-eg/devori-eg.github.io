@@ -312,6 +312,10 @@
     if (!cat) { return; }
     var grid = document.getElementById('grid');
     if (!grid) { return; }
+    /* app.js owns the grid once a chip, band, search or price filter is on:
+       adding the missing products back would undo the filter just applied.
+       The next unfiltered paint tops the grid up again. */
+    if (window.__DVFilterState) { return; }
     var cards = grid.querySelectorAll('.card[data-id]');
     var have = {};
     for (var i = 0; i < cards.length; i++) {
