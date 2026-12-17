@@ -1250,6 +1250,8 @@ window.DVI18N_NAMES = {
 "البسكوت اللي في الصورة مش جزء من الطبق.": "The biscuits in the photo are not part of it.",
 "ورق فويل لدوائر البوتجاز ١٠ قطع": "10 foil sheets for gas burner rings",
 "ورق فويل لدوائر البوتجاز، الورقة مربعة وفي نصها دايرة مقصوصة على مقاس عين البوتجاز، والعبوة فيها ١٠ ورقات.": "Foil sheets for gas burner rings: the sheet is square with a round hole cut in the middle to fit the burner, and the pack holds 10 sheets.",
+"طقم توابل خشبي مربع ١٢ قطعة": "Square wooden spice rack with 12 jars",
+"طقم توابل خشبي مربع: ١٢ برطمان زجاج بغطا خشب دائري على رف خشب مربع، والرف جزء من الطقم.": "Square wooden spice rack: 12 glass jars with round wooden lids on a square wooden rack, and the rack is part of the set.",
 };
 window.DVI18N_SENT = {
 "طقم فوانيس مودرن مفرغة ٣ قطع.": "Set of 3 modern cut-out lanterns.",
