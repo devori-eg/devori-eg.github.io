@@ -37,7 +37,7 @@
 <form id="orderform" class="orderform">
 <label>الاسم<input name="name" required autocomplete="name" placeholder="اسمك زي ما تحبي نناديكي بيه"></label>
 <label>رقم الموبايل<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" pattern="[0-9 +٠-٩۰-۹]{10,15}"></label>
-<label>المحافظة<select name="gov" required><option value="القاهرة">القاهرة</option><option value="الجيزة">الجيزة</option><option value="الإسكندرية">الإسكندرية</option><option value="القليوبية">القليوبية</option><option value="الدقهلية">الدقهلية</option><option value="الشرقية">الشرقية</option><option value="الغربية">الغربية</option><option value="المنوفية">المنوفية</option><option value="البحيرة">البحيرة</option><option value="كفر الشيخ">كفر الشيخ</option><option value="دمياط">دمياط</option><option value="بورسعيد">بورسعيد</option><option value="الإسماعيلية">الإسماعيلية</option><option value="السويس">السويس</option><option value="شمال سيناء">شمال سيناء</option><option value="جنوب سيناء">جنوب سيناء</option><option value="الفيوم">الفيوم</option><option value="بني سويف">بني سويف</option><option value="المنيا">المنيا</option><option value="أسيوط">أسيوط</option><option value="سوهاج">سوهاج</option><option value="قنا">قنا</option><option value="الأقصر">الأقصر</option><option value="أسوان">أسوان</option><option value="البحر الأحمر">البحر الأحمر</option><option value="الوادي الجديد">الوادي الجديد</option><option value="مطروح">مطروح</option></select></label>
+<label>المحافظة<select name="gov" required><option value="" selected>اختاري المحافظة</option><option value="القاهرة">القاهرة</option><option value="الجيزة">الجيزة</option><option value="الإسكندرية">الإسكندرية</option><option value="القليوبية">القليوبية</option><option value="الدقهلية">الدقهلية</option><option value="الشرقية">الشرقية</option><option value="الغربية">الغربية</option><option value="المنوفية">المنوفية</option><option value="البحيرة">البحيرة</option><option value="كفر الشيخ">كفر الشيخ</option><option value="دمياط">دمياط</option><option value="بورسعيد">بورسعيد</option><option value="الإسماعيلية">الإسماعيلية</option><option value="السويس">السويس</option><option value="شمال سيناء">شمال سيناء</option><option value="جنوب سيناء">جنوب سيناء</option><option value="الفيوم">الفيوم</option><option value="بني سويف">بني سويف</option><option value="المنيا">المنيا</option><option value="أسيوط">أسيوط</option><option value="سوهاج">سوهاج</option><option value="قنا">قنا</option><option value="الأقصر">الأقصر</option><option value="أسوان">أسوان</option><option value="البحر الأحمر">البحر الأحمر</option><option value="الوادي الجديد">الوادي الجديد</option><option value="مطروح">مطروح</option></select></label>
 <p class="note" id="govfee" hidden></p>
 <label>العنوان بالتفصيل<textarea name="addr" required rows="3" placeholder="الشارع، رقم العمارة، الدور، رقم الشقة"></textarea></label>
 <label>علامة مميزة (اختياري)<input name="landmark" placeholder="جنب الجامع، فوق الصيدلية، قصاد المدرسة…"></label>
@@ -130,6 +130,10 @@
   }
   function clearForm(){try{localStorage.removeItem(FKEY)}catch(e){}}
   function govValue(){ var el=document.querySelector('#orderform [name=gov]'); return el?el.value:''; }
+  /* the governorate starts empty on purpose: a default of القاهرة would show a
+     Cairo fee to a customer in أسوان before she ever picked. The send button
+     stays off until she picks, so nobody sends an order with no shipping. */
+  function syncSend(){ var b=document.getElementById('sendbtn'); if(b&&!sending){ b.disabled=!govValue(); } }
   function read(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
   function clearCart(){try{localStorage.setItem(KEY,'[]')}catch(e){}}
   function money(n){return n+' جنيه'}
@@ -393,7 +397,7 @@
     try{if(window.crypto&&crypto.randomUUID){return crypto.randomUUID()}}catch(e){}
     return 'k'+Date.now()+'-'+Math.random().toString(36).slice(2,10);
   }
-  function unlock(){sending=false;var b=document.getElementById('sendbtn'); if(b){b.disabled=false} try{sendLabel(totals())}catch(e){}}
+  function unlock(){sending=false;var b=document.getElementById('sendbtn'); if(b){b.disabled=false} syncSend(); try{sendLabel(totals())}catch(e){}}
   function focusField(n){var el=document.querySelector('#orderform [name='+n+']'); if(el){try{el.focus()}catch(e){}}}
   function showFail(msg, nogift){
     var p=document.getElementById('failmsg');
@@ -433,6 +437,7 @@
     if(hp&&hp.value){return}
     if(Date.now()-LOADTS<2500){err('استني لحظة وجرّب تاني.');return}
     if(!t.v.length){err('السلة فاضية. اختاري منتج الأول.');return}
+    if(!t.gov){err('اختاري المحافظة الأول عشان نعرف نحسب الشحن.');focusField('gov');return}
     /* the catalogue is the only thing that says a product still exists. When this
        visit could not read it, we say so and send nothing rather than guess from
        an old cache: a price can be a little stale, an existence cannot. */
@@ -503,8 +508,9 @@
   document.getElementById('orderform').addEventListener('submit',function(ev){ev.preventDefault();submitOrder()});
   document.getElementById('orderform').addEventListener('input',function(){attemptKey=null; saveForm()});
   var _gov=document.querySelector('#orderform [name=gov]');
-  if(_gov){_gov.addEventListener('change',saveForm)}
+  if(_gov){_gov.addEventListener('change',function(){saveForm();syncSend()})}
   fillForm();
+  syncSend();
   /* the governorate can be restored twice: from our saved form, and by the
      browser's own form restore on reload. Repaint on both, so the fee, the days
      and the total always match the governorate the customer sees selected. */
