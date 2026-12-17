@@ -493,8 +493,16 @@
   else if (window.__DEVORI_URL__) {
     var warm = PAGESCOPE === 'search' ? readCache() : null;
     var painted = false;
-    if (warm && warm.products && warm.products.length) {
+    /* this script runs before the rest of the page is parsed, so the grid's
+       controls are not in the document yet: paint from the stored catalogue
+       once the DOM is ready, never straight away */
+    function bootWarm() {
+      if (!warm || !warm.products || !warm.products.length) { return; }
       try { boot(warm); painted = true; } catch (e) { painted = false; }
+    }
+    if (warm) {
+      if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', bootWarm); }
+      else { bootWarm(); }
     }
     fetch(window.__DEVORI_URL__).then(function (r) { return r.json(); }).then(function (D) {
       if (painted && window.__DVSetData) { window.__DVSetData(D); } else { boot(D); }
