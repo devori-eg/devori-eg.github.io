@@ -107,7 +107,8 @@
   var GOVFEE={"القاهرة": 100, "الجيزة": 100, "الإسكندرية": 100, "القليوبية": 100, "الدقهلية": 100, "الشرقية": 100, "الغربية": 100, "المنوفية": 100, "البحيرة": 100, "كفر الشيخ": 100, "دمياط": 100, "بورسعيد": 100, "الإسماعيلية": 100, "السويس": 100, "شمال سيناء": 160, "جنوب سيناء": 160, "الفيوم": 125, "بني سويف": 125, "المنيا": 125, "أسيوط": 125, "سوهاج": 125, "قنا": 125, "الأقصر": 125, "أسوان": 125, "البحر الأحمر": 160, "الوادي الجديد": 160, "مطروح": 160};
   function feeFor(g){ if(!g) return null; var f=GOVFEE[g]; return typeof f==='number'?f:125; }
   /* delivery days for the picked governorate, from the same map the shipping table uses */
-  function daysText(g){ var d=window.DVDelivery.range(g); return d[0]+'–'+d[1]+' أيام عمل'; }
+  function arDigits(n){ return String(n).replace(/[0-9]/g,function(c){return '٠١٢٣٤٥٦٧٨٩'[+c]}) }
+  function daysText(g){ var d=window.DVDelivery.range(g); return arDigits(d[0])+'–'+arDigits(d[1])+' أيام عمل'; }
   function saveForm(){
     try{
       var f=document.getElementById('orderform'); if(!f) return;
@@ -227,7 +228,7 @@
     el.hidden=false;
     if(!t.gov){el.textContent='الشحن من ١٠٠ جنيه حسب المحافظة — بيتحدد لما تختاري محافظتك.'; return}
     el.textContent = (t.sub>=FREE ? 'الشحن مجاني لأن طلبك فوق '+money(FREE)+'.'
-                                  : 'الشحن لمحافظة '+t.gov+': '+money(t.ship)+'.')
+                                  : 'الشحن لمحافظة '+t.gov+': '+money(feeFor(t.gov)||0)+'.')
                      + ' التوصيل '+daysText(t.gov)+'.';
   }
   var govSel=document.querySelector('#orderform [name=gov]');
