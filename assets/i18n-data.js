@@ -3136,4 +3136,6 @@ window.DVI18N_SENT = {
 "علب": "boxes",
 "مج": "mugs",
 "برطمانات شفافة بغطا بيتقفل بكليبس معدني.": "Clear jars with a lid that closes with a metal clip.",
+"اختاري منتج": "choose a product",
+"السلة فاضية. اختاري منتج الأول.": "The cart is empty. Choose a product first.",
 };
