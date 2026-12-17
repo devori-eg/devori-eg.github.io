@@ -112,5 +112,19 @@
     if (s === 3 && desc) { var d = score(query, norm(desc)); if (d !== 3) { s = Math.max(d, 1); } }
     return s;
   }
-  window.DVMatch = { norm: norm, stem: stem, rank: rank, score: score, scoreProduct: scoreProduct };
+  /* same scoring, but says where the hit came from: a name match outranks a
+     hit buried in a description, which is what keeps a folding desk out of the
+     first results for «علب تخزين» */
+  function scoreProductParts(query, product, normalizedName) {
+    var s = score(query, normalizedName == null ? norm(product.name) : normalizedName);
+    if (s !== 3) { return { rank: s, where: 'name' }; }
+    var desc = product.desc || product.description;
+    if (desc) {
+      var d = score(query, norm(desc));
+      if (d !== 3) { return { rank: Math.max(d, 1), where: 'desc' }; }
+    }
+    return { rank: 3, where: 'none' };
+  }
+  window.DVMatch = { norm: norm, stem: stem, rank: rank, score: score,
+                     scoreProduct: scoreProduct, scoreProductParts: scoreProductParts };
 })();

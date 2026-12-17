@@ -192,6 +192,14 @@
     }
     var BEST = ['n443','m049','p04','n189','n252','m091','n044','n136','n168','m102','n326','p44'];
     var recent = all.slice().sort(function (a, b) { return (b.date > a.date) ? 1 : (b.date < a.date ? -1 : 0); });
+    /* the results page paints from the cached catalogue first, then swaps in the
+       fresh one when it lands: one boot, one set of listeners, no blank wait */
+    if (resultsPage) {
+      window.__DVSetData = function (D) {
+        all = D.products.map(function (p) { return { p: p, hay: NORM(p.name), price: p.price, date: p.date || '' }; });
+        paint();
+      };
+    }
 
     /* ---------- remember scroll + filters across back navigation ---------- */
     /* one saved position per page: a shared key let the page you landed on
@@ -231,7 +239,7 @@
     /* exact and prefix hits first; edit-distance hits go under their own heading */
     function matches() {
       var qv = (q && q.value) || '';
-      var strict = [], near = [];
+      var strict = [], near = [], desc = [];
       var lo = parseInt(pmin && pmin.value, 10), hi = parseInt(pmax && pmax.value, 10);
       all.forEach(function (d) {
         if (cat !== 'all' && d.p.cat !== cat) { return; }
@@ -243,11 +251,17 @@
         if (!isNaN(lo) && d.price < lo) { return; }
         if (!isNaN(hi) && d.price > hi) { return; }
         if (!qv.trim()) { if (!resultsPage) { strict.push(d); } return; }
+        if (resultsPage && window.DVMatch.scoreProductParts) {
+          var part = window.DVMatch.scoreProductParts(qv, d.p, d.hay);
+          if (part.rank === 3) { return; }
+          if (part.where === 'desc') { desc.push(d); } else { (part.rank <= 1 ? strict : near).push(d); }
+          return;
+        }
         var sc = resultsPage ? window.DVMatch.scoreProduct(qv, d.p, d.hay) : window.DVMatch.score(qv, d.hay);
         if (sc === 3) { return; }
         (sc <= 1 ? strict : near).push(d);
       });
-      return { strict: strict, near: near };
+      return { strict: strict, near: near, desc: desc };
     }
     function sortList(list) {
       if (order === 'keep') { return list; }
@@ -257,19 +271,31 @@
     }
     function paint() {
       var m = matches();
-      var s = sortList(m.strict.slice()), n = sortList(m.near.slice());
+      var s = sortList(m.strict.slice()), n = sortList(m.near.slice()), dn = sortList((m.desc || []).slice());
       var qv = (q && q.value) || '';
       var html = s.slice(0, shown).map(function (d) { return tileHTML(d.p); }).join('');
       if (qv.trim() && n.length) {
         html += '<div class="gridhead">قريب من اللي كتبتيه</div>';
         html += n.slice(0, resultsPage ? n.length : 6).map(function (d) { return tileHTML(d.p); }).join('');
       }
-      var total = s.length + n.length;
+      if (qv.trim() && dn.length) {
+        html += '<div class="gridhead">نتايج تانية</div>';
+        html += dn.slice(0, resultsPage ? dn.length : 6).map(function (d) { return tileHTML(d.p); }).join('');
+      }
+      var total = s.length + n.length + dn.length;
       if (resultsPage && (order === 'asc' || order === 'desc')) {
-        html = sortList(m.strict.concat(m.near)).map(function (d) { return tileHTML(d.p); }).join('');
+        html = sortList(m.strict.concat(m.near, m.desc || [])).map(function (d) { return tileHTML(d.p); }).join('');
       }
       if (resultsPage && !total) {
-        if (empty) { empty.textContent = qv.trim() ? 'مفيش منتجات مطابقة للبحث.' : 'اكتبي كلمة في خانة البحث.'; }
+        if (qv.trim()) {
+          var byId2 = {};
+          all.forEach(function (d) { byId2[d.p.id] = d; });
+          var picks2 = BEST.map(function (id) { return byId2[id]; }).filter(Boolean).slice(0, 4);
+          html = '<div class="gridhead">مفيش حاجة بالاسم ده. بس ممكن يعجبك:</div>'
+               + picks2.map(function (d) { return tileHTML(d.p); }).join('')
+               + '<li class="seemoreli"><a class="seemore" href="' + BASE + 'index.html">شوفي كل المنتجات</a></li>';
+          if (empty) { empty.textContent = 'مفيش نتايج لكلمة «' + qv.trim() + '».'; }
+        } else if (empty) { empty.textContent = 'اكتبي كلمة في خانة البحث.'; }
       } else if (!total) {
         /* nothing matched: show four best sellers and a way out instead of a bare no-results line */
         var byId = {};
@@ -443,6 +469,19 @@
   paintHearts();
 
   }
+  var CAT_CACHE = 'dv_cat_v1';
+  function readCache() { try { return JSON.parse(localStorage.getItem(CAT_CACHE) || 'null'); } catch (e) { return null; } }
+  function writeCache(D) { try { localStorage.setItem(CAT_CACHE, JSON.stringify(D)); } catch (e) {} }
   if (window.__DEVORI__) { boot(window.__DEVORI__); }
-  else if (window.__DEVORI_URL__) { fetch(window.__DEVORI_URL__).then(function(r){return r.json();}).then(boot).catch(function(){}); }
+  else if (window.__DEVORI_URL__) {
+    var warm = PAGESCOPE === 'search' ? readCache() : null;
+    var painted = false;
+    if (warm && warm.products && warm.products.length) {
+      try { boot(warm); painted = true; } catch (e) { painted = false; }
+    }
+    fetch(window.__DEVORI_URL__).then(function (r) { return r.json(); }).then(function (D) {
+      if (painted && window.__DVSetData) { window.__DVSetData(D); } else { boot(D); }
+      writeCache(D);
+    }).catch(function () {});
+  }
 })();
