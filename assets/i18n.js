@@ -172,6 +172,23 @@
         if (ok) return out.join(' · ');
       }
     }
+    /* several sentences in one node: try each sentence whole first, so a
+       sentence that is in the dictionary as written wins over its comma
+       pieces. The comma-aware pass below stays as the fallback. */
+    if (/[.؟!]/.test(s)) {
+      var whole = s.split(/(?<=[.؟!])\s+/), wout = [], wok = false;
+      if (whole.length > 1) {
+        for (var w = 0; w < whole.length; w++) {
+          var sent = whole[w].trim();
+          if (!sent) continue;
+          if (!hasAr(sent)) { wout.push(sent); wok = true; continue; }
+          var we = t(sent, depth + 1);
+          if (we == null) { wok = false; break; }
+          wok = true; wout.push(we);
+        }
+        if (wok && wout.length) return wout.join(' ');
+      }
+    }
     /* several sentences in one node */
     if (/[.؟!]/.test(s)) {
       var ss = s.split(/(?<=[.؟!])\s+|(?<=،)\s*/), outs = [], good = false;
