@@ -3212,4 +3212,6 @@ window.DVI18N_SENT = {
 "زجاجة ستانلس ٥٠٠ مل بنقشة فيونكة": "Stainless bottle, 500 ml, bow print",
 "ماكينة فشار بالهواء السخن من غير زيت، ١٢٠٠ وات، وبتاخد من ٤٠ لـ ٦٠ جرام.": "A hot-air popcorn maker with no oil, 1200 W, taking 40 to 60 grams.",
 "زجاجة ستانلس ٥٠٠ مل مطبوع عليها فيونكة، واللون الأبيض بس هو المتاح.": "A 500 ml stainless bottle printed with bows, and white is the only colour available.",
+"عياشة خشب زان ٤٢×٢٨×١٧ سم": "Beech wood tray, 42×28×17 cm",
+"عياشة خشب بالدرج ٤٢×٢٨×٢٥ سم": "Wooden tray with a pull-out drawer, 42×28×25 cm",
 };
