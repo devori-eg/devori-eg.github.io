@@ -1378,6 +1378,8 @@
 
   /* ---------- boot ---------- */
   function enter() {
+    /* whoever can open this panel is not a customer: stop counting this browser */
+    try { localStorage.setItem('dv_internal', '1'); } catch (e) {}
     $('loginview').hidden = true;
     $('top').hidden = false;
     $('listview').hidden = false;
