@@ -290,7 +290,6 @@ window.DVI18N_NAMES = {
 "طقم صواني تقديم قطعتين": "Serving tray set, 2 pieces",
 "فرشة شعر بخزان زيت": "Hair brush with oil tank",
 "طقم معالق ذهبي بيد": "Gold spoon set with handles",
-"طقم خشاف نجمي 6 قطع": "Star dessert bowl set, 6 pieces",
 "طقم خشاف قلب بإطار ذهبي": "Heart dessert bowl set with gold rim",
 "طقم كوب قهوة": "Coffee cup set",
 "طقم فنجان قهوة": "Coffee cup set",
@@ -1242,7 +1241,7 @@ window.DVI18N_NAMES = {
 "طقم جوانتي وماسك حراري": "Heat glove and holder set",
 "علبة جوانتي سيليكون": "Silicone glove case",
 "جوانتي حراري سيليكون": "Silicone heat glove",
-"طقم خشاف نجمي ١٢ قطعة (٦ أطباق و٦ بولات)": "Star dessert set, 12 pieces (6 plates and 6 bowls)",
+"طقم خشاف نجمي ٦ أطباق و٦ بولات": "Star dessert set, 6 plates and 6 bowls",
 };
 window.DVI18N_SENT = {
 "طقم فوانيس مودرن مفرغة ٣ قطع.": "Set of 3 modern cut-out lanterns.",
@@ -2019,7 +2018,7 @@ window.DVI18N_SENT = {
 "طقم خشاف كريستال 7 قطع بيتقدم فيه الحلويات للضيوف.": "7-piece crystal dessert bowl set, sweets for guests are served in it.",
 "طقم خشاف مضلع 12 قطعة بيتحط فيه الخشاف على السفرة في رمضان.": "12-piece fluted dessert bowl set, khushaf goes in it on the table in Ramadan.",
 "طقم خشاف منقرش للمهلبية بيتقدم فيه الحلويات للضيوف.": "Embossed dessert bowl set for muhallebi, sweets for guests are served in it.",
-"طقم خشاف نجمي 6 قطع، خامته زجاج.": "6-piece star dessert bowl set, made of glass.",
+"طقم خشاف نجمي ٦ أطباق و٦ بولات، خامته زجاج.": "6-piece star dessert bowl set, made of glass.",
 "طقم خشاف وتقديم حلويات زجاج، العدد 12 قطعة.": "Glass dessert bowl and sweets serving set, 12 pieces.",
 "طقم دسبنسر بورسلين بيستخدم في البيت كل يوم.": "Porcelain dispenser set, used in the home every day.",
 "طقم دسبنسر صابون وشاور بورسلين بيستخدم في تنظيف البيت.": "Porcelain soap and shower dispenser set, used for cleaning the home.",
