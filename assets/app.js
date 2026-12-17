@@ -258,13 +258,13 @@
         if (!isNaN(lo) && d.price < lo) { return; }
         if (!isNaN(hi) && d.price > hi) { return; }
         if (!qv.trim()) { if (!resultsPage) { strict.push(d); } return; }
-        if (resultsPage && window.DVMatch.scoreFields) {
+        if (resultsPage && window.DVMatch && window.DVMatch.scoreFields) {
           var where = window.DVMatch.scoreFields(qv, d.p.name, CATLABEL[d.p.cat] || '', TYPELABEL[d.p.type] || '', d.p.desc || '');
           if (where === 9) { return; }
           if (where === 1) { strict.push(d); } else if (where === 2) { near.push(d); } else { desc.push(d); }
           return;
         }
-        var sc = resultsPage ? window.DVMatch.scoreProduct(qv, d.p, d.hay) : window.DVMatch.score(qv, d.hay);
+        var sc = (resultsPage && window.DVMatch.scoreProduct) ? window.DVMatch.scoreProduct(qv, d.p, d.hay) : (window.DVMatch ? window.DVMatch.score(qv, d.hay) : 3);
         if (sc === 3) { return; }
         (sc <= 1 ? strict : near).push(d);
       });
@@ -501,8 +501,11 @@
       try { boot(warm); painted = true; } catch (e) { painted = false; }
     }
     if (warm) {
-      if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', bootWarm); }
-      else { bootWarm(); }
+      /* match.js is a deferred script that runs after this one, so the matcher
+         is not there yet: wait for DOMContentLoaded, which fires after every
+         deferred script has run */
+      if (document.readyState === 'complete') { bootWarm(); }
+      else { document.addEventListener('DOMContentLoaded', bootWarm); }
     }
     fetch(window.__DEVORI_URL__).then(function (r) { return r.json(); }).then(function (D) {
       if (painted && window.__DVSetData) { window.__DVSetData(D); } else { boot(D); }
