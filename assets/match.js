@@ -125,6 +125,35 @@
     }
     return { rank: 3, where: 'none' };
   }
+  /* where a word hits matters more than how close it is: a name hit beats a
+     category hit, and a category hit beats a word buried in the description.
+     Every word has to land somewhere, but two words may land in two different
+     fields, which is how «علب تخزين» finds the storage boxes. */
+  function fieldWords(s) { return norm(s).split(' ').filter(Boolean); }
+  function termInField(term, fieldWordsList) {
+    var st = stem(term);
+    for (var i = 0; i < fieldWordsList.length; i++) {
+      var w = fieldWordsList[i];
+      if (w === term || w === st || stem(w) === st) { return true; }
+      if (st.length >= 3 && w.indexOf(st) === 0) { return true; }
+    }
+    return false;
+  }
+  function scoreFields(query, name, catLabel, typeLabel, desc) {
+    var terms = fieldWords(query);
+    if (!terms.length) { return 1; }
+    var fields = [[1, fieldWords(name)], [2, fieldWords(catLabel)], [2, fieldWords(typeLabel)], [3, fieldWords(desc)]];
+    var worst = 0;
+    for (var i = 0; i < terms.length; i++) {
+      var best = 9;
+      for (var j = 0; j < fields.length; j++) {
+        if (fields[j][1].length && termInField(terms[i], fields[j][1]) && fields[j][0] < best) { best = fields[j][0]; }
+      }
+      if (best === 9) { return 9; }
+      if (best > worst) { worst = best; }
+    }
+    return worst || 1;
+  }
   window.DVMatch = { norm: norm, stem: stem, rank: rank, score: score,
-                     scoreProduct: scoreProduct, scoreProductParts: scoreProductParts };
+                     scoreProduct: scoreProduct, scoreProductParts: scoreProductParts, scoreFields: scoreFields };
 })();

@@ -3,6 +3,13 @@
   var grid = document.getElementById('grid');
   var PAGECAT = document.documentElement.getAttribute('data-cat') || '';
   var PAGESCOPE = document.documentElement.getAttribute('data-scope') || '';
+  /* the Arabic names a customer types for a category and a subcategory */
+  var CATLABEL = { ramadan: 'رمضان والفوانيس', cups: 'أكواب وزجاجات', serve: 'تقديم وسرفيس',
+    storage: 'التخزين والتنظيم', clean: 'النظافة والغسيل', bath: 'الحمام والعناية',
+    kitchen: 'أدوات المطبخ', decor: 'البيت والديكور', other: 'متفرقات' };
+  var TYPELABEL = { bottle: 'زجاجات وترمس', box: 'علب وبرطمانات', cook: 'حلل وصواني',
+    glass: 'كاسات وأكواب عصير', mug: 'مج حراري', org: 'منظمات وشماعات',
+    prep: 'بلانشات وتقطيع', set: 'أطقم', spice: 'توابل', tool: 'فرش وحوامل' };
   /* Subcategory of each product, read off the server-rendered cards before the
      grid is re-painted from the catalogue. Category pages ship the mapping on
      the cards; pages that build their grid from scratch simply get none. */
@@ -251,10 +258,10 @@
         if (!isNaN(lo) && d.price < lo) { return; }
         if (!isNaN(hi) && d.price > hi) { return; }
         if (!qv.trim()) { if (!resultsPage) { strict.push(d); } return; }
-        if (resultsPage && window.DVMatch.scoreProductParts) {
-          var part = window.DVMatch.scoreProductParts(qv, d.p, d.hay);
-          if (part.rank === 3) { return; }
-          if (part.where === 'desc') { desc.push(d); } else { (part.rank <= 1 ? strict : near).push(d); }
+        if (resultsPage && window.DVMatch.scoreFields) {
+          var where = window.DVMatch.scoreFields(qv, d.p.name, CATLABEL[d.p.cat] || '', TYPELABEL[d.p.type] || '', d.p.desc || '');
+          if (where === 9) { return; }
+          if (where === 1) { strict.push(d); } else if (where === 2) { near.push(d); } else { desc.push(d); }
           return;
         }
         var sc = resultsPage ? window.DVMatch.scoreProduct(qv, d.p, d.hay) : window.DVMatch.score(qv, d.hay);
@@ -275,11 +282,11 @@
       var qv = (q && q.value) || '';
       var html = s.slice(0, shown).map(function (d) { return tileHTML(d.p); }).join('');
       if (qv.trim() && n.length) {
-        html += '<div class="gridhead">قريب من اللي كتبتيه</div>';
+        html += '<div class="gridhead">من نفس القسم</div>';
         html += n.slice(0, resultsPage ? n.length : 6).map(function (d) { return tileHTML(d.p); }).join('');
       }
       if (qv.trim() && dn.length) {
-        html += '<div class="gridhead">نتايج تانية</div>';
+        html += '<div class="gridhead">في وصف المنتج</div>';
         html += dn.slice(0, resultsPage ? dn.length : 6).map(function (d) { return tileHTML(d.p); }).join('');
       }
       var total = s.length + n.length + dn.length;
