@@ -3574,4 +3574,5 @@ window.DVI18N_SENT = {
 "نتائج البحث | ديفوري": "Search results | Devori",
 "لوحة إدارة ديفوري": "Devori admin panel",
 "باسكت سيليكون ٣٨ لتر — ديفوري": "Silicone laundry basket, 38 L — Devori",
+"نتائج البحث": "Search results",
 };
