@@ -1237,7 +1237,12 @@ window.DVI18N_NAMES = {
 "جوانت حراري سيليكون": "Silicone heat glove",
 "ترابيزة مكواة ميني قابلة للطي ٦٠×٣٠×٢٠ سم": "Mini folding ironing table, 60×30×20 cm",
 "فرشة مواعين ميني بيد خشب": "Mini dish brush with a wooden handle",
-"طقم طواجن فخار ٦ قطع": "6-piece clay casserole set"
+"طقم طواجن فخار ٦ قطع": "6-piece clay casserole set",
+"سجادة تنشيف مع جوانتي 3 قطع": "Drying mat with a glove, 3 pieces",
+"طقم جوانتي وماسك حراري": "Heat glove and holder set",
+"علبة جوانتي سيليكون": "Silicone glove case",
+"جوانتي حراري سيليكون": "Silicone heat glove",
+"طقم خشاف نجمي ١٢ قطعة (٦ أطباق و٦ بولات)": "Star dessert set, 12 pieces (6 plates and 6 bowls)",
 };
 window.DVI18N_SENT = {
 "طقم فوانيس مودرن مفرغة ٣ قطع.": "Set of 3 modern cut-out lanterns.",
@@ -3565,4 +3570,8 @@ window.DVI18N_SENT = {
 "بغطا خشب وستاند خشب بيشيلها.": "with a wooden lid and a wooden stand that holds it.",
 "بولة زجاج مدورة واسعة": "Wide round glass bowl",
 "استاند معدني بيتطوي وبقى مسطح": "a metal stand that folds flat",
+"من نفس المجموعة": "From the same range",
+"نتائج البحث | ديفوري": "Search results | Devori",
+"لوحة إدارة ديفوري": "Devori admin panel",
+"باسكت سيليكون ٣٨ لتر — ديفوري": "Silicone laundry basket, 38 L — Devori",
 };
