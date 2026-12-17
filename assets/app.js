@@ -469,9 +469,19 @@
   paintHearts();
 
   }
-  var CAT_CACHE = 'dv_cat_v1';
-  function readCache() { try { return JSON.parse(localStorage.getItem(CAT_CACHE) || 'null'); } catch (e) { return null; } }
-  function writeCache(D) { try { localStorage.setItem(CAT_CACHE, JSON.stringify(D)); } catch (e) {} }
+  /* the stored catalogue is only good while it matches the catalogue version on
+     the page: an old copy must never paint, or a customer sees last month's
+     products and last month's prices until a fresh file happens to land */
+  var CAT_CACHE = 'dv_cat_v2';
+  var CAT_VER = (function () { var m = /[?&]v=([^&]+)/.exec(window.__DEVORI_URL__ || ''); return m ? m[1] : ''; })();
+  function readCache() {
+    try {
+      var o = JSON.parse(localStorage.getItem(CAT_CACHE) || 'null');
+      if (o && o.v === CAT_VER && o.d && o.d.products) { return o.d; }
+    } catch (e) {}
+    return null;
+  }
+  function writeCache(D) { try { localStorage.setItem(CAT_CACHE, JSON.stringify({ v: CAT_VER, d: D })); } catch (e) {} }
   if (window.__DEVORI__) { boot(window.__DEVORI__); }
   else if (window.__DEVORI_URL__) {
     var warm = PAGESCOPE === 'search' ? readCache() : null;
