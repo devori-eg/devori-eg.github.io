@@ -496,7 +496,7 @@
   /* the English shop needs an English search: the names it shows come from the
      translation file, so the matcher reads them too, on the search page only */
   if (PAGESCOPE === 'search') {
-    var enUrl = BASE + 'assets/search-en.json' + (window.__DEVORI_URL__ && window.__DEVORI_URL__.indexOf('v=') > -1 ? '?v=' + window.__DEVORI_URL__.split('v=')[1] : '');
+    var enUrl = BASE + 'assets/search-en.json?v=a63afac6';
     fetch(enUrl).then(function (r) { return r.json(); }).then(function (m) {
       window.__DVEN = m;
       if (window.__DVRepaint) { window.__DVRepaint(); }
