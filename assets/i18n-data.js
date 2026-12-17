@@ -3586,4 +3586,6 @@ window.DVI18N_SENT = {
 "نتائج البحث": "Search results",
 "طقم صواني تقديم ميلامين ٣ قطع: ليلكي ونعناعي وكريمي": "3-piece melamine serving tray set in lilac, mint and cream",
 "مطبوع عليهم كلام عربي ورسمة كوب.": "printed with Arabic calligraphy and a cup.",
+"طقم فوط ميكروفيبر ٣ قطع ‭٣٥×٣٥‬ سم": "3-piece microfibre towel set, 35 × 35 cm",
+"طقم فوط ميكروفيبر ٣ قطع مقاس ‭٣٥×٣٥‬ سم، بألوان رمادي وليموني وتركواز.": "3 microfibre towels, 35 × 35 cm, in grey, lime and teal.",
 };
