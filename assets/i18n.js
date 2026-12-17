@@ -3,7 +3,7 @@
    visitor without JavaScript always sees Arabic. */
 (function () {
   var KEY = 'devori_lang';
-  var DATA_V = '79537165';
+  var DATA_V = 'c6bd604f';
   var BASE = (function () {
     var el = document.currentScript;
     var src = el && el.src ? el.src : '';
