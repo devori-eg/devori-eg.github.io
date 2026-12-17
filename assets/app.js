@@ -93,7 +93,11 @@
   function tileHTML(p) {
     var src = /^https?:\/\//i.test(p.photo || '') ? p.photo : BASE + 'assets/photos/' + (p.photo || '');
     var on = isFav(p.id) ? ' on' : '';
-    var fresh = p.new ? '<span class="newtag">جديد</span>' : '';
+    /* the discounts page badges every card with the discount it carries; the
+       percentage sits in the card's corner, clear of the struck price */
+    var fresh = (PAGESCOPE === 'sale')
+      ? '<span class="newtag offtag">٢٠٪</span>'
+      : (p.new ? '<span class="newtag">جديد</span>' : '');
     if (p.best) { fresh += '<span class="newtag besttag">الأكثر مبيعًا</span>'; }
     if (p.range) {
       return '<li class="card" data-id="' + p.id + '" data-type="' + (p.type || TYPEMAP[p.id] || '') + '" data-range="1">' + fresh +
