@@ -3577,4 +3577,6 @@ window.DVI18N_SENT = {
 "لوحة إدارة ديفوري": "Devori admin panel",
 "باسكت سيليكون ٣٨ لتر — ديفوري": "Silicone laundry basket, 38 L — Devori",
 "نتائج البحث": "Search results",
+"طقم صواني تقديم ميلامين ٣ قطع: ليلكي ونعناعي وكريمي": "3-piece melamine serving tray set in lilac, mint and cream",
+"مطبوع عليهم كلام عربي ورسمة كوب.": "printed with Arabic calligraphy and a cup.",
 };
