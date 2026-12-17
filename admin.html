@@ -403,7 +403,7 @@
   var PUB = null;
   function loadPublished() {
     if (PUB) { return Promise.resolve(PUB); }
-    return fetch('assets/products.json?v=4ec7a0e9?t=' + Date.now())
+    return fetch('assets/products.json?v=40dff873?t=' + Date.now())
       .then(function (r) { return r.json(); })
       .then(function (j) {
         var map = {};
