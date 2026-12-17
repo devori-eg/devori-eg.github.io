@@ -1242,6 +1242,9 @@ window.DVI18N_NAMES = {
 "علبة جوانتي سيليكون": "Silicone glove case",
 "جوانتي حراري سيليكون": "Silicone heat glove",
 "طقم خشاف نجمي ٦ أطباق و٦ بولات": "Star dessert set, 6 plates and 6 bowls",
+"طقم صواني تقديم ميلامين ٣ قطع": "3-piece melamine serving tray set",
+"طقم صواني تقديم ميلامين ٣ قطع: ليلكي ونعناعي وكريمي، مطبوع عليهم كلام عربي ورسمة كوب.": "3-piece melamine serving tray set in lilac, mint and cream, printed with Arabic calligraphy and a cup.",
+"التلات ألوان بييجوا مع بعض في الطقم.": "All three colours come together in the set.",
 };
 window.DVI18N_SENT = {
 "طقم فوانيس مودرن مفرغة ٣ قطع.": "Set of 3 modern cut-out lanterns.",
