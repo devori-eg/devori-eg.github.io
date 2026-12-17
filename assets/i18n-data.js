@@ -1245,6 +1245,11 @@ window.DVI18N_NAMES = {
 "طقم صواني تقديم ميلامين ٣ قطع": "3-piece melamine serving tray set",
 "طقم صواني تقديم ميلامين ٣ قطع: ليلكي ونعناعي وكريمي، مطبوع عليهم كلام عربي ورسمة كوب.": "3-piece melamine serving tray set in lilac, mint and cream, printed with Arabic calligraphy and a cup.",
 "التلات ألوان بييجوا مع بعض في الطقم.": "All three colours come together in the set.",
+"طبق تقديم دورين زجاج عسلي على ستاند دهبي": "Two-tier amber glass serving dish on a gold stand",
+"طبق تقديم دورين زجاج عسلي على ستاند دهبي، الطبقين بحواف مموجة والستاند دهبي.": "Two-tier amber glass serving dish on a gold stand, with wavy-edged plates and a gold stand.",
+"البسكوت اللي في الصورة مش جزء من الطبق.": "The biscuits in the photo are not part of it.",
+"ورق فويل لدوائر البوتجاز ١٠ قطع": "10 foil sheets for gas burner rings",
+"ورق فويل لدوائر البوتجاز، الورقة مربعة وفي نصها دايرة مقصوصة على مقاس عين البوتجاز، والعبوة فيها ١٠ ورقات.": "Foil sheets for gas burner rings: the sheet is square with a round hole cut in the middle to fit the burner, and the pack holds 10 sheets.",
 };
 window.DVI18N_SENT = {
 "طقم فوانيس مودرن مفرغة ٣ قطع.": "Set of 3 modern cut-out lanterns.",
