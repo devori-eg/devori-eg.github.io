@@ -2947,4 +2947,8 @@ window.DVI18N_SENT = {
 "ستارة نور LED شبك 3×3 م، بتتفرد على الأرض أو تتعلق. الصورة بتوضحها وهي منوّرة.": "A mesh LED light curtain, 3×3 m, spread on the floor or hung. The photo shows it lit.",
 "صينية ٣٠ سم بغطاء هرمي بقمة ماسكة، والغطاء منقوش بنقشة وردة كبيرة ومحيط بنقشة متكررة، وحواف الصينية مزخرفة. الصينية بتيجي فاضية، والرز والفراخ والسلطة والورد والشمعة اللي في الصورة مش جزء من العرض.": "A 30 cm tray with a domed lid with a knob on top, the lid engraved with a large rose and surrounded by a repeating pattern, and the tray edges decorated. The tray comes empty, and the rice, chicken, salad, roses and candle in the photo are not part of the offer.",
 "بسعة 38 لتر. بيتحط في الحمام أو المطبخ.": "38 L capacity. Placed in the bathroom or the kitchen.",
+"بلانشة تقطيع استانلس ٥ طبقات ٤٠×٣٠ سم": "Stainless cutting board, 5 layers, 40×30 cm",
+"شنطة تخزين قماش قابلة للطي ٤٥×٣٦×٣٥ سم": "Foldable fabric storage box, 45×36×35 cm",
+"بلانشة تقطيع استانلس ٥ طبقات، ٤٠×٣٠ سم، بمبشرة توم ومقبض بلاستيك.": "A 5-layer stainless cutting board, 40×30 cm, with a garlic grater and a plastic handle.",
+"شنطة تخزين قماش قابلة للطي، بغطا بسحاب ومقبض جلد، ٤٥×٣٦×٣٥ سم.": "A foldable fabric storage box with a zip lid and a leather handle, 45×36×35 cm.",
 };
