@@ -446,7 +446,7 @@ window.DVI18N_NAMES = {
 "رف حرف لتنظيم البرطمانات": "Letter shelf for organising jars",
 "طقم صينية أكريليك بقواعد خشب": "Acrylic tray set with wooden bases",
 "طقم ملاءة سرير للاستخدام مرة": "Disposable bed sheet set",
-"طقم 12 برطمان زجاج مربع بغطاء خشب": "12-piece square glass jar set with wooden lids",
+"طقم 12 برطمان زجاج مربع بغطاء خشب مع سلم أكريليك": "Set of 12 square glass spice jars with wooden lids and an acrylic riser"
 "مجات بنقط بيضاء ريترو": "Retro mugs with white dots",
 "رف راتان لترتيب البرطمانات": "Rattan shelf for arranging jars",
 "فرشة تنظيف خشب طبيعية": "Natural wood cleaning brush",
