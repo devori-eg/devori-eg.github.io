@@ -51,7 +51,7 @@
     var h1 = document.querySelector('main h1');
     var title = h1 ? h1.textContent.trim() : document.title;
     var payload = {title:title, url:url.href};
-    var text = 'شوفي ' + title + ' على ديفوري';
+    var text = 'شوف ' + title + ' على ديفوري';
     var copy = control('button', 'نسخ الرابط', 'share-primary', 'copy');
     var dialog = document.createElement('dialog');
     dialog.className = 'product-share-dialog';
@@ -64,7 +64,7 @@
     var close = control('button', '×', 'share-close');
     close.setAttribute('aria-label', 'اقفلي المشاركة');
     top.append(heading, close);
-    var description = control('p', 'اختاري هتبعتي الرابط فين.', 'share-hint');
+    var description = control('p', 'اختر هتبعتي الرابط فين.', 'share-hint');
     var options = document.createElement('div');
     options.className = 'share-options';
     var feedback = control('p', '', 'share-feedback');
@@ -111,7 +111,7 @@
       var more = control('button', 'مشاركة بتطبيقات الجهاز', 'share-native', 'device');
       more.addEventListener('click', async function () {
         try { await navigator.share(payload); dialog.close(); }
-        catch (err) { if (err.name !== 'AbortError') status('اختاري تطبيق من القائمة أو انسخي الرابط.'); }
+        catch (err) { if (err.name !== 'AbortError') status('اختر تطبيق من القائمة أو انسخي الرابط.'); }
       });
       options.append(more);
     }

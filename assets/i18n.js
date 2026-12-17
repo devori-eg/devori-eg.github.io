@@ -3,7 +3,7 @@
    visitor without JavaScript always sees Arabic. */
 (function () {
   var KEY = 'devori_lang';
-  var DATA_V = '3f00df81';
+  var DATA_V = '42cab1e2';
   var BASE = (function () {
     var el = document.currentScript;
     var src = el && el.src ? el.src : '';
@@ -88,7 +88,7 @@
     [/^باقي\s*(.+?)\s*وتوصلك مجاناً$/, function (m) { return money(m[1]) + ' more for free delivery'; }],
     [/^للشحن المجاني$/, function () { return 'for free delivery'; }],
     [/^الشحن لمحافظة\s*(.+?):\s*(.+)$/, function (m) { return 'Shipping to ' + gov(m[1]) + ': ' + money(m[2]); }],
-    [/^اطلبي دلوقتي واستلم قبل\s*(.+)$/, function (m) { return 'Order now, receive before ' + date(m[1]); }],
+    [/^اطلب دلوقتي واستلم قبل\s*(.+)$/, function (m) { return 'Order now, receive before ' + date(m[1]); }],
     [/^الشحن من\s*(.+?)\s*حسب المحافظة$/, function (m) { return 'Shipping from ' + money(m[1]) + ' by governorate'; }],
     [/^الشحن من\s*(.+?)\s*حسب المحافظة، ومجاني فوق\s*(.+)$/, function (m) { return 'Shipping from ' + money(m[1]) + ' by governorate, free over ' + money(m[2]); }],
     [/^من\s*(.+?)\s*لـ\s*(.+?)\s*أيام عمل$/, function (m) { return digits(m[1]) + ' to ' + digits(m[2]) + ' working days'; }],
@@ -100,7 +100,7 @@
     [/^شحن مجاني للطلبات من\s*(.+)$/, function (m) { return 'Free shipping on orders from ' + money(m[1]); }],
     [/^الشحن مجاني لأن طلبك فوق\s*([^،]+?)$/, function (m) { return 'Free shipping because your order is over ' + money(m[1]); }],
     [/^ومن\s*(.+?)\s*الشحن علينا\.?$/, function (m) { return 'Free shipping from ' + money(m[1]) + '.'; }],
-    [/^لو ده أول أوردر ليكي، اكتبي كود\s*(\S+)$/, function (m) { return 'If this is your first order, enter code ' + m[1]; }],
+    [/^لو ده أول أوردر ليكي، اكتب كود\s*(\S+)$/, function (m) { return 'If this is your first order, enter code ' + m[1]; }],
     [/^مثال:\s*(.*)$/, function (m) { return 'Example: ' + m[1]; }],
     [/^رقم الأوردر:\s*(.*)$/, function (m) { return 'Order number: ' + digits(m[1]); }],
     [/^رقم موبايل تاني$/, function () { return 'Second mobile number'; }],

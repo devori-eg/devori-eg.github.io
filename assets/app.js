@@ -100,14 +100,14 @@
         '<a class="tile" href="' + BASE + 'p/' + p.id + '.html">' +
         '<span class="thumb"><img src="' + src + '" alt="' + p.name.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
         '<span class="name">' + p.name + '</span><span class="price">من ' + p.price + ' جنيه</span></a>' +
-        '<button class="fav' + on + '" type="button" data-fav="' + p.id + '" aria-label="ضيفي للمفضلة">' + (on ? '♥' : '♡') + '</button></li>';
+        '<button class="fav' + on + '" type="button" data-fav="' + p.id + '" aria-label="ضيف للمفضلة">' + (on ? '♥' : '♡') + '</button></li>';
     }
     return '<li class="card" data-id="' + p.id + '" data-type="' + (p.type || TYPEMAP[p.id] || '') + '">' + fresh +
       '<a class="tile" href="' + BASE + 'p/' + p.id + '.html">' +
       '<span class="thumb"><img src="' + src + '" alt="' + p.name.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
       '<span class="name">' + p.name + '</span><span class="price">' + (window.dvOld ? '<s>' + dvOld(p.price) + ' جنيه</s> ' : '') + p.priceText + '</span></a>' +
-      '<button class="fav' + on + '" type="button" data-fav="' + p.id + '" aria-label="ضيفي للمفضلة">' + (on ? '♥' : '♡') + '</button>' +
-      '<button class="addbtn" type="button" data-add="' + p.id + '" data-name="' + p.name.replace(/"/g, '&quot;') + '" data-price="' + p.price + '" data-pricetext="' + p.priceText + '" data-photo="' + src + '">أضيفي للسلة</button></li>';
+      '<button class="fav' + on + '" type="button" data-fav="' + p.id + '" aria-label="ضيف للمفضلة">' + (on ? '♥' : '♡') + '</button>' +
+      '<button class="addbtn" type="button" data-add="' + p.id + '" data-name="' + p.name.replace(/"/g, '&quot;') + '" data-price="' + p.price + '" data-pricetext="' + p.priceText + '" data-photo="' + src + '">أضف للسلة</button></li>';
   }
 
   if (grid && DATA) {
@@ -304,9 +304,9 @@
           var picks2 = BEST.map(function (id) { return byId2[id]; }).filter(Boolean).slice(0, 4);
           html = '<div class="gridhead">مفيش حاجة بالاسم ده. بس ممكن يعجبك:</div>'
                + picks2.map(function (d) { return tileHTML(d.p); }).join('')
-               + '<li class="seemoreli"><a class="seemore" href="' + BASE + 'index.html">شوفي كل المنتجات</a></li>';
+               + '<li class="seemoreli"><a class="seemore" href="' + BASE + 'index.html">شوف كل المنتجات</a></li>';
           if (empty) { empty.textContent = 'مفيش نتايج لكلمة «' + qv.trim() + '».'; }
-        } else if (empty) { empty.textContent = 'اكتبي كلمة في خانة البحث.'; }
+        } else if (empty) { empty.textContent = 'اكتب كلمة في خانة البحث.'; }
       } else if (!total) {
         /* nothing matched: show four best sellers and a way out instead of a bare no-results line */
         var byId = {};
@@ -314,7 +314,7 @@
         var picks = BEST.map(function (id) { return byId[id]; }).filter(Boolean).slice(0, 4);
         html = '<div class="gridhead">مفيش حاجة بالاسم ده. بس ممكن يعجبك:</div>'
              + picks.map(function (d) { return tileHTML(d.p); }).join('')
-             + '<li class="seemoreli"><a class="seemore" href="' + BASE + 'index.html">شوفي كل المنتجات</a></li>';
+             + '<li class="seemoreli"><a class="seemore" href="' + BASE + 'index.html">شوف كل المنتجات</a></li>';
       }
       grid.innerHTML = html;
       [].forEach.call(grid.querySelectorAll('.thumb img'), function (im, i) {

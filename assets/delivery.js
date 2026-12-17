@@ -31,7 +31,7 @@
     var row = document.createElement('div'); row.className = 'deliverywhen';
     var dates = document.createElement('span'); dates.setAttribute('aria-live','polite');
     var select = document.createElement('select'); select.setAttribute('aria-label',en?'Delivery governorate':'محافظة التوصيل');
-    select.setAttribute('translate','no'); select.add(new Option(en?'Choose governorate':'اختاري المحافظة',''));
+    select.setAttribute('translate','no'); select.add(new Option(en?'Choose governorate':'اختر المحافظة',''));
     var ge = ['Cairo','Giza','Alexandria','Qalyubia','Dakahlia','Sharqia','Gharbia','Monufia','Beheira','Kafr El Sheikh','Damietta','Port Said','Ismailia','Suez','North Sinai','South Sinai','Faiyum','Beni Suef','Minya','Asyut','Sohag','Qena','Luxor','Aswan','Red Sea','New Valley','Matrouh'];
     Object.keys(ranges).forEach(function (g,i) { select.add(new Option(en?ge[i]:g,g)); });
     try { var saved = localStorage.getItem(areaKey) || JSON.parse(localStorage.getItem('devori_form_v1') || '{}').gov; if (saved && ranges[saved]) select.value = saved; } catch (e) {}

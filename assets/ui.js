@@ -99,7 +99,7 @@
     + '<div data-isroot id="sovis"><div class="isbox">'
     + '<h2>أو دوّري بالصورة</h2>'
     + '<p class="isnote">ارفعي صورة الحاجة اللي بتدوري عليها، وهنجيب لك أقرب المنتجات اللي عندنا. أول مرة بس بتاخد شوية وقت.</p>'
-    + '<div class="ispick"><button type="button" class="isbtn">اختاري صورة</button><span class="ispreview"></span></div>'
+    + '<div class="ispick"><button type="button" class="isbtn">اختر صورة</button><span class="ispreview"></span></div>'
     + '<input type="file" accept="image/*" hidden><p class="isstatus" hidden></p></div>'
     + '<div class="isresults" hidden><h2>أقرب المنتجات لصورتك <button type="button" class="isclear">امسحي الصورة</button></h2>'
     + '<ul class="grid"></ul></div></div>'
@@ -157,7 +157,7 @@
         var picks = BEST.map(function (id) { return byId[id]; }).filter(Boolean).slice(0, 4);
         html = '<li class="sovdiv" role="presentation">مفيش حاجة بالاسم ده. بس ممكن يعجبك:</li>'
              + picks.map(row).join('')
-             + '<li class="sovmore"><a href="' + BASE + 'index.html">شوفي كل المنتجات</a></li>';
+             + '<li class="sovmore"><a href="' + BASE + 'index.html">شوف كل المنتجات</a></li>';
       }
       sovres.innerHTML = html;
       sovempty.hidden = true;
@@ -238,7 +238,7 @@
       + '<span class="name">' + esc(p.name) + '</span>'
       + '<span class="price">' + (window.dvOld ? '<s>' + dvOld(p.price, p.id) + ' جنيه</s> ' : '') + esc(p.priceText) + '</span></a>'
       + '<button class="addbtn" type="button" data-add="' + p.id + '" data-name="' + esc(p.name) + '" data-price="' + p.price
-      + '" data-pricetext="' + esc(p.priceText) + '" data-photo="' + esc(resultPhoto(p)) + '">أضيفي للسلة</button></li>';
+      + '" data-pricetext="' + esc(p.priceText) + '" data-photo="' + esc(resultPhoto(p)) + '">أضف للسلة</button></li>';
   }
   function paintCart() {
     var t = totals();
@@ -295,7 +295,7 @@
       : 'الشحن من ١٠٠ جنيه حسب المحافظة، ومجاني فوق ' + money(FREE) + '.') + '</p>';
     html += '<div id="setrow"></div>';
     html += '<a class="order" href="' + BASE + 'order.html">كمّلي الطلب — ' + money(t.total) + '</a>';
-    html += '<p class="note"><a href="' + BASE + 'cart.html">شوفي السلة كاملة</a></p>';
+    html += '<p class="note"><a href="' + BASE + 'cart.html">شوف السلة كاملة</a></p>';
     html += '<div id="xsell"></div>';
     cartbody.innerHTML = html;
 
@@ -320,7 +320,7 @@
           + '<b class="setrow-p">' + (window.dvOld ? '<s>' + dvOld(one.price, one.id) + ' جنيه</s> ' : '') + esc(one.priceText) + '</b></a>'
           + '<button class="setrow-add" type="button" data-add="' + one.id + '" data-name="' + esc(one.name)
           + '" data-price="' + one.price + '" data-pricetext="' + esc(one.priceText)
-          + '" data-photo="' + BASE + 'assets/photos/' + esc(one.photo) + '">أضيفي</button></div>';
+          + '" data-photo="' + BASE + 'assets/photos/' + esc(one.photo) + '">أضف</button></div>';
       }
       var box = document.getElementById('xsell');
       if (!box) { return; }
@@ -353,7 +353,7 @@
     el.textContent = n;
     el.hidden = !n;
   }
-  /* every page shows «أضيفي للسلة», but only index and product pages carry the
+  /* every page shows «أضف للسلة», but only index and product pages carry the
      full cart engine. This keeps the button alive everywhere else. */
   document.addEventListener('click', function (ev) {
     var a = ev.target.closest ? ev.target.closest('[data-add]') : null;
@@ -419,7 +419,7 @@
     var phone = window.DVPromo ? window.DVPromo.normalize(phoneEl && phoneEl.value) : '';
     function fail(msg) { paintCart(); var e2 = document.getElementById('promoerr'); if (e2) { e2.textContent = msg; e2.hidden = false; } }
     if (val !== CODE) { fail('الكود مش صح.'); return; }
-    if (phone.length < 8) { fail('اكتبي رقم الموبايل اللي هتستلمي عليه.'); return; }
+    if (phone.length < 8) { fail('اكتب رقم الموبايل اللي هتستلمي عليه.'); return; }
     window.DVPromo.used(phone).then(function (used) {
       if (used) { fail('إنتِ استخدمتي الكود بتاعك قبل كده'); return; }
       window.DVPromo.apply(phone, (phoneEl && phoneEl.value) || phone);
