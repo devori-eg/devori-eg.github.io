@@ -103,6 +103,7 @@
     <button class="btn ghost" id="pages" type="button">الصفحات</button>
     <button class="btn ghost" id="newprod" type="button">+ منتج</button>
     <button class="btn ghost" id="orders" type="button">الأوردرات<span class="badge" id="ordbadge" hidden></span></button>
+    <button class="btn ghost" id="traffic" type="button">الزيارات</button>
     <button class="btn ghost" id="logout" type="button">خروج</button>
   </div>
 </div>
@@ -316,6 +317,24 @@
   <ul class="list" id="ordlist" style="margin-top:8px"></ul>
   <div class="empty" id="ordempty" hidden>مفيش أوردر لسه.</div>
   <button class="btn ghost" id="ordrefresh" type="button" style="margin:14px auto 0;display:block">حدّث القائمة</button>
+</div>
+
+<!-- traffic -->
+<div class="wrap" id="trafficview" hidden>
+  <div class="backrow">
+    <button class="back" id="trafficback" type="button" aria-label="رجوع">›</button>
+    <h2>الزيارات</h2>
+  </div>
+  <div class="searchrow" id="trseg">
+    <button class="btn ghost" type="button" data-days="1">النهارده</button>
+    <button class="btn ghost" type="button" data-days="7">٧ أيام</button>
+    <button class="btn ghost" type="button" data-days="30">٣٠ يوم</button>
+  </div>
+  <div class="err" id="trerr"></div>
+  <div id="trnums"></div>
+  <div id="trsources"></div>
+  <div id="trpages"></div>
+  <div id="trchart"></div>
 </div>
 
 <div class="toast" id="toast"><span></span></div>
@@ -1207,6 +1226,155 @@
   $('orders').addEventListener('click', openOrders);
   $('ordback').addEventListener('click', closeOrders);
   $('ordrefresh').addEventListener('click', loadOrders);
+
+  /* ---------- traffic ---------- */
+  var TR = { days: 7 };
+  var CATNAME = { kitchen: 'أدوات المطبخ', storage: 'التخزين والتنظيم', cups: 'أكواب وزجاجات', serve: 'تقديم وسرفيس', clean: 'النظافة والغسيل', bath: 'الحمام والعناية', decor: 'البيت والديكور', other: 'متفرقات', ramadan: 'رمضان والفوانيس' };
+  var PAGENAME = { '/': 'الرئيسية', '/index.html': 'الرئيسية', '/cart.html': 'السلة', '/new.html': 'وصل حديثًا', '/sale.html': 'تخفيضات', '/best.html': 'الأكثر مبيعًا', '/favourites.html': 'المفضلة', '/shipping.html': 'الشحن والاسترجاع', '/returns.html': 'الاسترجاع', '/find.html': 'ساعدينا نختار لك', '/search.html': 'البحث', '/track.html': 'تتبع الطلب', '/privacy.html': 'الخصوصية', '/terms.html': 'الشروط', '/p.html': 'منتج' };
+  function trNames() {
+    if (window.__TRPROD) { return Promise.resolve(); }
+    return fetch('assets/products.json').then(function (r) { return r.json(); }).then(function (j) {
+      var map = {};
+      ((j && j.products) || []).forEach(function (q) { map[q.id] = q.name; });
+      window.__TRPROD = map;
+    }).catch(function () { window.__TRPROD = {}; });
+  }
+  function trName(path) {
+    if (PAGENAME[path]) { return PAGENAME[path]; }
+    var m = path.match(/^\/c\/([a-z]+)\.html$/);
+    if (m && CATNAME[m[1]]) { return CATNAME[m[1]]; }
+    m = path.match(/^\/p\/(.+)\.html$/);
+    if (m) { return (window.__TRPROD && window.__TRPROD[m[1]]) || m[1]; }
+    return path;
+  }
+  function trSource(host) {
+    if (!host) { return 'مباشر'; }
+    if (/tiktok/.test(host)) { return 'تيك توك'; }
+    if (/instagram/.test(host)) { return 'إنستجرام'; }
+    if (/facebook|fb\./.test(host)) { return 'فيسبوك'; }
+    if (/google|bing|yahoo|duckduckgo|yandex|ecosia/.test(host)) { return 'بحث'; }
+    return 'أخرى';
+  }
+  function trSecs(n) {
+    n = Math.round(n || 0);
+    if (n < 60) { return n + ' ث'; }
+    var m = Math.floor(n / 60), s = n % 60;
+    return s ? m + ' د ' + s + ' ث' : m + ' د';
+  }
+  function trDay(iso) { return (iso || '').slice(0, 10); }
+  function trAgg(rows) {
+    var sessions = {}, views = 0, pageTime = {}, pageViews = {};
+    rows.forEach(function (r) {
+      if (r.ev === 'view') { views++; pageViews[r.path] = (pageViews[r.path] || 0) + 1; }
+      if (!sessions[r.sid]) { sessions[r.sid] = { secs: 0 }; }
+      if (r.dwell != null) {
+        var k = r.sid + '|' + r.path;
+        pageTime[k] = Math.max(pageTime[k] || 0, r.dwell);
+      }
+    });
+    Object.keys(pageTime).forEach(function (k) {
+      var sid = k.split('|')[0];
+      if (sessions[sid]) { sessions[sid].secs += pageTime[k]; }
+    });
+    var sids = Object.keys(sessions);
+    var total = 0, timed = 0;
+    sids.forEach(function (x) { if (sessions[x].secs > 0) { total += sessions[x].secs; timed++; } });
+    var perPage = {};
+    Object.keys(pageTime).forEach(function (k) {
+      var path = k.slice(k.indexOf('|') + 1);
+      var o = perPage[path] || (perPage[path] = { secs: 0, n: 0 });
+      o.secs += pageTime[k]; o.n++;
+    });
+    return { visitors: sids.length, views: views, avg: timed ? Math.round(total / timed) : 0, pageViews: pageViews, perPage: perPage };
+  }
+  function trDelta(now, before) {
+    if (!before) { return '<span class="muted">—</span>'; }
+    var d = now - before;
+    var pct = Math.round(Math.abs(d) / before * 100);
+    var up = d >= 0;
+    return '<span style="color:' + (up ? '#1c7c3f' : '#a8321f') + '">' + (up ? '▲' : '▼') + ' ' + pct + '٪</span>';
+  }
+  function trCard(label, value, prev, prevLabel) {
+    return '<div class="card" style="margin:0 0 10px"><p class="muted" style="margin:0 0 6px">' + label + '</p>'
+      + '<p style="margin:0;font-size:26px;font-weight:700">' + value + '</p>'
+      + '<p class="muted" style="margin:6px 0 0">' + prevLabel + ': ' + prev + '</p></div>';
+  }
+  function trRender(rows, days) {
+    var cutoff = Date.now() - days * 86400000;
+    var cur = rows.filter(function (r) { return new Date(r.ts).getTime() >= cutoff; });
+    var prev = rows.filter(function (r) { return new Date(r.ts).getTime() < cutoff; });
+    var a = trAgg(cur), b = trAgg(prev);
+    var html = '';
+    html += trCard('زوار', a.visitors, b.visitors, 'الفترة اللي قبلها');
+    html += trCard('مشاهدات الصفحات', a.views, b.views, 'الفترة اللي قبلها');
+    html += trCard('متوسط الوقت في الموقع', trSecs(a.avg), trSecs(b.avg), 'الفترة اللي قبلها');
+    $('trnums').innerHTML = html;
+
+    var src = {};
+    cur.forEach(function (r) {
+      if (r.ev !== 'view') { return; }
+      var k = trSource(r.ref_host);
+      src[k] = (src[k] || 0) + 1;
+    });
+    var srcRows = Object.keys(src).sort(function (x, y) { return src[y] - src[x]; });
+    $('trsources').innerHTML = '<h3 style="margin:18px 0 8px">منين جه الزوار</h3>'
+      + (srcRows.length ? '<ul class="list">' + srcRows.map(function (k) {
+          return '<li style="display:flex;justify-content:space-between;padding:10px 0"><span>' + k + '</span><b>' + src[k] + '</b></li>';
+        }).join('') + '</ul>' : '<p class="muted">مفيش زيارات في الفترة دي.</p>');
+
+    var pages = Object.keys(a.pageViews).sort(function (x, y) { return a.pageViews[y] - a.pageViews[x]; }).slice(0, 12);
+    $('trpages').innerHTML = '<h3 style="margin:18px 0 8px">أكتر الصفحات</h3>'
+      + (pages.length ? '<ul class="list">' + pages.map(function (pth) {
+          var pp = a.perPage[pth];
+          var t = pp && pp.n ? trSecs(pp.secs / pp.n) : '—';
+          return '<li style="display:flex;justify-content:space-between;gap:10px;padding:10px 0">'
+            + '<span>' + trName(pth) + '</span><b style="white-space:nowrap">' + a.pageViews[pth] + ' · ' + t + '</b></li>';
+        }).join('') + '</ul>' : '<p class="muted">مفيش مشاهدات في الفترة دي.</p>');
+
+    /* a plain bar per day, drawn with divs */
+    var byDay = {}, i;
+    for (i = 29; i >= 0; i--) { byDay[trDay(new Date(Date.now() - i * 86400000).toISOString())] = 0; }
+    cur.forEach(function (r) { if (r.ev === 'view') { var d = trDay(r.ts); if (d in byDay) { byDay[d]++; } } });
+    var keys = Object.keys(byDay).sort();
+    var max = Math.max.apply(null, keys.map(function (k) { return byDay[k]; }).concat([1]));
+    $('trchart').innerHTML = '<h3 style="margin:18px 0 8px">آخر ٣٠ يوم</h3>'
+      + '<div style="display:flex;align-items:flex-end;gap:3px;height:110px;padding:6px 0">'
+      + keys.map(function (k) {
+          var h = Math.round(byDay[k] / max * 96);
+          return '<div title="' + k + ': ' + byDay[k] + '" style="flex:1;background:#A85C3C;border-radius:2px;height:' + Math.max(2, h) + 'px"></div>';
+        }).join('')
+      + '</div><p class="muted" style="margin:4px 0 0">أعلى يوم: ' + max + ' مشاهدة</p>';
+  }
+  function loadTraffic() {
+    $('trerr').textContent = '';
+    $('trnums').innerHTML = '<p class="muted">بيحمّل…</p>';
+    $('trsources').innerHTML = ''; $('trpages').innerHTML = ''; $('trchart').innerHTML = '';
+    var from = new Date(Date.now() - 60 * 86400000).toISOString();
+    Promise.all([trNames(), api('/rest/v1/traffic_events?select=ts,path,sid,ref_host,ev,dwell&ts=gte.' + encodeURIComponent(from) + '&order=ts.desc&limit=20000')])
+      .then(function (res) {
+        var r = res[1];
+        if (!r.ok) { throw new Error('read ' + r.status); }
+        return r.json();
+      })
+      .then(function (rows) { trRender(rows || [], TR.days); })
+      .catch(function (e) { $('trnums').innerHTML = ''; $('trerr').textContent = 'مش عارف أقرأ الأرقام دلوقتي. (' + e.message + ')'; });
+  }
+  function openTraffic() {
+    $('listview').hidden = true;
+    $('trafficview').hidden = false;
+    window.scrollTo(0, 0);
+    loadTraffic();
+  }
+  function closeTraffic() { $('trafficview').hidden = true; $('listview').hidden = false; }
+  $('traffic').addEventListener('click', openTraffic);
+  $('trafficback').addEventListener('click', closeTraffic);
+  [].forEach.call(document.querySelectorAll('#trseg button'), function (b) {
+    b.addEventListener('click', function () {
+      TR.days = +b.getAttribute('data-days') || 7;
+      [].forEach.call(document.querySelectorAll('#trseg button'), function (x) { x.style.fontWeight = x === b ? '700' : ''; });
+      loadTraffic();
+    });
+  });
 
   /* ---------- boot ---------- */
   function enter() {
