@@ -194,7 +194,10 @@
     var recent = all.slice().sort(function (a, b) { return (b.date > a.date) ? 1 : (b.date < a.date ? -1 : 0); });
 
     /* ---------- remember scroll + filters across back navigation ---------- */
+    /* one saved position per page: a shared key let the page you landed on
+       overwrite the one you left, so back restored the wrong place */
     var SKEY = 'devori_grid_state_v1';
+    function stateKey() { return SKEY + '|' + location.pathname; }
     function gridState() {
       return { y: window.pageYOffset || document.documentElement.scrollTop || 0,
                q: q ? q.value : '', lo: pmin ? pmin.value : '', hi: pmax ? pmax.value : '',
@@ -202,7 +205,7 @@
                   another page, where it matches no option and blanks the menu */
                order: (order === 'keep' ? '' : order), cat: cat, shown: shown };
     }
-    function saveState() { try { sessionStorage.setItem(SKEY, JSON.stringify(gridState())); } catch (e) {} }
+    function saveState() { try { sessionStorage.setItem(stateKey(), JSON.stringify(gridState())); } catch (e) {} }
     function applyState(st) {
       if (!st) { return false; }
       if (q && st.q) { q.value = st.q; }
@@ -405,10 +408,19 @@
       return true;
     }
     var saved = null;
-    try { saved = JSON.parse(sessionStorage.getItem(SKEY) || 'null'); } catch (e) {}
-    if (!PAGECAT) { applyState(saved); }
+    try { saved = JSON.parse(sessionStorage.getItem(stateKey()) || 'null'); } catch (e) {}
+    /* the saved position belongs to the back button. A fresh tap on a link is a
+       new visit and starts at the top: restoring it there is what made a page
+       jump up and then drop back down. */
+    var navType = '';
+    try {
+      var navE = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+      navType = navE ? navE.type : '';
+    } catch (e) { navType = ''; }
+    var cameBack = navType === 'back_forward';
+    if (!PAGECAT && cameBack) { applyState(saved); }
     paint();
-    if (!jumpToHash() && saved && saved.y) { scrollBack(saved.y); }
+    if (cameBack && !jumpToHash() && saved && saved.y) { scrollBack(saved.y); }
     if (location.hash) { setTimeout(jumpToHash, 150); }
     var ticking = false;
     window.addEventListener('scroll', function () {
@@ -422,7 +434,7 @@
     window.addEventListener('pageshow', function (ev) {
       if (!ev.persisted) { return; }
       var st = null;
-      try { st = JSON.parse(sessionStorage.getItem(SKEY) || 'null'); } catch (e) {}
+      try { st = JSON.parse(sessionStorage.getItem(stateKey()) || 'null'); } catch (e) {}
       if (!PAGECAT) { applyState(st); }
       paint();
       if (!jumpToHash() && st && st.y) { scrollBack(st.y); }

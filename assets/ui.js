@@ -45,13 +45,39 @@
 
   /* ---------- menu drawer ---------- */
   var menu = document.getElementById('menu');
+  /* jump to the top in one instant move: no animation, and nothing (a restored
+     position, a focus, a late layout shift) is allowed to pull the page back */
+  function toTop() {
+    try { sessionStorage.removeItem('devori_grid_state_v1|' + location.pathname); } catch (e) {}
+    window.scrollTo(0, 0);
+    requestAnimationFrame(function () {
+      window.scrollTo(0, 0);
+      setTimeout(function () { window.scrollTo(0, 0); }, 60);
+    });
+  }
+  window.__DVtoTop = toTop;
   function menuOpen(on) {
     if (!menu) { return; }
     menu.hidden = !on;
     lock(on);
     var b = document.querySelector('.menuopen');
     if (b) { b.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+    if (on) { toTop(); }
   }
+  /* a bottom-bar link that points at the page already open (الرئيسية on the home
+     page) must not reload the page: it goes to the top instead */
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest ? ev.target.closest('.botbar a[href]') : null;
+    if (!a) { return; }
+    var href = a.getAttribute('href');
+    if (!href || href === '#') { return; }
+    var dest;
+    try { dest = new URL(href, location.href); } catch (e) { return; }
+    if (dest.pathname === location.pathname && !dest.search && !dest.hash) {
+      ev.preventDefault();
+      toTop();
+    }
+  });
   document.addEventListener('click', function (ev) {
     var t = ev.target.closest ? ev.target.closest('.menuopen,[data-menuclose]') : null;
     if (!t) { return; }
