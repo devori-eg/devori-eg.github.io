@@ -373,7 +373,7 @@ window.DVI18N_NAMES = {
 "باسكت مربع 11 لتر": "Square basket, 11 L",
 "صينية تقديم بغطاء عربي": "Serving tray with Arabic lid",
 "طقم تراي زجاج 5 قطع": "Glass tray set, 5 pieces",
-"طقم خشاف زجاج مدور بحواف ذهبية ١٢ قطعة": "Round glass dessert cup set with a gold rim, 12 pieces",
+"طقم خشاف زجاج مدور مضلع بحواف ذهبية ٦ بولات و٦ صحون": "Round ribbed glass dessert set with gold rims, 6 bowls and 6 plates",
 "مج دبل جلاس بأشكال أطفال": "Double-glass mug with children's designs",
 "مج آيس كوفي زجاج حراري": "Thermal glass iced coffee mug",
 "كوب دبل جلاس بيد فيونكة": "Double-glass cup with bow handle",
