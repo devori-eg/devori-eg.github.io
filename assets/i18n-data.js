@@ -3208,4 +3208,8 @@ window.DVI18N_SENT = {
 "بتتعلق عليها الهدوم في الدولاب. بتستخدم لترتيب الهدوم.": "Clothes are hung on it in the wardrobe. Used for organising clothes.",
 "بيتعلق عليه الهدوم في الدولاب. بيستخدم لترتيب الهدوم.": "Clothes are hung on it in the wardrobe. Used for organising clothes.",
 "كوب زجاج شفاف مطبوع عليه فيونكات وقلوب بألوان وردي وأزرق وأصفر، والكلام المطبوع على الكوب جزء من التصميم. الكوب بييجي لوحده، واللي حواليه في الصورة مش جزء منه.": "A clear glass cup printed with bows and hearts in pink, blue and yellow, and the words printed on the cup are part of the design. The cup comes on its own, and what is around it in the photo is not part of it.",
+"ماكينة فشار بالهواء ١٢٠٠ وات": "Hot-air popcorn maker, 1200 W",
+"زجاجة ستانلس ٥٠٠ مل بنقشة فيونكة": "Stainless bottle, 500 ml, bow print",
+"ماكينة فشار بالهواء السخن من غير زيت، ١٢٠٠ وات، وبتاخد من ٤٠ لـ ٦٠ جرام.": "A hot-air popcorn maker with no oil, 1200 W, taking 40 to 60 grams.",
+"زجاجة ستانلس ٥٠٠ مل مطبوع عليها فيونكة، واللون الأبيض بس هو المتاح.": "A 500 ml stainless bottle printed with bows, and white is the only colour available.",
 };
