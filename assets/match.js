@@ -139,10 +139,10 @@
     }
     return false;
   }
-  function scoreFields(query, name, catLabel, typeLabel, desc) {
+  function scoreFields(query, name, catLabel, typeLabel, desc, nameEn) {
     var terms = fieldWords(query);
     if (!terms.length) { return 1; }
-    var fields = [[1, fieldWords(name)], [2, fieldWords(catLabel)], [2, fieldWords(typeLabel)], [3, fieldWords(desc)]];
+    var fields = [[1, fieldWords(name)], [1, fieldWords(nameEn || '')], [2, fieldWords(catLabel)], [2, fieldWords(typeLabel)], [3, fieldWords(desc)]];
     var worst = 0;
     for (var i = 0; i < terms.length; i++) {
       var best = 9;

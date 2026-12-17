@@ -259,7 +259,10 @@
         if (!isNaN(hi) && d.price > hi) { return; }
         if (!qv.trim()) { if (!resultsPage) { strict.push(d); } return; }
         if (resultsPage && window.DVMatch && window.DVMatch.scoreFields) {
-          var where = window.DVMatch.scoreFields(qv, d.p.name, CATLABEL[d.p.cat] || '', TYPELABEL[d.p.type] || '', d.p.desc || '');
+          var where = window.DVMatch.scoreFields(qv, d.p.name,
+            (CATLABEL[d.p.cat] || '') + ' ' + (d.p.cat || ''),
+            (TYPELABEL[d.p.type] || '') + ' ' + (d.p.type || ''),
+            d.p.desc || '', (window.__DVEN && window.__DVEN[d.p.id]) || '');
           if (where === 9) { return; }
           if (where === 1) { strict.push(d); } else if (where === 2) { near.push(d); } else { desc.push(d); }
           return;
@@ -276,6 +279,7 @@
       if (order === 'desc') { return list.sort(function (a, b) { return b.price - a.price; }); }
       return list.sort(function (a, b) { return (b.date > a.date) ? 1 : (b.date < a.date ? -1 : 0); });
     }
+    if (resultsPage) { window.__DVRepaint = function () { paint(); }; }
     function paint() {
       var m = matches();
       var s = sortList(m.strict.slice()), n = sortList(m.near.slice()), dn = sortList((m.desc || []).slice());
@@ -489,6 +493,14 @@
     return null;
   }
   function writeCache(D) { try { localStorage.setItem(CAT_CACHE, JSON.stringify({ v: CAT_VER, d: D })); } catch (e) {} }
+  /* the English shop needs an English search: the names it shows come from the
+     translation file, so the matcher reads them too, on the search page only */
+  if (PAGESCOPE === 'search') {
+    fetch(BASE + 'assets/search-en.json').then(function (r) { return r.json(); }).then(function (m) {
+      window.__DVEN = m;
+      if (window.__DVRepaint) { window.__DVRepaint(); }
+    }).catch(function () {});
+  }
   if (window.__DEVORI__) { boot(window.__DEVORI__); }
   else if (window.__DEVORI_URL__) {
     var warm = PAGESCOPE === 'search' ? readCache() : null;
