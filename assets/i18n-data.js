@@ -3622,4 +3622,8 @@ window.DVI18N_SENT = {
 "مج تقليب بشحن USB، الزرار في المقبض وبيقلّب المشروب من غير معلقة. الصورة من تحت القاعدة، والكلام المطبوع عليها جزء من المنتج.": "A USB stirring mug: the button is in the handle and it stirs the drink without a spoon. The photo shows it from the base, and the marking on the base is part of the product.",
 "وحدة أحذية ٤ أدوار ٧٥×٥٠×٣٠": "Four-tier shoe rack, 75×50×30 cm",
 "وحدة أحذية ٤ أدوار بمقاس ٧٥×٥٠×٣٠ سم، رفوفها شرائح بلاستيك وجوانبها مشبكة. الجزم اللي عليها مش جزء منها.": "A four-tier shoe rack, 75×50×30 cm, with slatted plastic shelves and mesh sides. The shoes on it are not part of it.",
+"كأس شامبانيا فراشة وردي": "Pink butterfly champagne glass",
+"كأس شامبانيا مضلع بفراشة وردية على الجسم. السعر للكأس الواحدة، والصورة فيها أكتر من كأس للعرض.": "A fluted champagne glass with a pink butterfly on the bowl. The price is for one glass, and the picture shows several.",
+"كوب وردي متدرج بقلوب ٤٠٠ مل": "Pink gradient cup with hearts, 400 ml",
+"كوب وردي متدرج من الفاتح للغامق بقلوب صغيرة على الجسم، ٤٠٠ مل. السعر للكوب الواحد، والصورة فيها أكتر من كوب للعرض.": "A pink cup with a light-to-dark gradient and small hearts on the body, 400 ml. The price is for one cup, and the picture shows several.",
 };
