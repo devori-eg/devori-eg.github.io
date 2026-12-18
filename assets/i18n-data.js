@@ -3616,4 +3616,6 @@ window.DVI18N_SENT = {
 "زجاجة استانلس ٥٠٠ مل بغطا، والطبعة اللي عليها جزء من تصميمها.": "A 500 ml stainless steel bottle with a lid. The print on it is part of its design.",
 "ستارة إضاءة رمضان ٣.٥ متر": "Ramadan light curtain, 3.5 m",
 "ستارة إضاءة رمضان بطول ٣.٥ متر، بنجوم مضيئة وشرايط نور ساقطة، بتتعلق على الستارة أو على الحيطة. الأغراض اللي حوالين الستارة مش جزء منها.": "A 3.5 m Ramadan light curtain with lit stars and hanging light strands, for a curtain or a wall. The things around it are not part of it.",
+"طقم ٢ مج ستانلس": "Stainless steel mug set, 2 pieces",
+"طقم ٢ مج استانلس، كل واحد بتصميم مختلف، والمقبض على شكل قلب. الأغراض اللي حوالين المجات مش جزء من الطقم.": "Two stainless steel mugs, one of each design, with heart-shaped handles. The things around them are not part of the set.",
 };
