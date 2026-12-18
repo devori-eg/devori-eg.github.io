@@ -3588,4 +3588,6 @@ window.DVI18N_SENT = {
 "طقم فوط ميكروفيبر ٣ قطع ‭٣٥×٣٥‬ سم": "3-piece microfibre towel set, 35 × 35 cm",
 "طقم فوط ميكروفيبر ٣ قطع مقاس ‭٣٥×٣٥‬ سم، بألوان رمادي وليموني وتركواز.": "3 microfibre towels, 35 × 35 cm, in grey, lime and teal.",
 "٢٠٪": "20% off",
+"طقم قهوة نحاس على صينية": "Brass coffee set on a tray",
+"طقم قهوة نحاس على ستانلس: براد بغطا، كنكة بيد خشب، بولة سكر بغطا، كوبين زجاج، وصينية. الست قطع كلهم جزء من الطقم.": "Brass-over-stainless coffee set: a pot with a lid, a cezve with a wooden handle, a lidded sugar bowl, two glass cups and a tray. All six pieces come with the set.",
 };
