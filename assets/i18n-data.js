@@ -3618,4 +3618,8 @@ window.DVI18N_SENT = {
 "ستارة إضاءة رمضان بطول ٣.٥ متر، بنجوم مضيئة وشرايط نور ساقطة، بتتعلق على الستارة أو على الحيطة. الأغراض اللي حوالين الستارة مش جزء منها.": "A 3.5 m Ramadan light curtain with lit stars and hanging light strands, for a curtain or a wall. The things around it are not part of it.",
 "طقم ٢ مج ستانلس": "Stainless steel mug set, 2 pieces",
 "طقم ٢ مج استانلس، كل واحد بتصميم مختلف، والمقبض على شكل قلب. الأغراض اللي حوالين المجات مش جزء من الطقم.": "Two stainless steel mugs, one of each design, with heart-shaped handles. The things around them are not part of the set.",
+"مج تقليب USB": "USB stirring mug",
+"مج تقليب بشحن USB، الزرار في المقبض وبيقلّب المشروب من غير معلقة. الصورة من تحت القاعدة، والكلام المطبوع عليها جزء من المنتج.": "A USB stirring mug: the button is in the handle and it stirs the drink without a spoon. The photo shows it from the base, and the marking on the base is part of the product.",
+"وحدة أحذية ٤ أدوار ٧٥×٥٠×٣٠": "Four-tier shoe rack, 75×50×30 cm",
+"وحدة أحذية ٤ أدوار بمقاس ٧٥×٥٠×٣٠ سم، رفوفها شرائح بلاستيك وجوانبها مشبكة. الجزم اللي عليها مش جزء منها.": "A four-tier shoe rack, 75×50×30 cm, with slatted plastic shelves and mesh sides. The shoes on it are not part of it.",
 };
