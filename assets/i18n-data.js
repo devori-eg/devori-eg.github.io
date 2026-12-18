@@ -3610,4 +3610,10 @@ window.DVI18N_SENT = {
 "ترمس ٥٠٠ مل بغطا، والطبعة اللي عليه جزء من تصميمه.": "A 500 ml thermos bottle with a lid. The print on it is part of its design.",
 "مج ترمس استانلس ٣١٦ سعة ٧٥٠ مل": "Stainless steel travel mug, 750 ml",
 "مج ترمس استانلس ٣١٦ سعة ٧٥٠ مل بغطا وشفاطة ومقبض، والطبعة اللي على الجسم جزء من تصميمه.": "A 750 ml stainless steel travel mug with a lid, a straw and a handle. The print on the body is part of its design.",
+"مج استانلس ١٢٠٠ مل بيد": "Stainless steel mug, 1,200 ml, with a handle",
+"مج استانلس ١٢٠٠ مل بيد وغطا، والطبعة اللي على الجسم جزء من تصميمه.": "A 1,200 ml stainless steel mug with a handle and a lid. The print on the body is part of its design.",
+"زجاجة استانلس ٥٠٠ مل": "Stainless steel bottle, 500 ml",
+"زجاجة استانلس ٥٠٠ مل بغطا، والطبعة اللي عليها جزء من تصميمها.": "A 500 ml stainless steel bottle with a lid. The print on it is part of its design.",
+"ستارة إضاءة رمضان ٣.٥ متر": "Ramadan light curtain, 3.5 m",
+"ستارة إضاءة رمضان بطول ٣.٥ متر، بنجوم مضيئة وشرايط نور ساقطة، بتتعلق على الستارة أو على الحيطة. الأغراض اللي حوالين الستارة مش جزء منها.": "A 3.5 m Ramadan light curtain with lit stars and hanging light strands, for a curtain or a wall. The things around it are not part of it.",
 };
