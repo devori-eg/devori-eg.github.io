@@ -3626,4 +3626,9 @@ window.DVI18N_SENT = {
 "كأس شامبانيا مضلع بفراشة وردية على الجسم. السعر للكأس الواحدة، والصورة فيها أكتر من كأس للعرض.": "A fluted champagne glass with a pink butterfly on the bowl. The price is for one glass, and the picture shows several.",
 "كوب وردي متدرج بقلوب ٤٠٠ مل": "Pink gradient cup with hearts, 400 ml",
 "كوب وردي متدرج من الفاتح للغامق بقلوب صغيرة على الجسم، ٤٠٠ مل. السعر للكوب الواحد، والصورة فيها أكتر من كوب للعرض.": "A pink cup with a light-to-dark gradient and small hearts on the body, 400 ml. The price is for one cup, and the picture shows several.",
+"كوب أطفال ستانلس ٧٠٠ مل بغطاء وشفاطة": "Stainless kids cup 700 ml with lid and straw",
+"كوب ستانلس للأطفال ٧٠٠ مل، بغطاء وشفاطة وسدادة أمان، وجرس صغير وفيونكة على الجنب. الصورة فيها التصميمات التلاتة، وبتختار تصميمك فوق، والسعر للكوباية الواحدة.": "A 700 ml stainless cup for kids, with a lid, a straw, a safety cap, and a small bell and bow on the side. The picture shows the three designs, you choose yours above, and the price is for one cup.",
+"التصميم": "Design",
+"السعر للكوباية الواحدة، وبتختار التصميم اللي يعجبك": "The price is for one cup, and you choose the design you like above.",
+"السعر للكوباية الواحدة": "The price is for one cup",
 };
