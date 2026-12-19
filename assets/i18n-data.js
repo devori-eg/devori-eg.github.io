@@ -911,7 +911,7 @@ window.DVI18N_NAMES = {
 "طقم معالق ستانلس 24 قطعة": "Stainless spoon set, 24 pieces",
 "طقم معالق بشكل بيضة": "Egg-shaped spoon set",
 "طقم معالق وشوك 24 قطعة": "Spoon and fork set, 24 pieces",
-"طقم معالق تقديم وضيافة": "Serving and hosting spoon set",
+"طقم معالق تقديم وضيافة ٣٠ قطعة": "30-piece serving and hosting spoon set",
 "ترابيزة فطار أكريليك 2 في 1": "2-in-1 acrylic breakfast table",
 "باسكت غسيل وبانيو سيليكون قابل للطي": "Foldable silicone laundry and bath basket",
 "صينية تحمير وتصفية الزيت 2 في 1": "2-in-1 roasting and oil-draining tray",
