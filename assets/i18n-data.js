@@ -3635,4 +3635,6 @@ window.DVI18N_SENT = {
 "ستة كاسات كريستال طوال بنقشة معين محفورة وقاعدة كورة. السعر للطقم كله، والصورة فيها الستة.": "Six tall crystal glasses with a diamond lattice cut and a crystal ball base. The price is for the whole set of six, and the picture shows all six.",
 "طقم شاي زجاج ٦ مج كبير": "Glass tea set with six large mugs",
 "طقم شاي زجاج ٦ مج كبير بجسم مضلع. الصورة فيها مجين من الستة، والسعر للطقم كله.": "A glass tea set of six large mugs with a ribbed body. The picture shows two of the six, and the price is for the whole set.",
+"طقم ٦ أكواب زجاج للاتيه والشاي": "Set of six glass mugs for latte and tea",
+"طقم ٦ أكواب زجاج للاتيه والشاي. الصورة فيها كوب واحد من الستة، والتانيين اللي وراه من نفس الطقم، والسعر للطقم كله. بيستخدم على سفرة الفطار وفي المكتب، وبيشرب فيه الشاي والقهوة.": "A set of six glass mugs for latte and tea. The picture shows one of the six, with two more of the same glass behind it, and the price is for the whole set. They go on the breakfast table and in the office, for tea and coffee.",
 };
