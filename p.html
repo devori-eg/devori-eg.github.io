@@ -33,13 +33,13 @@
 <div class="menuwrap" id="menu" hidden><div class="scrim" data-menuclose></div><nav class="menu" aria-label="أقسام المتجر"><div class="menuhead"><span>الأقسام</span><button class="iconbtn" type="button" data-menuclose aria-label="اقفلي">×</button></div><ul class="menulist"><li><a href="c/ramadan.html"><span>رمضان والفوانيس</span><b>47</b></a></li>
 <li><a href="c/cups.html"><span>أكواب وزجاجات</span><b>228</b></a></li>
 <li><a href="c/serve.html" class="is-on"><span>تقديم وسرفيس</span><b>205</b></a></li>
-<li><a href="c/storage.html"><span>التخزين والتنظيم</span><b>218</b></a></li>
+<li><a href="c/storage.html"><span>التخزين والتنظيم</span><b>217</b></a></li>
 <li><a href="c/clean.html"><span>النظافة والغسيل</span><b>74</b></a></li>
 <li><a href="c/bath.html"><span>الحمام والعناية</span><b>30</b></a></li>
 <li><a href="c/kitchen.html"><span>أدوات المطبخ</span><b>268</b></a></li>
 <li><a href="c/decor.html"><span>البيت والديكور</span><b>76</b></a></li>
 <li><a href="c/other.html"><span>متفرقات</span><b>81</b></a></li>
-<li><a href="index.html"><span>كل المنتجات</span><b>1227</b></a></li></ul><div class="menufoot"><a href="sale.html">تخفيضات</a><a href="best.html">الأكثر مبيعًا</a><a href="new.html">وصل حديثًا</a><a href="favourites.html">المفضلة</a><a href="cart.html">السلة</a><a href="shipping.html">الشحن والاسترجاع</a><a href="find.html">ساعدينا نختار لك</a><a href="index.html#faq">أسئلة شائعة</a></div></nav></div>
+<li><a href="index.html"><span>كل المنتجات</span><b>1226</b></a></li></ul><div class="menufoot"><a href="sale.html">تخفيضات</a><a href="best.html">الأكثر مبيعًا</a><a href="new.html">وصل حديثًا</a><a href="favourites.html">المفضلة</a><a href="cart.html">السلة</a><a href="shipping.html">الشحن والاسترجاع</a><a href="find.html">ساعدينا نختار لك</a><a href="index.html#faq">أسئلة شائعة</a></div></nav></div>
 <main id="pmain"><p class="empty">بيتحمّل…</p></main>
 <div class="pbar">
 <b class="barprice"><s>1186 جنيه</s> 949 جنيه</b>
@@ -344,7 +344,7 @@
     if (!pid) { missing(); return; }
     var PROMO = window.DEVORI_PROMO || {};
     function fromStatic() {
-      return fetch('assets/products.json?v=abf71416').then(function (r) { return r.json(); }).then(function (j) {
+      return fetch('assets/products.json?v=342e87da').then(function (r) { return r.json(); }).then(function (j) {
         var p = (j.products || []).filter(function (x) { return x.id === pid; })[0];
         if (!p) { missing(); return; }
         paint(p);
