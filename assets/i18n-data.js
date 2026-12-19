@@ -2799,7 +2799,6 @@ window.DVI18N_SENT = {
 "بحثك الأخير": "Your recent searches",
 "امسحي": "Clear",
 "بمقاس 22 سم و12 سم. بيتحط فيه الأكل على السفرة.": "22 cm and 12 cm. Food is placed in it at the table.",
-"بمقاس 140 سم. بيستخدم في تجهيز الأكل قبل الطبخ.": "140 cm. Used for preparing food before cooking.",
 "بمقاس 25 سم. بيتحط في زينة رمضان.": "25 cm. Placed in Ramadan decoration.",
 "بسعة 150 مل، وخامته زجاج. بيتحفظ فيه المربى والعسل والمخلل.": "150 ml capacity, made of glass. Used to keep jam, honey and pickles.",
 "بسعة 1 لتر و1600 مل و2200 مل. بيتطبخ فيه اللحمة والفراخ في الفرن.": "1 L, 1600 ml and 2200 ml capacity. Meat and chicken are cooked in it in the oven.",
