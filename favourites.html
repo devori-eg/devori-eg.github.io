@@ -12,7 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css?v=d7814272">
 <script defer src="assets/live.js?v=460b99db"></script>
-<script defer src="assets/app.js?v=0722cfdf"></script>
+<script defer src="assets/app.js?v=93243459"></script>
 <script defer src="assets/ui.js?v=54c6bba0"></script>
 </head>
 <body class="product"><div class="annbar" role="region" aria-label="العروض"><div class="annbar-marquee"><div class="annbar-run"><span class="annbar-item first" data-until="2026-12-31T23:59:59+02:00">خصم ٢٠٪ حتى نهاية العام</span><span class="annbar-item">شحن مجاني للطلبات من 999 جنيه</span><span class="annbar-item">هدية ٥٠ جنيه على أول أوردر بكود DEVORI50</span></div></div></div>
@@ -26,16 +26,16 @@
 <li><a href="c/storage.html"><span>التخزين والتنظيم</span><b>217</b></a></li>
 <li><a href="c/clean.html"><span>النظافة والغسيل</span><b>75</b></a></li>
 <li><a href="c/bath.html"><span>الحمام والعناية</span><b>30</b></a></li>
-<li><a href="c/kitchen.html"><span>أدوات المطبخ</span><b>269</b></a></li>
+<li><a href="c/kitchen.html"><span>أدوات المطبخ</span><b>267</b></a></li>
 <li><a href="c/decor.html"><span>البيت والديكور</span><b>76</b></a></li>
 <li><a href="c/other.html"><span>متفرقات</span><b>81</b></a></li>
-<li><a href="index.html"><span>كل المنتجات</span><b>1227</b></a></li></ul><div class="menufoot"><a href="sale.html">تخفيضات</a><a href="best.html">الأكثر مبيعًا</a><a href="new.html">وصل حديثًا</a><a href="favourites.html">المفضلة</a><a href="cart.html">السلة</a><a href="shipping.html">الشحن والاسترجاع</a><a href="find.html">ساعدينا نختار لك</a><a href="index.html#faq">أسئلة شائعة</a></div></nav></div>
+<li><a href="index.html"><span>كل المنتجات</span><b>1225</b></a></li></ul><div class="menufoot"><a href="sale.html">تخفيضات</a><a href="best.html">الأكثر مبيعًا</a><a href="new.html">وصل حديثًا</a><a href="favourites.html">المفضلة</a><a href="cart.html">السلة</a><a href="shipping.html">الشحن والاسترجاع</a><a href="find.html">ساعدينا نختار لك</a><a href="index.html#faq">أسئلة شائعة</a></div></nav></div>
 <main><h1>المفضلة</h1>
 <ul class="grid" id="favlist"></ul></main><script>
 (function(){
   var KEY='devori_fav_v1';
   function favs(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
-  fetch('assets/products.json?v=a7fd2d7d').then(function(r){return r.json()}).then(function(d){
+  fetch('assets/products.json?v=d06d5c03').then(function(r){return r.json()}).then(function(d){
     var ids=favs(), wrap=document.getElementById('favlist');
     var picked=d.products.filter(function(p){return ids.indexOf(p.id)!==-1});
     if(!picked.length){wrap.innerHTML='<li class="empty">لسه مفيش حاجة في المفضلة. دوسي على القلب في أي منتج وهتلاقيه هنا.</li>';return}
