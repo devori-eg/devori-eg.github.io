@@ -3655,5 +3655,7 @@ window.DVI18N_SENT = {
 "طاجن بورسلين مدور بالغطاء ‭23‬ سم، بورسلين برسمة عروق زرقا غامقة ومقابض على الجنب. الصور فيها أكتر من مقاس مع بعض، واللي بيوصلك هو المقاس المكتوب فوق.": "Round porcelain casserole with lid, 23 cm, Porcelain with a dark blue vein print and side handles. The photos show more than one size together; the size you get is the one named above.",
 "طاجن بورسلين مدور بالغطاء ‭28‬ سم، بورسلين برسمة عروق زرقا غامقة ومقابض على الجنب. الصور فيها أكتر من مقاس مع بعض، واللي بيوصلك هو المقاس المكتوب فوق.": "Round porcelain casserole with lid, 28 cm, Porcelain with a dark blue vein print and side handles. The photos show more than one size together; the size you get is the one named above.",
 "جوانتي سيليكون لغسيل الأواني بكم كوع": "Silicone dishwashing gloves with a long cuff",
-"جوانتي بكم طويل بيغطي الكوع، وجسمه سيليكون. بيستخدم لغسيل الأواني والمواعين. الجوانتي معلق في الصورة، والأدوات اللي جنبه مش جزء منه.": "A long cuff that covers the elbow, with a silicone body. Used for washing up. The gloves hang in the picture, and the tools beside them are not included."
+"جوانتي بكم طويل بيغطي الكوع، وجسمه سيليكون. بيستخدم لغسيل الأواني والمواعين. الجوانتي معلق في الصورة، والأدوات اللي جنبه مش جزء منه.": "A long cuff that covers the elbow, with a silicone body. Used for washing up. The gloves hang in the picture, and the tools beside them are not included.",
+"طقم معيار ١٠ قطع": "10-piece measuring cup and spoon set",
+"طقم من ١٠ قطع: ٥ أكواب قياس و٥ ملاعق، والمقاسات محفورة على المقابض. بيستخدم في الحلويات والمخبوزات. الورد والسلة اللي في الصورة مش جزء من الطقم.": "Ten pieces: five measuring cups and five spoons, with the sizes moulded into the handles. Used for baking. The flowers and the basket in the picture are not part of the set."
 };
