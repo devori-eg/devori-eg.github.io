@@ -3633,4 +3633,6 @@ window.DVI18N_SENT = {
 "السعر للكوباية الواحدة": "The price is for one cup",
 "طقم ٦ كاسات كريستال بنقشة معين": "Set of six tall crystal glasses with a diamond lattice cut",
 "ستة كاسات كريستال طوال بنقشة معين محفورة وقاعدة كورة. السعر للطقم كله، والصورة فيها الستة.": "Six tall crystal glasses with a diamond lattice cut and a crystal ball base. The price is for the whole set of six, and the picture shows all six.",
+"طقم شاي زجاج ٦ مج كبير": "Glass tea set with six large mugs",
+"طقم شاي زجاج ٦ مج كبير بجسم مضلع. الصورة فيها مجين من الستة، والسعر للطقم كله.": "A glass tea set of six large mugs with a ribbed body. The picture shows two of the six, and the price is for the whole set.",
 };
