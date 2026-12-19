@@ -82,6 +82,11 @@ main { max-width: 1040px; margin: 0 auto; padding: 0 24px 40px; }
         overflow-wrap: anywhere; word-break: break-word; }
 @media (max-width: 420px) { .desc { font-size: 14px; line-height: 1.7; } }
 
+/* other sizes of the same item: one secondary line under the description */
+.desc.sizes { margin: 2px 0 14px; font-size: 13.5px; line-height: 1.95; color: var(--muted, #7a6f68); }
+.desc.sizes a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(138, 90, 59, 0.28); }
+.desc.sizes a:hover { border-bottom-color: var(--accent); }
+
 .foot { max-width: 1040px; margin: 0 auto; padding: 24px; border-top: 1px solid var(--hairline); font-size: 13px; color: var(--ink-2); }
 .follow { margin: 0; }
 .follow a { color: var(--ink); font-weight: 600; }
