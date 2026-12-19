@@ -3637,4 +3637,8 @@ window.DVI18N_SENT = {
 "طقم شاي زجاج ٦ مج كبير بجسم مضلع. الصورة فيها مجين من الستة، والسعر للطقم كله.": "A glass tea set of six large mugs with a ribbed body. The picture shows two of the six, and the price is for the whole set.",
 "طقم ٦ أكواب زجاج للاتيه والشاي": "Set of six glass mugs for latte and tea",
 "طقم ٦ أكواب زجاج للاتيه والشاي. الصورة فيها كوب واحد من الستة، والتانيين اللي وراه من نفس الطقم، والسعر للطقم كله. بيستخدم على سفرة الفطار وفي المكتب، وبيشرب فيه الشاي والقهوة.": "A set of six glass mugs for latte and tea. The picture shows one of the six, with two more of the same glass behind it, and the price is for the whole set. They go on the breakfast table and in the office, for tea and coffee.",
+"طقم توابل بورسلين مربع ٤ قطع": "Square porcelain spice set, four pieces",
+"أربع علب بورسلين مربعة بغطا خشب على صينية خشب بمقبضين. الكلمات SPICE و FLOUR و PEPPER و SALT مطبوعة على العلب. العلب مربعة بحواف مستقيمة، والسعر للطقم كله.": "Four square porcelain canisters with wooden lids on a wooden tray with two handles. The words SPICE, FLOUR, PEPPER and SALT are printed on the canisters. The canisters are square with straight edges, and the price is for the whole set.",
+"طقم توابل بورسلين ٤ قطع مموج": "Wavy porcelain spice set, four pieces",
+"أربع علب بورسلين بجسم مموج مستدير بغطا خشب على صينية خشب بمقبضين. الكلمات FLOUR و SALT و SPICE و PEPPER مطبوعة على العلب. الجسم مموج ومستدير مش مربع، والسعر للطقم كله.": "Four porcelain canisters with a wavy, rounded body and wooden lids on a wooden tray with two handles. The words FLOUR, SALT, SPICE and PEPPER are printed on the canisters. The body is wavy and round rather than square, and the price is for the whole set.",
 };
