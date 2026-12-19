@@ -3662,5 +3662,7 @@ window.DVI18N_SENT = {
 "بمقاس ‭٦٠×٣٠‬ سم، خشب بامبو باللون الأسود. بتستخدم في الأوضة أو المكتب. الفطار والأغراض اللي في الصورة مش جزء من الطلب.": "60x30 cm, black bamboo. Used in the bedroom or the office. The breakfast and the props in the picture are not part of the order.",
 "طقم ٧ قطع ستيل 18/10 بمقابض خشب، مع حامل دوار بيتعلق عليه. بيتستخدم في التقديم والتقليب. الحامل جزء من الطقم، والأغراض اللي في الخلفية مش جزء منه.": "Seven-piece 18/10 steel set with wooden handles and a rotating stand. Used for serving and stirring. The stand is part of the set; the boxes behind it in the picture are not.",
 "معجون تنظيف متعدد الاستخدامات": "Multi-purpose cleaning paste",
-"طاجن بورسلين بيضاوي برسمة ورق أزرق غامق": "Oval porcelain casserole with a dark blue leaf print"
+"طاجن بورسلين بيضاوي برسمة ورق أزرق غامق": "Oval porcelain casserole with a dark blue leaf print",
+"رف تربو مدور": "Round tiered stand",
+"أدوار مدورة ومثقبة، باللون الأسود، ينفع للبلكونة أو الحمام أو المطبخ، وللفواكه والتقديم. الأغراض اللي في الصور مش داخلة معاه.": "Round perforated tiers in black, for the balcony, the bathroom or the kitchen, and for fruit and serving. The things in the pictures are not included."
 };
