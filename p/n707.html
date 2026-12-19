@@ -135,6 +135,26 @@
     item.k = item.id + (item.size ? '|' + item.size : '') + (item.colour ? '|' + item.colour : '');
     return item;
   }
+  var PAGE_NAME = document.body.getAttribute('data-pname') || document.querySelector('h1').textContent.trim();
+  window.DVApplySize = applySize;
+  function applySize(ch) {
+    var size = ch.getAttribute('data-size') || '';
+    var price = parseInt(ch.getAttribute('data-price'), 10) || 0;
+    var strike = parseInt(ch.getAttribute('data-strike'), 10) || 0;
+    var money = price + ' جنيه';
+    var html = strike > price ? '<s>' + strike + ' جنيه</s> ' + money : money;
+    var pp = document.querySelector('p.price');
+    if (pp) { pp.innerHTML = html; }
+    var bp = document.querySelector('.barprice');
+    if (bp) { bp.innerHTML = html; }
+    var btns = document.querySelectorAll('.pbar [data-add], .pbar [data-buy], .buybar [data-add], .buybar [data-buy]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute('data-name', PAGE_NAME + ' ' + size);
+      btns[i].setAttribute('data-price', price);
+      btns[i].setAttribute('data-pricetext', money);
+      btns[i].setAttribute('data-size', size);
+    }
+  }
   document.addEventListener('click', function (ev) {
     var ch = ev.target.closest ? ev.target.closest('.cchip') : null;
     if (ch) {
@@ -142,6 +162,7 @@
       var sibs = ch.parentNode.querySelectorAll('.cchip');
       for (var j = 0; j < sibs.length; j++) { sibs[j].classList.remove('is-on'); }
       ch.classList.add('is-on');
+      if (ch.hasAttribute('data-size')) { applySize(ch); }
       return;
     }
     var st = ev.target.closest ? ev.target.closest('[data-step]') : null;
