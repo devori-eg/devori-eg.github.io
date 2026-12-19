@@ -3659,5 +3659,6 @@ window.DVI18N_SENT = {
 "طقم معيار ١٠ قطع": "10-piece measuring cup and spoon set",
 "طقم من ١٠ قطع: ٥ أكواب قياس و٥ ملاعق، والمقاسات محفورة على المقابض. بيستخدم في الحلويات والمخبوزات. الورد والسلة اللي في الصورة مش جزء من الطقم.": "Ten pieces: five measuring cups and five spoons, with the sizes moulded into the handles. Used for baking. The flowers and the basket in the picture are not part of the set.",
 "بمقاس ‭٦٠×٣٠‬ سم. بتستخدم في الأوضة أو المكتب. الأغراض اللي في الصور مش جزء منها.": "60×30 cm. Used in the bedroom or the office. The items in the picture are not included.",
-"بمقاس ‭٦٠×٣٠‬ سم، خشب بامبو باللون الأسود. بتستخدم في الأوضة أو المكتب. الفطار والأغراض اللي في الصورة مش جزء من الطلب.": "60x30 cm, black bamboo. Used in the bedroom or the office. The breakfast and the props in the picture are not part of the order."
+"بمقاس ‭٦٠×٣٠‬ سم، خشب بامبو باللون الأسود. بتستخدم في الأوضة أو المكتب. الفطار والأغراض اللي في الصورة مش جزء من الطلب.": "60x30 cm, black bamboo. Used in the bedroom or the office. The breakfast and the props in the picture are not part of the order.",
+"طقم ٧ قطع ستيل 18/10 بمقابض خشب، مع حامل دوار بيتعلق عليه. بيتستخدم في التقديم والتقليب. الحامل جزء من الطقم، والأغراض اللي في الخلفية مش جزء منه.": "Seven-piece 18/10 steel set with wooden handles and a rotating stand. Used for serving and stirring. The stand is part of the set; the boxes behind it in the picture are not."
 };
