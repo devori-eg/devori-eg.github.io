@@ -1252,7 +1252,8 @@ window.DVI18N_NAMES = {
 "ورق فويل لدوائر البوتجاز، الورقة مربعة وفي نصها دايرة مقصوصة على مقاس عين البوتجاز، والعبوة فيها ١٠ ورقات.": "Foil sheets for gas burner rings: the sheet is square with a round hole cut in the middle to fit the burner, and the pack holds 10 sheets.",
 "طقم توابل خشبي مربع ١٢ قطعة": "Square wooden spice rack with 12 jars",
 "طقم توابل خشبي مربع: ١٢ برطمان زجاج بغطا خشب دائري على رف خشب مربع، والرف جزء من الطقم.": "Square wooden spice rack: 12 glass jars with round wooden lids on a square wooden rack, and the rack is part of the set.",
-"طقم شوب زجاج محبب ٤٤٠ مل": "Beaded glass goblet set, 440 ml"
+"طقم شوب زجاج محبب ٤٤٠ مل": "Beaded glass goblet set, 440 ml",
+"كوب شوب زجاج محبب ٤٤٠ مل": "Beaded glass goblet, 440 ml"
 };
 window.DVI18N_SENT = {
 "طقم فوانيس مودرن مفرغة ٣ قطع.": "Set of 3 modern cut-out lanterns.",
