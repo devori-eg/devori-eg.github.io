@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="assets/style.css?v=d7814272">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script defer src="assets/live.js?v=460b99db"></script>
-<script defer src="assets/app.js?v=4cdc7e77"></script>
+<script defer src="assets/app.js?v=075d91a1"></script>
 <script defer src="assets/ui.js?v=54c6bba0"></script>
 <link rel="stylesheet" href="assets/product-share.css?v=d0f00362">
 <script defer src="assets/product-share.js?v=86de488f"></script>
@@ -344,7 +344,7 @@
     if (!pid) { missing(); return; }
     var PROMO = window.DEVORI_PROMO || {};
     function fromStatic() {
-      return fetch('assets/products.json?v=91cd3317').then(function (r) { return r.json(); }).then(function (j) {
+      return fetch('assets/products.json?v=a6843343').then(function (r) { return r.json(); }).then(function (j) {
         var p = (j.products || []).filter(function (x) { return x.id === pid; })[0];
         if (!p) { missing(); return; }
         paint(p);
@@ -374,6 +374,6 @@
 })();
 </script>
 
-<script defer src="assets/i18n-ui.js?v=ac87f332"></script><script defer src="assets/i18n.js?v=6c127b38"></script><script defer src="assets/analytics.js?v=00b303da"></script>
+<script defer src="assets/i18n-ui.js?v=ac87f332"></script><script defer src="assets/i18n.js?v=3ceb0a8d"></script><script defer src="assets/analytics.js?v=00b303da"></script>
 </body>
 </html>
