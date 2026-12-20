@@ -3665,5 +3665,15 @@ window.DVI18N_SENT = {
 "طاجن بورسلين بيضاوي برسمة ورق أزرق غامق": "Oval porcelain casserole with a dark blue leaf print",
 "رف تربو مدور": "Round tiered stand",
 "أدوار مدورة ومثقبة، باللون الأسود، ينفع للبلكونة أو الحمام أو المطبخ، وللفواكه والتقديم. الأغراض اللي في الصور مش داخلة معاه.": "Round perforated tiers in black, for the balcony, the bathroom or the kitchen, and for fruit and serving. The things in the pictures are not included.",
-"سيليكون حراري بمقابض خشب، ومعاه ستاند ومقبضه عازل للحرارة. متاح بتلات ألوان: أسود وبيج وكريمي.": "Heat-resistant silicone with wooden handles, plus a stand whose handle stays cool. Available in black, beige and cream."
+"سيليكون حراري بمقابض خشب، ومعاه ستاند ومقبضه عازل للحرارة. متاح بتلات ألوان: أسود وبيج وكريمي.": "Heat-resistant silicone with wooden handles, plus a stand whose handle stays cool. Available in black, beige and cream.",
+"طقم فناجين قهوة سيراميك ٦ قطع": "Six-piece ceramic coffee cup set",
+"طقم ٦ فناجين قهوة سيراميك، كل فنجان بلون باستيل مختلف، بحواف متموجة ومقابض دهبي، ومعاهم طبق. بييجي في علبة دائرية تنفع هدية.": "Six ceramic coffee cups, each in a different pastel colour, with wavy rims and gold handles, plus a saucer. Comes in a round gift box.",
+"طقم فناجين قهوة بورسلين ٦ قطع بأطباق منقوشة": "Six-piece porcelain coffee cup set with patterned saucers",
+"طقم ٦ فناجين قهوة بورسلين بإطار دهبي، مع أطباق بيضاء بنقوش زخرفية رقيقة، وكل فنجان بلون باستيل مختلف. بييجي في علبة دائرية تنفع هدية.": "Six porcelain coffee cups with gold rims on white saucers with delicate patterns, each cup in a different pastel colour. Comes in a round gift box.",
+"طقم قهوة بورسلين ١٢ قطعة بتدرج باستيل": "12-piece porcelain coffee set in a pastel gradient",
+"طقم ١٢ قطعة بورسلين: ٦ فناجين و٦ أطباق، بنقشة بارزة ومقابض دهبي، وألوان باستيل متدرجة. البورسلين بيحفظ حرارة القهوة.": "Twelve-piece porcelain set: six cups and six saucers, with a raised pattern, gold handles and a pastel gradient. The porcelain holds the heat of the coffee.",
+"طقم قهوة ١٢ قطعة ألوان ميكس بطلاء دهبي": "12-piece coffee set in mixed colours with gold trim",
+"طقم ١٢ قطعة: ٦ فناجين و٦ أطباق بألوان ميكس، والطقم مطعم بطلاء دهبي.": "Twelve pieces: six cups and six saucers in mixed colours, finished with gold trim.",
+"طقم صواني خشب غامق قطعتين بمقبض دهبي": "Two-piece dark wood tray set with gold handles",
+"طقم صواني خشب غامق قطعتين بمقبض دهبي وخامة تقيلة. بيتقدموا بيهم الضيافة أو يتزينوا بيهم الترابيزة.": "Two dark wood trays with gold handles, in a heavy weight. Used for serving, or as a centrepiece on the table."
 };
