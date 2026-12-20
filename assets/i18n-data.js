@@ -3665,5 +3665,5 @@ window.DVI18N_SENT = {
 "طاجن بورسلين بيضاوي برسمة ورق أزرق غامق": "Oval porcelain casserole with a dark blue leaf print",
 "رف تربو مدور": "Round tiered stand",
 "أدوار مدورة ومثقبة، باللون الأسود، ينفع للبلكونة أو الحمام أو المطبخ، وللفواكه والتقديم. الأغراض اللي في الصور مش داخلة معاه.": "Round perforated tiers in black, for the balcony, the bathroom or the kitchen, and for fruit and serving. The things in the pictures are not included.",
-"طقم توزيع ١٢ قطعة سيليكون حراري بمقابض خشب، ومعاه ستاند ومقبضه عازل للحرارة. متاح بتلات ألوان: أسود وبيج وكريمي.": "Twelve-piece heat-resistant silicone serving set with wooden handles, with a stand whose handle stays cool. Available in black, beige and cream."
+"سيليكون حراري بمقابض خشب، ومعاه ستاند ومقبضه عازل للحرارة. متاح بتلات ألوان: أسود وبيج وكريمي.": "Heat-resistant silicone with wooden handles, plus a stand whose handle stays cool. Available in black, beige and cream."
 };
