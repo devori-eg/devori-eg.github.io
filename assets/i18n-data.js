@@ -1260,7 +1260,8 @@ window.DVI18N_NAMES = {
 "طقم علب تخزين بطاطس وبصل وثوم ٣ قطع": "Three-piece potato, onion and garlic storage tin set with wooden lids",
 "طقم عصير دورق ١٦٠٠ مل وصينية و٤ أكواب": "1,600 ml juice jug set with tray and four cups",
 "سلة قمامة بلاستيك ١٠ لتر": "10 litre plastic waste bin",
-"بوكس تخزين ١٦ لتر": "16 litre clear storage box with locking clips"
+"بوكس تخزين ١٦ لتر": "16 litre clear storage box with locking clips",
+"قالب تلج بغطاء": "Plastic ice cube tray with a lid"
 };
 window.DVI18N_SENT = {
 "طقم فوانيس مودرن مفرغة ٣ قطع.": "Set of 3 modern cut-out lanterns.",
@@ -3690,5 +3691,6 @@ window.DVI18N_SENT = {
 "٣ علب تخزين للبطاطس والبصل والثوم، كل علبة مكتوب عليها نوعها، بغطا خشبي وفتحات تهوية.": "Three storage tins for potatoes, onions and garlic, each printed with what it holds, with wooden lids and ventilation holes.",
 "دورق ١٦٠٠ مل وصينية و٤ أكواب بغطا، طقم واحد للعصير والمياه على السفرة. متوفر بألوان مختلفة.": "A 1,600 ml jug with a tray and four lidded cups, one set for juice or water on the table. Available in several colours.",
 "سلة قمامة بلاستيك سعة ١٠ لتر، متاحة بشكلين: مدور أو مربع، والسعر واحد للاتنين.": "A 10 litre plastic waste bin, available in two shapes, round or square, at the same price.",
-"بوكس تخزين شفاف سعة ١٦ لتر، غطا محكم وكلبسات إغلاق على الجانبين. الأغراض اللي في الصورة مش جزء منه.": "A 16 litre clear storage box with a tight lid and locking clips on the sides. The contents shown in the photo are not part of it."
+"بوكس تخزين شفاف سعة ١٦ لتر، غطا محكم وكلبسات إغلاق على الجانبين. الأغراض اللي في الصورة مش جزء منه.": "A 16 litre clear storage box with a tight lid and locking clips on the sides. The contents shown in the photo are not part of it.",
+"وصل عندنا الجديد\nقالب تلج بلاستيك بغطاء\nخامه بلاستيك بيور عاليه الجوده\nمنتج صحي P5": "The new one has arrived\nPlastic ice cube tray with a lid\nPure plastic, high quality\nHygienic product P5"
 };
