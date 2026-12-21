@@ -1255,7 +1255,8 @@ window.DVI18N_NAMES = {
 "طقم شوب زجاج محبب ٤٤٠ مل": "Beaded glass goblet set, 440 ml",
 "كوب شوب زجاج محبب ٤٤٠ مل": "Beaded glass goblet, 440 ml",
 "مج حراري استانلس ٦٠٠ مل": "600 ml stainless steel travel mug",
-"شيكر استانلس ٥٩١ مل": "591 ml stainless steel shaker"
+"شيكر استانلس ٥٩١ مل": "591 ml stainless steel shaker",
+"عياشة بلاستيك بغطاء متحرك جامبو ٤٩×٣٦ سم": "Jumbo plastic bread keeper with sliding lid"
 };
 window.DVI18N_SENT = {
 "طقم فوانيس مودرن مفرغة ٣ قطع.": "Set of 3 modern cut-out lanterns.",
@@ -3680,5 +3681,6 @@ window.DVI18N_SENT = {
 "طقم صواني خشب غامق قطعتين بمقبض دهبي وخامة تقيلة. بيتقدموا بيهم الضيافة أو يتزينوا بيهم الترابيزة.": "Two dark wood trays with gold handles, in a heavy weight. Used for serving, or as a centrepiece on the table.",
 "طقم ٦ فناجين قهوة سيراميك، كل فنجان بلون باستيل مختلف، بحواف متموجة ومقابض دهبي، وبييجي في علبة دائرية تنفع هدية. الطبق اللي في نص الصورة مش جزء من الطقم.": "Six ceramic coffee cups, each in a different pastel colour, with wavy rims and gold handles, in a round gift box. The plate in the middle of the picture is not part of the set.",
 "سعة ٦٠٠ مل، استانلس ٣٠٤، بيحفظ الساقع والسخن، غطاء محكم": "600 ml, 304 stainless steel, keeps drinks hot and cold, with a tight lid.",
-"سعة ٥٩١ مل، استانلس ستيل، بيحفظ الساقع والسخن لساعات، وغطاه محكم مش بينقط في الشنطة، ومقبضه مريح للشيل. متوفر بألوان مختلفة.": "591 ml stainless steel shaker that keeps drinks hot or cold for hours, with a tight lid that does not leak in a bag and a comfortable carry handle. Available in several colours."
+"سعة ٥٩١ مل، استانلس ستيل، بيحفظ الساقع والسخن لساعات، وغطاه محكم مش بينقط في الشنطة، ومقبضه مريح للشيل. متوفر بألوان مختلفة.": "591 ml stainless steel shaker that keeps drinks hot or cold for hours, with a tight lid that does not leak in a bag and a comfortable carry handle. Available in several colours.",
+"مقاس جامبو ٤٩×٣٦ سم، غطاء بلاستيك متحرك، بلاستيك آمن وخالي من BPA، بيتحفظ فيه العيش والمخبوزات والفواكه الطازجة. متوفر بألوان مختلفة.": "Jumbo 49x36 cm plastic bread keeper with a sliding lid, BPA-free, for bread, baked goods and fresh fruit. Available in several colours."
 };
