@@ -3084,7 +3084,7 @@ window.DVI18N_SENT = {
 "بمقاس 10 سم. بيتحط فيه الفاكهة أو الشوربة.": "10 cm. Fruit or soup is placed in it.",
 "أسطوانة ملساء بمقبض مستقيم بارز من كل طرف.": "A smooth cylinder with a straight handle sticking out from each end.",
 "طقم ٣ علب تخزين بقوليات ١٤٠٠ و٢١٠٠ و٣١٠٠ مل، أغطية محكمة، آمنة في غسالة الأطباق والمايكرويف والفريزر.": "A set of 3 pulse storage boxes, 1400, 2100 and 3100 ml, with tight lids, safe in the dishwasher, microwave and freezer.",
-"مقاس الكوستر ٩.٥ سم، حطيها تحت المجات على الترابيزة تحميها من البقع والحرارة، وتنفع كمان تحت الحلل والصواني السخنة مش المجات بس. خشب بامبو مستورد.": "Coaster size 9.5 cm. They go under cups to protect the table from stains and heat, and they also take hot pots and trays, not just mugs. Imported bamboo wood.",
+"كوستر خشب شجرة ٥×١\n٤ كوستر + حامل\nمجموعة كوسترات خشب بامبو على حامل شجرة\nعملي جداً عازل لحرارة للحلل والصواني والمجات، شيك جداً في التقديم على السفرة\nمقاس الكوستر ٩.٥ سم\nمستورد": "Wooden tree coaster, 5 in 1\n4 coasters + holder\nBamboo wooden coaster set on a tree-shaped holder\nVery practical, it insulates heat from pots, trays and mugs, and looks smart for serving at the table\nCoaster size 9.5 cm\nImported",
 "بيتحط في الأدراج أو على رف المطبخ. بيستخدم في ترتيب البيت.": "Placed in drawers or on a kitchen shelf. Used for organising the house.",
 "بسعة 1200 مل. بتتشال في الشنطة أو الجيم.": "1200 ml capacity. Carried in the bag or to the gym.",
 "البخاخة جوه المقبض فبترش الماية وهي شغالة بدل الطشت.": "The sprayer is inside the handle, so it sprays water while it works instead of a basin.",
