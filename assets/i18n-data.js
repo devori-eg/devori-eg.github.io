@@ -1259,7 +1259,8 @@ window.DVI18N_NAMES = {
 "عياشة بلاستيك بغطاء متحرك جامبو ٤٩×٣٦ سم": "Jumbo plastic bread keeper with sliding lid",
 "طقم علب تخزين بطاطس وبصل وثوم ٣ قطع": "Three-piece potato, onion and garlic storage tin set with wooden lids",
 "طقم عصير دورق ١٦٠٠ مل وصينية و٤ أكواب": "1,600 ml juice jug set with tray and four cups",
-"سلة قمامة بلاستيك ١٠ لتر": "10 litre plastic waste bin"
+"سلة قمامة بلاستيك ١٠ لتر": "10 litre plastic waste bin",
+"بوكس تخزين ١٦ لتر": "16 litre clear storage box with locking clips"
 };
 window.DVI18N_SENT = {
 "طقم فوانيس مودرن مفرغة ٣ قطع.": "Set of 3 modern cut-out lanterns.",
@@ -3688,5 +3689,6 @@ window.DVI18N_SENT = {
 "مقاس جامبو ٤٩×٣٦ سم، غطاء بلاستيك متحرك، بلاستيك آمن وخالي من BPA، بيتحفظ فيه العيش والمخبوزات والفواكه الطازجة. متوفر بألوان مختلفة.": "Jumbo 49x36 cm plastic bread keeper with a sliding lid, BPA-free, for bread, baked goods and fresh fruit. Available in several colours.",
 "٣ علب تخزين للبطاطس والبصل والثوم، كل علبة مكتوب عليها نوعها، بغطا خشبي وفتحات تهوية.": "Three storage tins for potatoes, onions and garlic, each printed with what it holds, with wooden lids and ventilation holes.",
 "دورق ١٦٠٠ مل وصينية و٤ أكواب بغطا، طقم واحد للعصير والمياه على السفرة. متوفر بألوان مختلفة.": "A 1,600 ml jug with a tray and four lidded cups, one set for juice or water on the table. Available in several colours.",
-"سلة قمامة بلاستيك سعة ١٠ لتر، متاحة بشكلين: مدور أو مربع، والسعر واحد للاتنين.": "A 10 litre plastic waste bin, available in two shapes, round or square, at the same price."
+"سلة قمامة بلاستيك سعة ١٠ لتر، متاحة بشكلين: مدور أو مربع، والسعر واحد للاتنين.": "A 10 litre plastic waste bin, available in two shapes, round or square, at the same price.",
+"بوكس تخزين شفاف سعة ١٦ لتر، غطا محكم وكلبسات إغلاق على الجانبين. الأغراض اللي في الصورة مش جزء منه.": "A 16 litre clear storage box with a tight lid and locking clips on the sides. The contents shown in the photo are not part of it."
 };
