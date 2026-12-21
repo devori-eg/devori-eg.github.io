@@ -344,7 +344,7 @@
     if (!pid) { missing(); return; }
     var PROMO = window.DEVORI_PROMO || {};
     function fromStatic() {
-      return fetch('assets/products.json?v=419c1298').then(function (r) { return r.json(); }).then(function (j) {
+      return fetch('assets/products.json?v=bcdbbab3').then(function (r) { return r.json(); }).then(function (j) {
         var p = (j.products || []).filter(function (x) { return x.id === pid; })[0];
         if (!p) { missing(); return; }
         paint(p);
