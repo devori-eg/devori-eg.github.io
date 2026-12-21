@@ -1253,7 +1253,8 @@ window.DVI18N_NAMES = {
 "طقم توابل خشبي مربع ١٢ قطعة": "Square wooden spice rack with 12 jars",
 "طقم توابل خشبي مربع: ١٢ برطمان زجاج بغطا خشب دائري على رف خشب مربع، والرف جزء من الطقم.": "Square wooden spice rack: 12 glass jars with round wooden lids on a square wooden rack, and the rack is part of the set.",
 "طقم شوب زجاج محبب ٤٤٠ مل": "Beaded glass goblet set, 440 ml",
-"كوب شوب زجاج محبب ٤٤٠ مل": "Beaded glass goblet, 440 ml"
+"كوب شوب زجاج محبب ٤٤٠ مل": "Beaded glass goblet, 440 ml",
+"مج حراري استانلس ٦٠٠ مل": "600 ml stainless steel travel mug"
 };
 window.DVI18N_SENT = {
 "طقم فوانيس مودرن مفرغة ٣ قطع.": "Set of 3 modern cut-out lanterns.",
@@ -3676,5 +3677,6 @@ window.DVI18N_SENT = {
 "طقم ١٢ قطعة: ٦ فناجين و٦ أطباق بألوان ميكس، والطقم مطعم بطلاء دهبي.": "Twelve pieces: six cups and six saucers in mixed colours, finished with gold trim.",
 "طقم صواني خشب غامق قطعتين بمقبض دهبي": "Two-piece dark wood tray set with gold handles",
 "طقم صواني خشب غامق قطعتين بمقبض دهبي وخامة تقيلة. بيتقدموا بيهم الضيافة أو يتزينوا بيهم الترابيزة.": "Two dark wood trays with gold handles, in a heavy weight. Used for serving, or as a centrepiece on the table.",
-"طقم ٦ فناجين قهوة سيراميك، كل فنجان بلون باستيل مختلف، بحواف متموجة ومقابض دهبي، وبييجي في علبة دائرية تنفع هدية. الطبق اللي في نص الصورة مش جزء من الطقم.": "Six ceramic coffee cups, each in a different pastel colour, with wavy rims and gold handles, in a round gift box. The plate in the middle of the picture is not part of the set."
+"طقم ٦ فناجين قهوة سيراميك، كل فنجان بلون باستيل مختلف، بحواف متموجة ومقابض دهبي، وبييجي في علبة دائرية تنفع هدية. الطبق اللي في نص الصورة مش جزء من الطقم.": "Six ceramic coffee cups, each in a different pastel colour, with wavy rims and gold handles, in a round gift box. The plate in the middle of the picture is not part of the set.",
+"مج حراري استانلس ٣٠٤ سعة ٦٠٠ مل، بيحفظ الساقع والسخن، غطاء محكم": "600 ml 304 stainless steel travel mug that keeps drinks hot and cold, with a tight lid."
 };
