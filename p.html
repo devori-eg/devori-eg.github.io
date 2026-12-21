@@ -344,7 +344,7 @@
     if (!pid) { missing(); return; }
     var PROMO = window.DEVORI_PROMO || {};
     function fromStatic() {
-      return fetch('assets/products.json?v=d21607e6').then(function (r) { return r.json(); }).then(function (j) {
+      return fetch('assets/products.json?v=3205669e').then(function (r) { return r.json(); }).then(function (j) {
         var p = (j.products || []).filter(function (x) { return x.id === pid; })[0];
         if (!p) { missing(); return; }
         paint(p);
@@ -374,6 +374,6 @@
 })();
 </script>
 
-<script defer src="assets/i18n-ui.js?v=ac87f332"></script><script defer src="assets/i18n.js?v=596867da"></script><script defer src="assets/analytics.js?v=00b303da"></script>
+<script defer src="assets/i18n-ui.js?v=ac87f332"></script><script defer src="assets/i18n.js?v=90c602fd"></script><script defer src="assets/analytics.js?v=00b303da"></script>
 </body>
 </html>
