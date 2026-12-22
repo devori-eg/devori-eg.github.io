@@ -500,7 +500,7 @@
   /* the English shop needs an English search: the names it shows come from the
      translation file, so the matcher reads them too, on the search page only */
   if (PAGESCOPE === 'search') {
-    var enUrl = BASE + 'assets/search-en.json?v=e76b0354';
+    var enUrl = BASE + 'assets/search-en.json?v=e86d763f';
     fetch(enUrl).then(function (r) { return r.json(); }).then(function (m) {
       window.__DVEN = m;
       if (window.__DVRepaint) { window.__DVRepaint(); }
