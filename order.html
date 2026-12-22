@@ -510,6 +510,12 @@
         showFail('معلش، الطلب ماسجلش. بياناتك لسه على الشاشة زي ما هي.');
         return;
       }
+      /* the store can be closed for ordering: the server refuses before it writes
+         anything, and we say so plainly instead of blaming the customer's details */
+      if(st===503||j.error==='store_closed'){
+        showFail('إحنا مش بناخد أوردرات دلوقتي. الموقع هيرجع قريب، وكل اللي كتبتيه محفوظ على الشاشة زي ما هو، فمش هتحتاجي تكتبيه تاني.');
+        return;
+      }
       showFail();
     }).catch(function(){
       if(timer){clearTimeout(timer)}
