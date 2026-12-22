@@ -91,6 +91,7 @@
 
   /* ---------- grid ---------- */
   function tileHTML(p) {
+    var altName = (window.DV_ALT && window.DV_ALT[p.id]) || p.name;
     var src = /^https?:\/\//i.test(p.photo || '') ? p.photo : BASE + 'assets/photos/' + (p.photo || '');
     var on = isFav(p.id) ? ' on' : '';
     /* the discounts page badges every card with the discount it carries; the
@@ -102,13 +103,13 @@
     if (p.range) {
       return '<li class="card" data-id="' + p.id + '" data-type="' + (p.type || TYPEMAP[p.id] || '') + '" data-range="1">' + fresh +
         '<a class="tile" href="' + BASE + 'p/' + p.id + '.html">' +
-        '<span class="thumb"><img src="' + src + '" alt="' + p.name.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
+        '<span class="thumb"><img src="' + src + '" alt="' + altName.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
         '<span class="name">' + p.name + '</span><span class="price">من ' + p.price + ' جنيه</span></a>' +
         '<button class="fav' + on + '" type="button" data-fav="' + p.id + '" aria-label="ضيف للمفضلة">' + (on ? '♥' : '♡') + '</button></li>';
     }
     return '<li class="card" data-id="' + p.id + '" data-type="' + (p.type || TYPEMAP[p.id] || '') + '">' + fresh +
       '<a class="tile" href="' + BASE + 'p/' + p.id + '.html">' +
-      '<span class="thumb"><img src="' + src + '" alt="' + p.name.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
+      '<span class="thumb"><img src="' + src + '" alt="' + altName.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
       '<span class="name">' + p.name + '</span><span class="price">' + (window.dvOld ? '<s>' + dvOld(p.price) + ' جنيه</s> ' : '') + p.priceText + '</span></a>' +
       '<button class="fav' + on + '" type="button" data-fav="' + p.id + '" aria-label="ضيف للمفضلة">' + (on ? '♥' : '♡') + '</button>' +
       '<button class="addbtn" type="button" data-add="' + p.id + '" data-name="' + p.name.replace(/"/g, '&quot;') + '" data-price="' + p.price + '" data-pricetext="' + p.priceText + '" data-photo="' + src + '">أضف للسلة</button></li>';

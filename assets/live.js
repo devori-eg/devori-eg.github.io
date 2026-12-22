@@ -284,6 +284,7 @@
 
   /* alt text never repeats a count the photo contradicts (David, 2026-12-22) */
   var ALT = { n1118: 'طقم بولات امبيرو زجاج كريستال برجل' };
+  window.DV_ALT = ALT;
   function altOf(id, nm) { return ALT[id] || nm; }
 
   function cardHTML(r) {
