@@ -3737,5 +3737,13 @@ window.DVI18N_SENT = {
 "طقم توابل فيونكة ١٢ قطعة ٣٠٠ مل": "Ribbon spice jar set, 12 pieces, 300 ml",
 "استيكر توابل وأعشاب وبهارات ووتربروف": "Waterproof spice and herb label stickers",
 "رتبي ونظمي مطبخك. طقم توابل فيونكه 12 قطعة. طقم شيك جدا. أكريليك شفاف فيونكه. خامه عاليه الجوده. هدية لكل ست بيت. حجم كبير 300 مل.": "Organise your kitchen. A 12-piece ribbon spice set. A very chic set. Clear acrylic with a ribbon. High-quality material. A gift for every home cook. Large size, 300 ml.",
-"استيكر توابل وأعشاب وبهارات. استيكر ووتربروف، متعدد الأستخدامات للبقوليات والتوابل، خامة بلاستيكيه بطبقة سلوفان لمقاومة المياه. الباكيت ٧٠ استيكر.": "Spice, herb and seasoning stickers. Waterproof, for use on pulses and spices, plastic with a cellophane layer that resists water. Seventy stickers to a pack."
+"استيكر توابل وأعشاب وبهارات. استيكر ووتربروف، متعدد الأستخدامات للبقوليات والتوابل، خامة بلاستيكيه بطبقة سلوفان لمقاومة المياه. الباكيت ٧٠ استيكر.": "Spice, herb and seasoning stickers. Waterproof, for use on pulses and spices, plastic with a cellophane layer that resists water. Seventy stickers to a pack.",
+"استيكر توابل وبهارات برسومات برطمانات": "Spice and herb stickers with jar illustrations",
+"لوحتان أذكار للمطبخ صباح ومساء ووتربروف": "Two waterproof kitchen remembrance plaques, morning and evening",
+"بولة بورسلين مموجة بمقبضين بالورد والقلوب": "Scalloped porcelain bowl with two handles, flowers and hearts",
+"طقم زيت وخل وملاحة سيراميك ٣ قطع بقاعدة بامبو": "Three-piece ceramic oil, vinegar and salt set on a bamboo base",
+"استيكر توابل جديييييييد. ودّعي لخبطة البرطمانات! استيكر بهارات وتوابل ومنكهات بتصميم عملي يجمع بين التوابل، الأعشاب، والمشروبات في شيت واحد مرتب.": "Brand new spice stickers. Say goodbye to jumbled jars: seasoning and drink stickers, designed to keep spices, herbs and drinks together on one tidy sheet.",
+"متوفر الآن لوحات أذكار بتصاميم مطبخ رقيقة وألوان دافئة، بخط واضح ومريح للعين يشمل أذكار الصباح والمساء وآية الكرسي. الاشكال المتاحة من اذكار الصباح والمساء الوتربروف تحففففة.": "Kitchen remembrance plaques in delicate kitchen designs and warm colours, in clear type that is easy on the eye, covering the morning and evening remembrances and Ayat al-Kursi. The morning and evening sheets are waterproof.",
+"بولة بورسلين بتصميم رقيق ومميز بالورد والقلوب. شكل شيك وعملية تضيف لمسة جمال لمطبخك وسفرتك.": "A porcelain bowl in a delicate design with flowers and hearts. A chic, practical piece that adds a touch of beauty to your kitchen and your table.",
+"طقم زيت وخل وملاحة سيراميك بقاعدة خشب. سيراميك أبيض أنيق + سدادات خشب + قاعدة بامبو مرتبة لرخامة المطبخ أو السفرة.": "An oil, vinegar and salt set in ceramic on a wooden base. Neat white ceramic, wooden stoppers and a tidy bamboo base for the kitchen counter or the table."
 };
