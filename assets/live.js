@@ -283,7 +283,8 @@
   function rangeOf(id) { return VARIANTS[id] || null; }
 
   /* alt text never repeats a count the photo contradicts (David, 2026-12-22) */
-  var ALT = { n1118: 'طقم بولات امبيرو زجاج كريستال برجل' };
+  var ALT = { n1118: 'طقم بولات امبيرو زجاج كريستال برجل',
+              n1123: 'طقم توابل برطمانات زجاج بغطاء خشب' };
   window.DV_ALT = ALT;
   function altOf(id, nm) { return ALT[id] || nm; }
 
