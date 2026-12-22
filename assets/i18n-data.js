@@ -3732,4 +3732,6 @@ window.DVI18N_SENT = {
 "طبق تقديم كريمي بالورود والقلوب ١٨ سم": "Cream serving plate with flowers and hearts, 18 cm",
 "Acrylic Dividers Shelf Divider. لعشاق التنظيم جديد في جديد. فاصل دولاب اكريليك. يستخدم في تنظيم الدريسينج روم و الدولاب و الارفف. لتنظيف الملابس وتنظيم الشنط. تنظيم الأوراق. مقاس 20cm*30cm.": "Acrylic Dividers Shelf Divider. Something new for lovers of organisation. An acrylic wardrobe divider. It is used to organise the dressing room, the wardrobe and the shelves. For clothes and for organising bags. Organising papers. Size 20cm*30cm.",
 "البساطة والشياكة في طبق واحد. طبق تقديم ديكوره رقيق بالورود والقلوب، يضيف لمسة جمال ورقة لسفرتك. المقاس: 18 سم. اطلبيه دلوقتي واستمتعي بشياكة التفاصيل.": "Simplicity and elegance in one plate. A serving plate with a delicate decoration of flowers and hearts, adding a touch of beauty and softness to your table. Size: 18 cm. Order it now and enjoy the elegance of the details.",
+"طبق تسالي دوار هلال بنجمة": "Rotating crescent snack tray with a star insert",
+"طبق تسالي دوّار. رتّبي المكسرات واللب والتسالي في خاناته المتعددة، وقدّميها بشكل أنيق وسهل — الطبق بيلف ويدور عشان كل حاجة تبقى قريبة من الكل. اطلبيه دلوقتي!": "A rotating snack tray. Arrange the nuts, seeds and snacks in its many compartments and serve them neatly and easily; the tray turns round so everything stays within reach."
 };
