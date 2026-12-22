@@ -282,6 +282,10 @@
   window.DV_VARIANTS = VARIANTS;
   function rangeOf(id) { return VARIANTS[id] || null; }
 
+  /* alt text never repeats a count the photo contradicts (David, 2026-12-22) */
+  var ALT = { n1118: 'طقم بولات امبيرو زجاج كريستال برجل' };
+  function altOf(id, nm) { return ALT[id] || nm; }
+
   function cardHTML(r) {
     var href = (r.has_page === false)
       ? BASE + 'p.html?id=' + encodeURIComponent(r.id)
@@ -291,14 +295,14 @@
     if (rangeOf(r.id)) {
       return '<li class="card" data-id="' + r.id + '" data-range="1" data-live-new="1">'
         + (r.is_new ? '<span class="newtag">جديد</span>' : '')
-        + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(r.name) + '" loading="lazy" decoding="async"></span>'
+        + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(altOf(r.id, r.name)) + '" loading="lazy" decoding="async"></span>'
         + '<span class="name">' + esc(r.name) + '</span><span class="price">من ' + price + ' جنيه</span></a>'
         + '<button class="fav" type="button" data-fav="' + r.id + '" aria-label="ضيف للمفضلة">♡</button></li>';
     }
     var old = '<s>' + struck(price, r) + ' جنيه</s> ';
     return '<li class="card" data-id="' + r.id + '" data-live-new="1">'
       + (r.is_new ? '<span class="newtag">جديد</span>' : '')
-      + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(r.name) + '" loading="lazy" decoding="async"></span>'
+      + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(altOf(r.id, r.name)) + '" loading="lazy" decoding="async"></span>'
       + '<span class="name">' + esc(r.name) + '</span><span class="price">' + old + price + ' جنيه</span></a>'
       + '<button class="fav" type="button" data-fav="' + r.id + '" aria-label="ضيف للمفضلة">♡</button>'
       + '<button class="addbtn" type="button" data-add="' + r.id + '" data-name="' + esc(r.name) + '" data-price="' + price
@@ -374,7 +378,7 @@
     /* different number of photos: rebuild the gallery, drop the colour chips */
     var name = r.name || '';
     slider.innerHTML = want.map(function (s) {
-      return '<figure class="pslide"><img class="photo" src="' + s + '" alt="' + esc(name) + '" data-zoom></figure>';
+      return '<figure class="pslide"><img class="photo" src="' + s + '" alt="' + esc(altOf(pid, name)) + '" data-zoom></figure>';
     }).join('');
     if (dots.length) {
       var dotsWrap = dots[0].parentNode;
@@ -750,7 +754,7 @@
       var d = li.querySelector('em.d');
       if (d && tag[cid]) { d.textContent = tag[cid]; }
       var img = li.querySelector('img');
-      if (img) { img.alt = name[cid]; }
+      if (img) { img.alt = altOf(cid, name[cid]); }
     }
   }
   function catLoad() {
