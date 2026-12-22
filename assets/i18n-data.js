@@ -3747,5 +3747,7 @@ window.DVI18N_SENT = {
 "بولة بورسلين بتصميم رقيق ومميز بالورد والقلوب. شكل شيك وعملية تضيف لمسة جمال لمطبخك وسفرتك.": "A porcelain bowl in a delicate design with flowers and hearts. A chic, practical piece that adds a touch of beauty to your kitchen and your table.",
 "طقم زيت وخل وملاحة سيراميك بقاعدة خشب. سيراميك أبيض أنيق + سدادات خشب + قاعدة بامبو مرتبة لرخامة المطبخ أو السفرة.": "An oil, vinegar and salt set in ceramic on a wooden base. Neat white ceramic, wooden stoppers and a tidy bamboo base for the kitchen counter or the table.",
 "طقم بولتين بورسلين ١٩ سم ٧٠٠ مل": "Two-piece porcelain bowl set, 19 cm, 700 ml",
-"لمسة رقة وجمال لمطبخك وسفرتك. بورسلين شيك بتصميم مميز وألوان هادية، مناسب للتقديم والفرن.": "A touch of delicacy and beauty for your kitchen and your table. Chic porcelain in a distinctive design and calm colours, suitable for serving and for the oven."
+"لمسة رقة وجمال لمطبخك وسفرتك. بورسلين شيك بتصميم مميز وألوان هادية، مناسب للتقديم والفرن.": "A touch of delicacy and beauty for your kitchen and your table. Chic porcelain in a distinctive design and calm colours, suitable for serving and for the oven.",
+"هلال رمضان زجاج أزرق مضيء": "Lit blue glass Ramadan crescent",
+"هلال أزرق زجاج. رمضان كريم. احلا قطعه ديكور لأجواء رمضان المبارك. متوفر باللون الأزرق. يعمل بالبطاريات.": "A blue glass crescent. Ramadan Kareem. The prettiest decoration piece for the blessed Ramadan atmosphere. Available in blue. Battery powered."
 };
