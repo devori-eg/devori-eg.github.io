@@ -3749,5 +3749,9 @@ window.DVI18N_SENT = {
 "طقم بولتين بورسلين ١٩ سم ٧٠٠ مل": "Two-piece porcelain bowl set, 19 cm, 700 ml",
 "لمسة رقة وجمال لمطبخك وسفرتك. بورسلين شيك بتصميم مميز وألوان هادية، مناسب للتقديم والفرن.": "A touch of delicacy and beauty for your kitchen and your table. Chic porcelain in a distinctive design and calm colours, suitable for serving and for the oven.",
 "هلال رمضان زجاج أزرق مضيء": "Lit blue glass Ramadan crescent",
-"هلال أزرق زجاج. رمضان كريم. احلا قطعه ديكور لأجواء رمضان المبارك. متوفر باللون الأزرق. يعمل بالبطاريات.": "A blue glass crescent. Ramadan Kareem. The prettiest decoration piece for the blessed Ramadan atmosphere. Available in blue. Battery powered."
+"هلال أزرق زجاج. رمضان كريم. احلا قطعه ديكور لأجواء رمضان المبارك. متوفر باللون الأزرق. يعمل بالبطاريات.": "A blue glass crescent. Ramadan Kareem. The prettiest decoration piece for the blessed Ramadan atmosphere. Available in blue. Battery powered.",
+"مأذنة زجاج مضيئة": "Lit glass minaret decoration, blue and white",
+"تنورة درويش زجاج أبيض مضيئة": "Lit white glass dervish skirt decoration",
+"الجديد وصل. مأذنه زجاج بتنور. اللون الأزرق روعه والابيض كمان بالتطريز العربي. أجواء رمضان فريده من نوعها. متوفر لونين ازرق و ابيض.": "The new arrival. A glass minaret that lights up. The blue is gorgeous and so is the white with the Arabic decoration. A Ramadan atmosphere unlike any other. Available in two colours, blue and white.",
+"تنوره درويش. احلا قطعه ديكور. تحفه جدا. شكل تنوره بتلف وبتنور. متوفره باللون الأبيض.": "A dervish skirt. The prettiest decoration piece. A real beauty. A skirt shape that spins and lights up. Available in white."
 };
