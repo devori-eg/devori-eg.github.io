@@ -3793,5 +3793,7 @@ window.DVI18N_SENT = {
 "مطبقية معدن دورين، خامة عالية إلكتروستاتيك، مقاس كبير عرض ٥٥ سم وعمق ٢٠ سم وارتفاع ٣٤ سم.": "A two-tier metal dish rack in a high-grade electrostatic finish, large size, 55 cm wide, 20 cm deep and 34 cm high.",
 "طقم توابل بورسلين ٣ قطع على ستاند خشب، الخامة بورسلين والغطاء والقاعدة خشب، سعة ٧٥٠ مل.": "A three-piece porcelain spice set on a wooden stand, porcelain bodies with wooden lids and base, 750 ml each.",
 "طقم طواجن بيركس ٣ قطع": "Rectangular borosilicate oven dish set, 3 pieces",
-"طقم طواجن بيركس مستطيل ٣ قطع، زجاج حراري بغطاء بلاستيك محكم الغلق مانع للانسكاب، مع أيقونة تهوية سليكون. المقاسات ٤١٠ و٦٨٠ و١٠٤٠ مل، ويدخل الميكروويف وغسالة الأطباق والفرن حتى ٤٠٠ درجة والفريزر حتى ٢٠ تحت الصفر.": "A three-piece rectangular borosilicate set with tight clip lids, a vent and silicone seals. 410, 680 and 1040 ml, safe for microwave, dishwasher, oven to 400 C and freezer to -20 C."
+"طقم طواجن بيركس مستطيل ٣ قطع، زجاج حراري بغطاء بلاستيك محكم الغلق مانع للانسكاب، مع أيقونة تهوية سليكون. المقاسات ٤١٠ و٦٨٠ و١٠٤٠ مل، ويدخل الميكروويف وغسالة الأطباق والفرن حتى ٤٠٠ درجة والفريزر حتى ٢٠ تحت الصفر.": "A three-piece rectangular borosilicate set with tight clip lids, a vent and silicone seals. 410, 680 and 1040 ml, safe for microwave, dishwasher, oven to 400 C and freezer to -20 C.",
+"رف حائط معدني دورين": "Two-tier metal wall shelf",
+"استاند معدني دورين بحجم كبير، خامة غير قابلة للصدأ، بيركب من غير شنيور ولا مسامير بلاصق دبل فيس بيشيل ١٠ كيلو، مع ٤ هوك. المقاس: ارتفاع ٤٥ سم، عمق ١٤ سم، عرض ٣٥ سم. متوفر باللون الأسود.": "A large two-tier metal shelf in a rust-resistant finish, mounted with double-sided tape, no drill and no screws, holding up to 10 kg, with four hooks. 45 cm high, 14 cm deep, 35 cm wide, in black."
 };
