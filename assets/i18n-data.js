@@ -3753,5 +3753,13 @@ window.DVI18N_SENT = {
 "مأذنة زجاج مضيئة": "Lit glass minaret decoration, blue and white",
 "تنورة درويش زجاج أبيض مضيئة": "Lit white glass dervish skirt decoration",
 "الجديد وصل. مأذنه زجاج بتنور. اللون الأزرق روعه والابيض كمان بالتطريز العربي. أجواء رمضان فريده من نوعها. متوفر لونين ازرق و ابيض.": "The new arrival. A glass minaret that lights up. The blue is gorgeous and so is the white with the Arabic decoration. A Ramadan atmosphere unlike any other. Available in two colours, blue and white.",
-"تنوره درويش. احلا قطعه ديكور. تحفه جدا. شكل تنوره بتلف وبتنور. متوفره باللون الأبيض.": "A dervish skirt. The prettiest decoration piece. A real beauty. A skirt shape that spins and lights up. Available in white."
+"تنوره درويش. احلا قطعه ديكور. تحفه جدا. شكل تنوره بتلف وبتنور. متوفره باللون الأبيض.": "A dervish skirt. The prettiest decoration piece. A real beauty. A skirt shape that spins and lights up. Available in white.",
+"طقم زجاج زيت وخل قطعتين بغطاء سحب": "Two-piece glass oil and vinegar set with pour spouts",
+"مبشرة متعددة بعلبة أكريليك بغطاء": "Multi grater with acrylic container and lid",
+"طقم ٣ برطمانات سيراميك قهوة وسكر وشاي بأغطية خشب": "Three ceramic canisters for coffee, sugar and tea with wooden lids",
+"طقم زجاج مطبوع ٧ قطع بغطاء وردة في علبة هدية": "Seven-piece printed glass set with a rose lid in a gift box",
+"قطعتين زجاج، واحدة للزيت وواحدة للخل، بغطاء سحب محكم الغلق، ومعاهم قمع سيليكون للتعبئة.": "Two glass pieces, one for oil and one for vinegar, with tight-sealing pour spouts, and a silicone funnel for filling.",
+"مبشرة استانلس بوجهين، ناعم وخشن، ومعاها قطاعة شرائح، بتتركب على علبة أكريليك بغطاء عشان التقطيع يتجمع جواها وتتحفظ في التلاجة.": "A stainless grater with two sides, fine and coarse, plus a slicer, that fits onto an acrylic container with a lid so the cutting collects inside and keeps in the fridge.",
+"٣ برطمانات سيراميك أبيض بسطح محبب، مكتوب عليهم قهوة وسكر وشاي، بأغطية خشب ومقابض دهب على شكل رأس غزال.": "Three white ceramic canisters with a textured surface, marked coffee, sugar and tea, with wooden lids and gold deer-head handles.",
+"٧ قطع: زجاجة بغطاء على شكل وردة و٦ كوبايات زجاج مطبوع عليهم رسومات رمضان، بييجوا في علبة هدية.": "Seven pieces: a bottle with a rose-shaped lid and six glasses printed with Ramadan designs, in a gift box."
 };
