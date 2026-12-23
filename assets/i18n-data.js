@@ -3763,4 +3763,21 @@ window.DVI18N_SENT = {
 "٣ برطمانات سيراميك أبيض بسطح محبب، مكتوب عليهم قهوة وسكر وشاي، بأغطية خشب ومقابض دهب على شكل رأس غزال.": "Three white ceramic canisters with a textured surface, marked coffee, sugar and tea, with wooden lids and gold deer-head handles.",
 "٧ قطع: زجاجة بغطاء على شكل وردة و٦ كوبايات زجاج مطبوع عليهم رسومات رمضان، بييجوا في علبة هدية.": "Seven pieces: a bottle with a rose-shaped lid and six glasses printed with Ramadan designs, in a gift box.",
 "طقم ٦ مجات شاي زجاج ٢٤٠ مل CAIRO MUG": "Six-piece glass tea mug set, 240 ml, CAIRO MUG",
-"طقم مجات شاي زجاجي CAIRO MUG من Mansoura Glass (MG) بتصميمه المضلع الأنيق وقعدته الفخمة اللي بتضيف لمسة شياكة لسفرتك وضيافتك. تفاصيل الطقم: الماركة: Mansoura Glass (MG) الموديل: CAIRO MUG السعة: 240 مل (حجم مثالي للشاي، الينسون، والمشروبات الساخنة) العدد: طقم مكون من 6 قطع الخامة: زجاج عالي الجودة ونقاء فائق يتحمل الحرارة.": "A CAIRO MUG glass tea mug set from Mansoura Glass (MG), with an elegant ribbed design and a weighty base that add a touch of style to your table and your hosting. Set details: brand Mansoura Glass (MG), model CAIRO MUG, capacity 240 ml (ideal for tea, anise and hot drinks), six pieces, high-quality very clear glass that takes the heat.",};
+"طقم مجات شاي زجاجي CAIRO MUG من Mansoura Glass (MG) بتصميمه المضلع الأنيق وقعدته الفخمة اللي بتضيف لمسة شياكة لسفرتك وضيافتك. تفاصيل الطقم: الماركة: Mansoura Glass (MG) الموديل: CAIRO MUG السعة: 240 مل (حجم مثالي للشاي، الينسون، والمشروبات الساخنة) العدد: طقم مكون من 6 قطع الخامة: زجاج عالي الجودة ونقاء فائق يتحمل الحرارة.": "A CAIRO MUG glass tea mug set from Mansoura Glass (MG), with an elegant ribbed design and a weighty base that add a touch of style to your table and your hosting. Set details: brand Mansoura Glass (MG), model CAIRO MUG, capacity 240 ml (ideal for tea, anise and hot drinks), six pieces, high-quality very clear glass that takes the heat.",
+"مطبقية ألومنيوم ٦٠ سم بصفاية معالق": "Aluminium dish rack, 60 cm, with a cutlery holder",
+"فانوس زيت بتصميم تلفزيون": "Oil lantern with a television design",
+"طقم توابل بورسلين مطبوع تي كوفي شوجر ١٠٠٠ مل": "Porcelain tea, coffee and sugar canister set, 1000 ml",
+"طقم برطمانات كوفي بورسلين ٣ قطع ٦٥٠ مل": "Porcelain coffee canister set, 3 pieces, 650 ml",
+"بولة تقديم بقاعدة خشب ٢٢ سم": "Serving bowl with a wooden base, 22 cm",
+"طقم تسالي بورسلين ٢ قطعة بقاعدة خشب": "Porcelain snack set, 2 pieces, with a wooden base",
+"طقم توابل بورسلين ٣ برطمان على حامل بامبو": "Porcelain spice set, 3 jars on a bamboo stand",
+"زجاجة استانلس ٨٠٠ مل بقاعدة سيليكون": "Stainless steel bottle, 800 ml, with a silicone base",
+"مطبقية ألومنيوم للأطباق والكوبايات، معاها صفاية معالق جانبية بلاستيك وصينية بلاستيك لتصفية المياه. حجم كبير مقاس ٦٠ سم، ضد الصدأ، ومتاحة بلون سيلفر.": "An aluminium rack for plates and cups, with a side plastic cutlery holder and a plastic drip tray. Large 60 cm size, rust-resistant, in silver.",
+"فانوس زيت بتصميم التلفزيون الكلاسيكي، بإضاءة ولمعة جليتر وشخصيات رمضانية. قطعة ديكور لرمضان.": "An oil lantern shaped like a classic television, with glittery light and Ramadan figures. A decorative piece for Ramadan.",
+"طقم توابل بورسلين مطبوع عليه Tea و Coffee و Sugar، بلمسة لامعة وأغطية محكمة. سعة البرطمان حوالي ١٠٠٠ مل، يناسب ركن القهوة أو طاولات المطبخ.": "Porcelain canisters printed Tea, Coffee and Sugar, with a glossy finish and tight lids. About 1000 ml each, for the coffee corner or the kitchen counter.",
+"طقم كوفي بورسلين ٣ برطمانات بأحجام مناسبة حوالي ٦٥٠ مل، على حامل خشبي بتصميم دائري، لتنظيم ركن القهوة.": "A porcelain coffee set of three canisters, about 650 ml each, on a round wooden stand, for keeping the coffee corner tidy.",
+"بولة بتصميم عصري وقاعدة خشب طبيعي، لتقديم السلطات أو الأطباق الساخنة والباردة على المائدة. مقاس ٢٢ سم.": "A bowl with a modern shape on a natural wooden base, for serving salads or hot and cold dishes at the table. 22 cm.",
+"طقم تسالي بورسلين قطعتين بشكل مموج، بقاعدة خشب، للتقديم على السفرة.": "A two-piece porcelain snack set with a wavy shape on a wooden base, for serving at the table.",
+"طقم توابل بورسلين، ٣ برطمانات سعة حوالي ٥٠٠ مل، على حامل خشب بامبو، بغطاء محكم الغلق مزود بجوان سيليكون.": "A porcelain spice set of three jars, about 500 ml each, on a bamboo stand, with tight lids and silicone seals.",
+"ستانلس 304 بسعة ٨٠٠ مل وقاعدة سيليكون، متاحة بعدة طبوعات.": "304 stainless steel, 800 ml, with a silicone base, available in several prints."
+};
