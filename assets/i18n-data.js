@@ -3791,5 +3791,7 @@ window.DVI18N_SENT = {
 "طقم بلانشات تقطيع استانلس ٣٠٤، ٣ قطع بمقاسات ٣٤ × ٢٣ و٣٠ × ٢٠ و٢٥ × ١٥ سم، بوجه ستانلس غير قابل للصدأ.": "A 304 stainless steel chopping board set of three, 34 x 23, 30 x 20 and 25 x 15 cm, with a rust-resistant surface.",
 "طقم ٣ باسكت خوص بمقاسات مختلفة، بقوائم معدن مغطى رتان مجدول، مبطن بقماش كتان من الداخل مطبوع، ويمكن فك القماش لغسله.": "Three woven baskets in different sizes on metal frames covered in woven rattan, lined with printed linen that can be taken out for washing.",
 "مطبقية معدن دورين، خامة عالية إلكتروستاتيك، مقاس كبير عرض ٥٥ سم وعمق ٢٠ سم وارتفاع ٣٤ سم.": "A two-tier metal dish rack in a high-grade electrostatic finish, large size, 55 cm wide, 20 cm deep and 34 cm high.",
-"طقم توابل بورسلين ٣ قطع على ستاند خشب، الخامة بورسلين والغطاء والقاعدة خشب، سعة ٧٥٠ مل.": "A three-piece porcelain spice set on a wooden stand, porcelain bodies with wooden lids and base, 750 ml each."
+"طقم توابل بورسلين ٣ قطع على ستاند خشب، الخامة بورسلين والغطاء والقاعدة خشب، سعة ٧٥٠ مل.": "A three-piece porcelain spice set on a wooden stand, porcelain bodies with wooden lids and base, 750 ml each.",
+"طقم طواجن بيركس ٣ قطع": "Rectangular borosilicate oven dish set, 3 pieces",
+"طقم طواجن بيركس مستطيل ٣ قطع، زجاج حراري بغطاء بلاستيك محكم الغلق مانع للانسكاب، مع أيقونة تهوية سليكون. المقاسات ٤١٠ و٦٨٠ و١٠٤٠ مل، ويدخل الميكروويف وغسالة الأطباق والفرن حتى ٤٠٠ درجة والفريزر حتى ٢٠ تحت الصفر.": "A three-piece rectangular borosilicate set with tight clip lids, a vent and silicone seals. 410, 680 and 1040 ml, safe for microwave, dishwasher, oven to 400 C and freezer to -20 C."
 };
