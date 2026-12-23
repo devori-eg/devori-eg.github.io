@@ -3795,5 +3795,15 @@ window.DVI18N_SENT = {
 "طقم طواجن بيركس ٣ قطع": "Rectangular borosilicate oven dish set, 3 pieces",
 "طقم طواجن بيركس مستطيل ٣ قطع، زجاج حراري بغطاء بلاستيك محكم الغلق مانع للانسكاب، مع أيقونة تهوية سليكون. المقاسات ٤١٠ و٦٨٠ و١٠٤٠ مل، ويدخل الميكروويف وغسالة الأطباق والفرن حتى ٤٠٠ درجة والفريزر حتى ٢٠ تحت الصفر.": "A three-piece rectangular borosilicate set with tight clip lids, a vent and silicone seals. 410, 680 and 1040 ml, safe for microwave, dishwasher, oven to 400 C and freezer to -20 C.",
 "رف حائط معدني دورين": "Two-tier metal wall shelf",
-"استاند معدني دورين بحجم كبير، خامة غير قابلة للصدأ، بيركب من غير شنيور ولا مسامير بلاصق دبل فيس بيشيل ١٠ كيلو، مع ٤ هوك. المقاس: ارتفاع ٤٥ سم، عمق ١٤ سم، عرض ٣٥ سم. متوفر باللون الأسود.": "A large two-tier metal shelf in a rust-resistant finish, mounted with double-sided tape, no drill and no screws, holding up to 10 kg, with four hooks. 45 cm high, 14 cm deep, 35 cm wide, in black."
+"استاند معدني دورين بحجم كبير، خامة غير قابلة للصدأ، بيركب من غير شنيور ولا مسامير بلاصق دبل فيس بيشيل ١٠ كيلو، مع ٤ هوك. المقاس: ارتفاع ٤٥ سم، عمق ١٤ سم، عرض ٣٥ سم. متوفر باللون الأسود.": "A large two-tier metal shelf in a rust-resistant finish, mounted with double-sided tape, no drill and no screws, holding up to 10 kg, with four hooks. 45 cm high, 14 cm deep, 35 cm wide, in black.",
+"مصفى غسيل أرز بيدين": "Rice washing strainer with handles",
+"كوب سيراميك مموج": "Wavy ceramic utensil cup",
+"طقم بولات سيراميك برسومات فيونكة": "Ceramic bowl set with bow prints",
+"مصفاة خضروات وفواكه سليكون قابلة للتطويل": "Extendable silicone vegetable and fruit strainer",
+"كوبايات زجاج ٣٤٠ مل": "Glass tumblers, 340 ml",
+"مصفى غسيل أرز بخامة متينة، مزود بيدين جانبية وعلوية لسهولة الحمل، وينفع كمان لغسل الخضروات والبقوليات.": "A sturdy rice strainer with side and top handles for easy lifting, also useful for washing vegetables and pulses.",
+"كوب سيراميك مموج بتصميم شيك وأنيق، ينفع لحفظ أدوات المطبخ وتنظيمها، بلون هادي يليق على ديكورات المطابخ.": "A wavy ceramic cup in a calm colour for keeping kitchen tools tidy on the counter.",
+"طقم بولات سيراميك برسومات الفيونكة الروز، بتصميم رقيق وألوان هادية وخامة سيراميك، مناسب للحلويات والفواكه والسناكس والتقديم، واختيار جميل للهدايا.": "A ceramic bowl set with pink bow prints, in soft colours, for sweets, fruit, snacks and serving, and a good gift choice.",
+"مصفاة سليكون مستطيلة بحجم جامبو، بتطول وتقصر لتناسب أي حوض، وبتاخد مساحة صغيرة في التخزين، وتنفع لغسل الخضروات والفواكه.": "A jumbo rectangular silicone strainer that extends to fit any sink and folds flat for storage, for washing vegetables and fruit.",
+"كوبايات زجاج ٣٤٠ مل بقاعدة مضلعة، بتجمع بين الشياكة والجودة للتقديم على السفرة.": "Glass tumblers of 340 ml with a ribbed base, for the table."
 };
