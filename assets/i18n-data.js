@@ -3779,5 +3779,17 @@ window.DVI18N_SENT = {
 "بولة بتصميم عصري وقاعدة خشب طبيعي، لتقديم السلطات أو الأطباق الساخنة والباردة على المائدة. مقاس ٢٢ سم.": "A bowl with a modern shape on a natural wooden base, for serving salads or hot and cold dishes at the table. 22 cm.",
 "طقم تسالي بورسلين قطعتين بشكل مموج، بقاعدة خشب، للتقديم على السفرة.": "A two-piece porcelain snack set with a wavy shape on a wooden base, for serving at the table.",
 "طقم توابل بورسلين، ٣ برطمانات سعة حوالي ٥٠٠ مل، على حامل خشب بامبو، بغطاء محكم الغلق مزود بجوان سيليكون.": "A porcelain spice set of three jars, about 500 ml each, on a bamboo stand, with tight lids and silicone seals.",
-"ستانلس 304 بسعة ٨٠٠ مل وقاعدة سيليكون، متاحة بعدة طبوعات.": "304 stainless steel, 800 ml, with a silicone base, available in several prints."
+"ستانلس 304 بسعة ٨٠٠ مل وقاعدة سيليكون، متاحة بعدة طبوعات.": "304 stainless steel, 800 ml, with a silicone base, available in several prints.",
+"طقم كوفي بورسلين مضلع ٥٠٠ مل": "Porcelain coffee canister set, 500 ml",
+"طقم برطمان زجاج مضلع ٣ قطع": "Ribbed glass jar set, 3 pieces",
+"طقم بلانشات استانلس ٣ قطع": "Stainless steel chopping board set, 3 pieces",
+"طقم ٣ باسكت خوص بقوائم معدن": "Woven basket set of 3 with metal frames",
+"مطبقية معدن دورين ٥٥ × ٢٠ × ٣٤ سم": "Two-tier metal dish rack, 55 x 20 x 34 cm",
+"طقم توابل بورسلين ٣ قطع على ستاند خشب": "Porcelain spice set, 3 pieces on a wooden stand",
+"طقم كوفي بورسلين مضلع، أجود أنواع البورسلين، غطاء خشب بامبو محكم الغلق بجوان سيليكون، بقاعدة صينية من الخشب بيدين. سعة ٥٠٠ مل.": "A ribbed porcelain coffee set with tight bamboo lids and silicone seals, on a wooden tray with handles. 500 ml each.",
+"طقم برطمان مضلع زجاج كريستال، ٣ قطع، زجاج نقي، بتصميم أنيق يحفظ المنتجات الغذائية زي الكاندي والبقوليات.": "A ribbed crystal glass jar set of three pieces, clear glass, for keeping dry goods such as candy and pulses.",
+"طقم بلانشات تقطيع استانلس ٣٠٤، ٣ قطع بمقاسات ٣٤ × ٢٣ و٣٠ × ٢٠ و٢٥ × ١٥ سم، بوجه ستانلس غير قابل للصدأ.": "A 304 stainless steel chopping board set of three, 34 x 23, 30 x 20 and 25 x 15 cm, with a rust-resistant surface.",
+"طقم ٣ باسكت خوص بمقاسات مختلفة، بقوائم معدن مغطى رتان مجدول، مبطن بقماش كتان من الداخل مطبوع، ويمكن فك القماش لغسله.": "Three woven baskets in different sizes on metal frames covered in woven rattan, lined with printed linen that can be taken out for washing.",
+"مطبقية معدن دورين، خامة عالية إلكتروستاتيك، مقاس كبير عرض ٥٥ سم وعمق ٢٠ سم وارتفاع ٣٤ سم.": "A two-tier metal dish rack in a high-grade electrostatic finish, large size, 55 cm wide, 20 cm deep and 34 cm high.",
+"طقم توابل بورسلين ٣ قطع على ستاند خشب، الخامة بورسلين والغطاء والقاعدة خشب، سعة ٧٥٠ مل.": "A three-piece porcelain spice set on a wooden stand, porcelain bodies with wooden lids and base, 750 ml each."
 };
