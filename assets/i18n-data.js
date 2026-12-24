@@ -3803,5 +3803,7 @@ window.DVI18N_SENT = {
 "مج بورسلين شخصيات كارتون": "Porcelain mug, cartoon characters",
 "خامته بورسلين، ومتاح بثلاثة أشكال: ديزي وميني وهالو كيتي.": "A porcelain mug in three designs: Daisy, Minnie and Hello Kitty.",
 "طقم فنجان وبراد بورسلين ديزي ٦٥٠ مل": "Porcelain teapot and cup set, duck design, 650 ml",
-"طقم بورسلين: براد سعة ٦٥٠ مل وفنجانين، بشكل بطة.": "A porcelain set with a 650 ml teapot and two cups, duck design."
+"طقم بورسلين: براد سعة ٦٥٠ مل وفنجانين، بشكل بطة.": "A porcelain set with a 650 ml teapot and two cups, duck design.",
+"جريل جرانيت ٢٨ سم": "Granite grill pan, 28 cm",
+"جريل جرانيت مقاس ٢٨ سم، بمقبض بلاستيك.": "A 28 cm granite grill pan with a plastic handle."
 };
