@@ -3809,5 +3809,7 @@ window.DVI18N_SENT = {
 "طقم أكواب زجاج مقسم بنقشة ألماس ٦ قطع": "Diamond-cut glass cup set, six pieces",
 "زجاج مقسم بنقشة ألماس، ٦ قطع، بمقاسين: قهوة ٩٠ مل وشاي.": "Diamond-cut glass, six pieces, in two sizes: 90 ml coffee and tea.",
 "طقم شاي زجاج ٦ أكواب بمقبض": "Handled glass tea set, six glasses",
-"طقم شاي زجاج بمقبض، ٦ أكواب.": "A handled glass tea set with six glasses."
+"طقم شاي زجاج بمقبض، ٦ أكواب.": "A handled glass tea set with six glasses.",
+"طقم ٦ مجات شاي زجاج ٢٤٠ مل": "Glass tea mug set, six pieces, 240 ml",
+"طقم ٦ مجات شاي زجاج ٢٤٠ مل، بتصميم مضلع وقاعدة.": "Six 240 ml glass tea mugs with a ribbed body and a footed base."
 };
