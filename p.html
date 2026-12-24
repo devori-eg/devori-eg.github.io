@@ -32,14 +32,14 @@
 <script defer src="assets/promo.js?v=696a604a"></script>
 <div class="menuwrap" id="menu" hidden><div class="scrim" data-menuclose></div><nav class="menu" aria-label="أقسام المتجر"><div class="menuhead"><span>الأقسام</span><button class="iconbtn" type="button" data-menuclose aria-label="اقفلي">×</button></div><ul class="menulist"><li><a href="c/ramadan.html"><span>رمضان والفوانيس</span><b>51</b></a></li>
 <li><a href="c/cups.html"><span>أكواب وزجاجات</span><b>249</b></a></li>
-<li><a href="c/serve.html" class="is-on"><span>تقديم وسرفيس</span><b>216</b></a></li>
+<li><a href="c/serve.html" class="is-on"><span>تقديم وسرفيس</span><b>217</b></a></li>
 <li><a href="c/storage.html"><span>التخزين والتنظيم</span><b>235</b></a></li>
 <li><a href="c/clean.html"><span>النظافة والغسيل</span><b>78</b></a></li>
 <li><a href="c/bath.html"><span>الحمام والعناية</span><b>31</b></a></li>
 <li><a href="c/kitchen.html"><span>أدوات المطبخ</span><b>299</b></a></li>
 <li><a href="c/decor.html"><span>البيت والديكور</span><b>80</b></a></li>
-<li><a href="c/other.html"><span>متفرقات</span><b>83</b></a></li>
-<li><a href="index.html"><span>كل المنتجات</span><b>1322</b></a></li></ul><div class="menufoot"><a href="sale.html">تخفيضات</a><a href="best.html">الأكثر مبيعًا</a><a href="new.html">وصل حديثًا</a><a href="favourites.html">المفضلة</a><a href="cart.html">السلة</a><a href="shipping.html">الشحن والاسترجاع</a><a href="find.html">ساعدينا نختار لك</a><a href="index.html#faq">أسئلة شائعة</a></div></nav></div>
+<li><a href="c/other.html"><span>متفرقات</span><b>85</b></a></li>
+<li><a href="index.html"><span>كل المنتجات</span><b>1325</b></a></li></ul><div class="menufoot"><a href="sale.html">تخفيضات</a><a href="best.html">الأكثر مبيعًا</a><a href="new.html">وصل حديثًا</a><a href="favourites.html">المفضلة</a><a href="cart.html">السلة</a><a href="shipping.html">الشحن والاسترجاع</a><a href="find.html">ساعدينا نختار لك</a><a href="index.html#faq">أسئلة شائعة</a></div></nav></div>
 <main id="pmain"><p class="empty">بيتحمّل…</p></main>
 <div class="pbar">
 <b class="barprice"><s>1186 جنيه</s> 949 جنيه</b>
@@ -344,7 +344,7 @@
     if (!pid) { missing(); return; }
     var PROMO = window.DEVORI_PROMO || {};
     function fromStatic() {
-      return fetch('assets/products.json?v=794f329f').then(function (r) { return r.json(); }).then(function (j) {
+      return fetch('assets/products.json?v=2484cedd').then(function (r) { return r.json(); }).then(function (j) {
         var p = (j.products || []).filter(function (x) { return x.id === pid; })[0];
         if (!p) { missing(); return; }
         paint(p);
@@ -374,6 +374,6 @@
 })();
 </script>
 
-<script defer src="assets/i18n-ui.js?v=ac87f332"></script><script defer src="assets/i18n.js?v=97a8fd4d"></script><script defer src="assets/analytics.js?v=4f11bfa9"></script>
+<script defer src="assets/i18n-ui.js?v=ac87f332"></script><script defer src="assets/i18n.js?v=fcda10b1"></script><script defer src="assets/analytics.js?v=4f11bfa9"></script>
 </body>
 </html>

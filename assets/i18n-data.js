@@ -3868,5 +3868,11 @@ window.DVI18N_SENT = {
 "بتتحط في الأدراج أو على رف المطبخ. بتستخدم في ترتيب البيت. بمقاسين: ٥ كيلو و١٠ كيلو.": "Goes in drawers or on a kitchen shelf. Sizes: 5 kg and 10 kg.",
 "ست برطمانات أكريليك شفافة بأغطية سوداء على ستاند دوار أسود، ومعاها معالق بيضاء.": "Six clear acrylic jars with black lids and white spoons on a black rotating stand.",
 "خاتم تسبيح إلكتروني أحمر": "Red electronic prayer finger counter",
-"خاتم تسبيح إلكتروني أحمر بشاشة صغيرة بتعرض العدد، وزر كبير بتدوس عليه، وزر تصفير.": "A red electronic prayer finger counter with a small screen showing the count, a large press button and a reset button."
+"خاتم تسبيح إلكتروني أحمر بشاشة صغيرة بتعرض العدد، وزر كبير بتدوس عليه، وزر تصفير.": "A red electronic prayer finger counter with a small screen showing the count, a large press button and a reset button.",
+"عداد تسبيح إلكتروني ببوصلة مدمجة": "Electronic prayer counter with a built-in compass",
+"عداد تسبيح إلكتروني ببوصلة مدمجة، بشاشة صغيرة بتعد لحد خمس أرقام وزر تصفير، ومربوط بشرابة.": "An electronic prayer counter with a built-in compass, a small screen that counts up to five digits with a reset button, and a tassel.",
+"كفر تكييف خارجي جلد": "Outer air conditioner cover, leather look",
+"كفر تكييف خارجي جلد بيحمي التكييف من المطر والتراب طول الشتا، وبثلاث مقاسات بنفس السعر: ١.٥ و٢.٢٥ و٣ حصان.": "An outer air conditioner cover in a leather look that protects the unit from rain and dust all winter, in three sizes at one price: 1.5, 2.25 and 3 HP.",
+"طقم ٦ بولات زجاج مضلع ومحبب": "Set of six ribbed and hammered glass bowls",
+"طقم ٦ بولات زجاج، مضلع من جوه ومحبب من بره.": "A set of six glass bowls, ribbed on the inside and hammered on the outside."
 };
