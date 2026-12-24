@@ -3852,5 +3852,7 @@ window.DVI18N_SENT = {
 "طقم ٦ كوبايات شاي زجاج مضلع": "Set of six ribbed glass tea cups",
 "طقم ٦ كوبايات شاي زجاج مضلع، الستة مع بعض. زجاج شفاف مضلع بمقبض، ينفع للشاي والمشروبات الساخنة.": "A set of six ribbed glass tea cups with handles, for tea and hot drinks.",
 "طقم برطمانات توابل بورسلين ٣ قطع بحامل خشب": "Set of three porcelain storage jars on a wooden tray",
-"٣ برطمانات بورسلين أبيض بأغطية خشب على حامل خشب بمقبضين معدنيين. مكتوب على البرطمانات Coffee و Sugar و Tea، والحامل بيجمع التلاتة مع بعض على رف المطبخ.": "Three white porcelain jars with wooden lids on a wooden tray with metal handles. Coffee, Sugar and Tea are printed on the jars."
+"٣ برطمانات بورسلين أبيض بأغطية خشب على حامل خشب بمقبضين معدنيين. مكتوب على البرطمانات Coffee و Sugar و Tea، والحامل بيجمع التلاتة مع بعض على رف المطبخ.": "Three white porcelain jars with wooden lids on a wooden tray with metal handles. Coffee, Sugar and Tea are printed on the jars.",
+"جردل موب أكريليك دوار مع ٢ غيار": "Rotating acrylic mop bucket with two spare mop heads",
+"جردل أكريليك شفاف بلون أخضر، بسلة عصر استانلس جوّه، وذراع بيطلع لفوق، وسدادة تصريف في القاعدة. بييجي معاه ٢ غيار موب.": "A translucent green acrylic bucket with a stainless steel spin basket inside, a lifting handle and a drain plug at the base. Comes with two spare mop heads."
 };
