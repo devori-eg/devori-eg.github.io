@@ -3854,5 +3854,9 @@ window.DVI18N_SENT = {
 "طقم برطمانات توابل بورسلين ٣ قطع بحامل خشب": "Set of three porcelain storage jars on a wooden tray",
 "٣ برطمانات بورسلين أبيض بأغطية خشب على حامل خشب بمقبضين معدنيين. مكتوب على البرطمانات Coffee و Sugar و Tea، والحامل بيجمع التلاتة مع بعض على رف المطبخ.": "Three white porcelain jars with wooden lids on a wooden tray with metal handles. Coffee, Sugar and Tea are printed on the jars.",
 "جردل موب أكريليك دوار مع ٢ غيار": "Rotating acrylic mop bucket with two spare mop heads",
-"جردل أكريليك شفاف بلون أخضر، بسلة عصر استانلس جوّه، وذراع بيطلع لفوق، وسدادة تصريف في القاعدة. بييجي معاه ٢ غيار موب.": "A translucent green acrylic bucket with a stainless steel spin basket inside, a lifting handle and a drain plug at the base. Comes with two spare mop heads."
+"جردل أكريليك شفاف بلون أخضر، بسلة عصر استانلس جوّه، وذراع بيطلع لفوق، وسدادة تصريف في القاعدة. بييجي معاه ٢ غيار موب.": "A translucent green acrylic bucket with a stainless steel spin basket inside, a lifting handle and a drain plug at the base. Comes with two spare mop heads.",
+"طقم ٤ برطمانات توابل بورسلين بحامل خشب": "Set of four porcelain spice jars on a wooden tray",
+"٤ برطمانات بورسلين أبيض بأغطية خشب على حامل خشب بمقبضين معدنيين أسود. مكتوب على البرطمانات Spice و Salt و Pepper و Flour.": "Four white porcelain jars with wooden lids on a wooden tray with black metal handles. Spice, Salt, Pepper and Flour are printed on the jars.",
+"طقم ٦ بولات زجاج على شكل وردة": "Set of six rose-shaped glass bowls",
+"٦ بولات زجاج شفاف على شكل وردة، منهم المضلع ومنهم المحبب. الصينية والورد اللي في الصورة مش جزء من الطقم.": "Six clear glass bowls shaped like a rose, some ribbed and some textured. The tray and the flowers in the picture are not part of the set."
 };
