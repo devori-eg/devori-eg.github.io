@@ -3880,5 +3880,7 @@ window.DVI18N_SENT = {
 "استيكر بوتجاز": "Cooker sticker",
 "استيكر بوتجاز بمقاس ٦٠ × ٩٠ سم، شكل جلد ومقاوم للمية والمنظفات، برسمة هلال وفوانيس وكلمة رمضان كريم.": "A cooker sticker 60 by 90 cm, leather-look and resistant to water and detergent, printed with a crescent, lanterns and the words Ramadan Kareem.",
 "دورق زجاج ١٢٥٠ مل": "Glass jug 1250 ml",
-"دورق زجاج بغطا أحمر بمصفاة، ١٢٥٠ مل.": "A glass jug with a red lid and an infuser, 1250 ml."
+"دورق زجاج بغطا أحمر بمصفاة، ١٢٥٠ مل.": "A glass jug with a red lid and an infuser, 1250 ml.",
+"طقم ٣ برطمانات أكريليك مضلع على ستاند بشكل خشب": "Set of three ribbed acrylic jars on a wood-look stand",
+"طقم ٣ برطمانات أكريليك مضلع بأغطية ومسكة غزال ذهبي، على ستاند بشكل خشب.": "A set of three ribbed acrylic jars with lids and gold deer knobs, on a wood-look stand."
 };
