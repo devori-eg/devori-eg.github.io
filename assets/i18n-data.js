@@ -3858,5 +3858,9 @@ window.DVI18N_SENT = {
 "طقم ٤ برطمانات توابل بورسلين بحامل خشب": "Set of four porcelain spice jars on a wooden tray",
 "٤ برطمانات بورسلين أبيض بأغطية خشب على حامل خشب بمقبضين معدنيين أسود. مكتوب على البرطمانات Spice و Salt و Pepper و Flour.": "Four white porcelain jars with wooden lids on a wooden tray with black metal handles. Spice, Salt, Pepper and Flour are printed on the jars.",
 "طقم ٦ بولات زجاج على شكل وردة": "Set of six rose-shaped glass bowls",
-"٦ بولات زجاج شفاف على شكل وردة، منهم المضلع ومنهم المحبب. الصينية والورد اللي في الصورة مش جزء من الطقم.": "Six clear glass bowls shaped like a rose, some ribbed and some textured. The tray and the flowers in the picture are not part of the set."
+"٦ بولات زجاج شفاف على شكل وردة، منهم المضلع ومنهم المحبب. الصينية والورد اللي في الصورة مش جزء من الطقم.": "Six clear glass bowls shaped like a rose, some ribbed and some textured. The tray and the flowers in the picture are not part of the set.",
+"كوب شاي زجاج محبب ٣٠٠ مل": "Stone-embossed glass tea cup, 300 ml",
+"كوب زجاج ٣٠٠ مل بملمس محبب بارز على الجسم كله وحواف سميكة. السعر لكوب واحد بس، والطقم بييجي ٦ قطع.": "A 300 ml glass cup with a raised stone texture over the whole body and a thick rim. The price is for one cup; the set comes as six.",
+"استيكر تلاجة فينيل 7D": "7D vinyl fridge sticker",
+"ورقة استيكر فينيل 7D مطبوعة برسمة مطبخ كاملة: تلاجة مليانة ورد، وشخصية بلبس وردي، وستاند جاتوه، ومكتوب عليها Happy Anniversary.": "A printed 7D vinyl sticker sheet with a whole kitchen scene: a fridge covered in roses, a figure in a pink dress, a cake stand and Happy Anniversary written on it."
 };
