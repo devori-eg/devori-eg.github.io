@@ -3850,5 +3850,7 @@ window.DVI18N_SENT = {
 "طقم ٦ مجات زجاج عسلي بمقبض": "Set of six honey-coloured glass mugs with handles",
 "طقم ٦ مجات زجاج بلون عسلي بمقبض، الستة مع بعض. زجاج شفاف بمقبض مريح، ينفع للشاي والقهوة والمشروبات الساقعة.": "A set of six honey-coloured glass mugs with handles. Clear glass, for tea, coffee and cold drinks.",
 "طقم ٦ كوبايات شاي زجاج مضلع": "Set of six ribbed glass tea cups",
-"طقم ٦ كوبايات شاي زجاج مضلع، الستة مع بعض. زجاج شفاف مضلع بمقبض، ينفع للشاي والمشروبات الساخنة.": "A set of six ribbed glass tea cups with handles, for tea and hot drinks."
+"طقم ٦ كوبايات شاي زجاج مضلع، الستة مع بعض. زجاج شفاف مضلع بمقبض، ينفع للشاي والمشروبات الساخنة.": "A set of six ribbed glass tea cups with handles, for tea and hot drinks.",
+"طقم برطمانات توابل بورسلين ٣ قطع بحامل خشب": "Set of three porcelain storage jars on a wooden tray",
+"٣ برطمانات بورسلين أبيض بأغطية خشب على حامل خشب بمقبضين معدنيين. مكتوب على البرطمانات Coffee و Sugar و Tea، والحامل بيجمع التلاتة مع بعض على رف المطبخ.": "Three white porcelain jars with wooden lids on a wooden tray with metal handles. Coffee, Sugar and Tea are printed on the jars."
 };
