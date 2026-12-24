@@ -3874,5 +3874,7 @@ window.DVI18N_SENT = {
 "كفر تكييف خارجي جلد": "Outer air conditioner cover, leather look",
 "كفر تكييف خارجي جلد بيحمي التكييف من المطر والتراب طول الشتا، وبثلاث مقاسات بنفس السعر: ١.٥ و٢.٢٥ و٣ حصان.": "An outer air conditioner cover in a leather look that protects the unit from rain and dust all winter, in three sizes at one price: 1.5, 2.25 and 3 HP.",
 "طقم ٦ بولات زجاج مضلع ومحبب": "Set of six ribbed and hammered glass bowls",
-"طقم ٦ بولات زجاج، مضلع من جوه ومحبب من بره.": "A set of six glass bowls, ribbed on the inside and hammered on the outside."
+"طقم ٦ بولات زجاج، مضلع من جوه ومحبب من بره.": "A set of six glass bowls, ribbed on the inside and hammered on the outside.",
+"كفر عداد غاز جلد": "Leather gas meter cover",
+"كفر عداد غاز جلد بحواف سودا، بفتحة شفافة فوق تشوف منها قراية العداد.": "A leather cover for the gas meter with black trim and a clear window at the top to read the meter through."
 };
