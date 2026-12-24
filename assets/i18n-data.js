@@ -3848,5 +3848,7 @@ window.DVI18N_SENT = {
 "طقم برطمانات توابل زجاج غامق ٣ قطع بحامل خشب": "Set of three dark glass spice jars on a wooden holder",
 "طقم برطمانات توابل ٣ قطع، زجاج غامق بأغطية محكمة، على حامل خشب بيجمع التلاتة مع بعض. مناسب للتوابل والبهارات على رف المطبخ أو على الترابيزة.": "A set of three dark glass spice jars with tight lids, in a wooden holder. For spices on a kitchen shelf or on the table.",
 "طقم ٦ مجات زجاج عسلي بمقبض": "Set of six honey-coloured glass mugs with handles",
-"طقم ٦ مجات زجاج بلون عسلي بمقبض، الستة مع بعض. زجاج شفاف بمقبض مريح، ينفع للشاي والقهوة والمشروبات الساقعة.": "A set of six honey-coloured glass mugs with handles. Clear glass, for tea, coffee and cold drinks."
+"طقم ٦ مجات زجاج بلون عسلي بمقبض، الستة مع بعض. زجاج شفاف بمقبض مريح، ينفع للشاي والقهوة والمشروبات الساقعة.": "A set of six honey-coloured glass mugs with handles. Clear glass, for tea, coffee and cold drinks.",
+"طقم ٦ كوبايات شاي زجاج مضلع": "Set of six ribbed glass tea cups",
+"طقم ٦ كوبايات شاي زجاج مضلع، الستة مع بعض. زجاج شفاف مضلع بمقبض، ينفع للشاي والمشروبات الساخنة.": "A set of six ribbed glass tea cups with handles, for tea and hot drinks."
 };
