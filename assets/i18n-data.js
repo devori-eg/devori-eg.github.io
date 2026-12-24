@@ -3797,5 +3797,7 @@ window.DVI18N_SENT = {
 "كوب سيراميك مموج بتصميم شيك وأنيق، ينفع لحفظ أدوات المطبخ وتنظيمها، بلون هادي يليق على ديكورات المطابخ.": "A wavy ceramic cup in a calm colour for keeping kitchen tools tidy on the counter.",
 "طقم بولات سيراميك برسومات الفيونكة الروز، بتصميم رقيق وألوان هادية وخامة سيراميك، مناسب للحلويات والفواكه والسناكس والتقديم، واختيار جميل للهدايا.": "A ceramic bowl set with pink bow prints, in soft colours, for sweets, fruit, snacks and serving, and a good gift choice.",
 "مصفاة سليكون مستطيلة بحجم جامبو، بتطول وتقصر لتناسب أي حوض، وبتاخد مساحة صغيرة في التخزين، وتنفع لغسل الخضروات والفواكه.": "A jumbo rectangular silicone strainer that extends to fit any sink and folds flat for storage, for washing vegetables and fruit.",
-"كوبايات زجاج ٣٤٠ مل بقاعدة مضلعة، بتجمع بين الشياكة والجودة للتقديم على السفرة.": "Glass tumblers of 340 ml with a ribbed base, for the table."
+"كوبايات زجاج ٣٤٠ مل بقاعدة مضلعة، بتجمع بين الشياكة والجودة للتقديم على السفرة.": "Glass tumblers of 340 ml with a ribbed base, for the table.",
+"مج حراري ٤٥٠ مل": "Thermal mug, 450 ml",
+"مج حراري ستانلس يحفظ السخن والبارد لفترات طويلة، متاح بحلقة للحمل بسهولة، بفتحتين: فتحة شاليموه وفتحة عادية، وخام ستانلس ٣٠٤، وحجم ٤٥٠ مل.": "A stainless thermal mug that keeps hot and cold for long stretches, with a carry loop, a straw opening and a plain opening, 304 stainless steel, 450 ml."
 };
