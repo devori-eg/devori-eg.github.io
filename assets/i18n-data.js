@@ -3844,5 +3844,9 @@ window.DVI18N_SENT = {
 "طقم ٦ مجات شاي زجاج مربعة بقاعدة سميكة ويد ماسكة. المج واسع وبيشيل الشاي والمشروبات الساخنة. الطقم ٦ قطع.": "Six square glass tea mugs with a thick base and a loop handle. The mug is wide and holds tea and other hot drinks. Set of six.",
 "طقم ٣ مجات شاي زجاج سادة، المج أسطواني بقاعدة مدورة ويد ماسكة. الطقم ٣ قطع.": "Three plain glass tea mugs, cylindrical with a rounded base and a loop handle. Set of three.",
 "راديو جرامافون جسم خشبي": "Wood-grain gramophone-style radio",
-"راديو بتصميم جرامافون، جسمه بقشرة خشب والبوق بلون نحاسي، وفيه قرص بيلف. على الوش شبكة السماعة ومقياس الموجات، ومقبضين للصوت والتوليف.": "A gramophone-style radio with a wood-grain body and a copper-coloured horn, with a record disc that turns. The front carries the speaker grille, the band scale and two knobs for volume and tuning."
+"راديو بتصميم جرامافون، جسمه بقشرة خشب والبوق بلون نحاسي، وفيه قرص بيلف. على الوش شبكة السماعة ومقياس الموجات، ومقبضين للصوت والتوليف.": "A gramophone-style radio with a wood-grain body and a copper-coloured horn, with a record disc that turns. The front carries the speaker grille, the band scale and two knobs for volume and tuning.",
+"طقم برطمانات توابل زجاج غامق ٣ قطع بحامل خشب": "Set of three dark glass spice jars on a wooden holder",
+"طقم برطمانات توابل ٣ قطع، زجاج غامق بأغطية محكمة، على حامل خشب بيجمع التلاتة مع بعض. مناسب للتوابل والبهارات على رف المطبخ أو على الترابيزة.": "A set of three dark glass spice jars with tight lids, in a wooden holder. For spices on a kitchen shelf or on the table.",
+"طقم ٦ مجات زجاج عسلي بمقبض": "Set of six honey-coloured glass mugs with handles",
+"طقم ٦ مجات زجاج بلون عسلي بمقبض، الستة مع بعض. زجاج شفاف بمقبض مريح، ينفع للشاي والقهوة والمشروبات الساقعة.": "A set of six honey-coloured glass mugs with handles. Clear glass, for tea, coffee and cold drinks."
 };
