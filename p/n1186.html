@@ -244,4 +244,134 @@
 </script>
 <script defer src="../assets/i18n-ui.js?v=ac87f332"></script>
 <script defer src="../assets/i18n.js?v=a4646cd9"></script>
-<script defer src="../assets/analytics.js?v=7ba59e59"></script>
+<script defer src="../assets/analytics.js?v=7ba59e59"></script><script>
+(function () {
+  var KEY = 'devori_cart_v1';
+  function read() { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } }
+  function save(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} paint(); }
+  function count() { return read().reduce(function (s, i) { return s + (i.qty || 0); }, 0); }
+  function paint() {
+    var n = count();
+    var b = document.getElementById('cartn');
+    if (b) { b.textContent = n; b.hidden = n === 0; }
+    var b2 = document.getElementById('cartn2');
+    if (b2) { b2.textContent = n; b2.hidden = n === 0; }
+  }
+  function lineKey(it) { return it.id + (it.colour ? '|' + it.colour : ''); }
+  window.DC = {
+    read: read, save: save, count: count, paint: paint, key: lineKey,
+    add: function (it) {
+      if (!it.k) { it.k = lineKey(it); }
+      var v = read(), found = null;
+      for (var i = 0; i < v.length; i++) { if ((v[i].k || v[i].id) === it.k) { found = v[i]; break; } }
+      if (found) { found.qty += (it.qty || 1); }
+      else { it.qty = it.qty || 1; v.push(it); }
+      save(v);
+    },
+    setQty: function (k, q) {
+      var v = read();
+      v.forEach(function (x) { if ((x.k || x.id) === k) { x.qty = q; } });
+      save(v.filter(function (x) { return x.qty > 0; }));
+    },
+    remove: function (k) { save(read().filter(function (x) { return (x.k || x.id) !== k; })); }
+  };
+  function itemFrom(btn) {
+    var qty = 1;
+    var src = btn.getAttribute('data-qtyfrom');
+    if (src) {
+      var el = document.getElementById(src);
+      var v = el ? parseInt(el.textContent, 10) : 1;
+      if (v > 0) { qty = v; }
+    }
+    var item = {
+      id: btn.getAttribute('data-add'),
+      name: btn.getAttribute('data-name'),
+      price: parseInt(btn.getAttribute('data-price'), 10) || 0,
+      priceText: btn.getAttribute('data-pricetext') || '',
+      photo: btn.getAttribute('data-photo') || '',
+      qty: qty
+    };
+    var chip = document.querySelector('.colourpick:not(.sizepick) .cchip.is-on');
+    var pagePid = document.body.getAttribute('data-pid') || '';
+    if (chip && pagePid && item.id === pagePid) { item.colour = chip.getAttribute('data-colour'); }
+    var sz = document.querySelector('.sizepick .cchip.is-on');
+    if (sz && pagePid && item.id === pagePid) { item.size = sz.getAttribute('data-size'); }
+    item.k = item.id + (item.size ? '|' + item.size : (item.colour ? '|' + item.colour : ''));
+    return item;
+  }
+
+  var PAGE_NAME = document.body.getAttribute('data-pname') || document.querySelector('h1').textContent.trim();
+  window.DVApplySize = applySize;
+  function applySize(ch) {
+    var size = ch.getAttribute('data-size') || '';
+    var price = parseInt(ch.getAttribute('data-price'), 10) || 0;
+    var strike = parseInt(ch.getAttribute('data-strike'), 10) || 0;
+    var money = price + ' جنيه';
+    var html = strike > price ? '<s>' + strike + ' جنيه</s> ' + money : money;
+    var pp = document.querySelector('p.price');
+    if (pp) { pp.innerHTML = html; }
+    var bp = document.querySelector('.pbar .barprice');
+    if (bp) { bp.innerHTML = html; }
+    var btns = document.querySelectorAll('.pbar [data-add], .pbar [data-buy]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute('data-name', PAGE_NAME + ' ' + size);
+      btns[i].setAttribute('data-price', price);
+      btns[i].setAttribute('data-pricetext', money);
+      btns[i].setAttribute('data-size', size);
+    }
+  }
+  (function () {
+    var m = /[?&]size=([^&]+)/.exec(location.search);
+    if (!m) { return; }
+    var key = decodeURIComponent(m[1]);
+    var chips = document.querySelectorAll('.sizepick .cchip');
+    for (var i = 0; i < chips.length; i++) {
+      if (chips[i].getAttribute('data-size') === key) {
+        for (var j = 0; j < chips.length; j++) { chips[j].classList.remove('is-on'); }
+        chips[i].classList.add('is-on');
+        applySize(chips[i]);
+        return;
+      }
+    }
+  })();
+  document.addEventListener('click', function (ev) {
+    var ch = ev.target.closest ? ev.target.closest('.cchip') : null;
+    if (ch) {
+      ev.preventDefault();
+      var sibs = ch.parentNode.querySelectorAll('.cchip');
+      for (var j = 0; j < sibs.length; j++) { sibs[j].classList.remove('is-on'); }
+      ch.classList.add('is-on');
+      if (ch.hasAttribute('data-size')) { applySize(ch); }
+      return;
+    }
+    var st = ev.target.closest ? ev.target.closest('[data-step]') : null;
+    if (st) {
+      ev.preventDefault();
+      var box = st.parentNode;
+      var out = box.querySelector('span');
+      var n = (parseInt(out.textContent, 10) || 1) + (parseInt(st.getAttribute('data-step'), 10) || 0);
+      if (n < 1) { n = 1; }
+      if (n > 99) { n = 99; }
+      out.textContent = n;
+      return;
+    }
+    var btn = ev.target.closest ? ev.target.closest('[data-add]') : null;
+    if (!btn) { return; }
+    ev.preventDefault();
+    var item = itemFrom(btn);
+    window.DC.add(item);
+    if (btn.getAttribute('data-buy')) {
+      try { document.dispatchEvent(new CustomEvent('devori:added', { detail: item })); } catch (e) {}
+      location.href = btn.getAttribute('data-goto') || 'order.html';
+      return;
+    }
+    try { document.dispatchEvent(new CustomEvent('devori:added', { detail: item })); } catch (e) {}
+    var label = btn.getAttribute('data-label') || btn.textContent;
+    btn.textContent = 'اتضاف للسلة';
+    setTimeout(function () { btn.textContent = label; }, 1300);
+  });
+  document.addEventListener('DOMContentLoaded', paint);
+  paint();
+})();
+</script>
+
