@@ -79,12 +79,29 @@
       } catch (e) { return null; }
     }
 
-    var t0 = Date.now();
+    var t0 = Date.now();      /* start of the current visible stretch */
+    var acc = 0;              /* seconds already counted while the tab was in front */
     var lastBeat = 0;
     var gone = false;
-    function onPage() { return Math.max(1, Math.round((Date.now() - t0) / 1000)); }
+    var hidden = false;
+    var CAP = 1800;           /* 30 minutes: a tab left open does not become time on the page */
 
-    /* seconds spent on this page, so a session's time is the sum over its pages */
+    /* seconds this page has been in front, capped */
+    function onPage() {
+      var s = acc + (hidden ? 0 : (Date.now() - t0) / 1000);
+      return Math.min(CAP, Math.max(1, Math.round(s)));
+    }
+    /* stop the clock when the tab goes behind, so background hours are never counted */
+    function freeze() {
+      if (hidden) { return; }
+      acc += (Date.now() - t0) / 1000;
+      hidden = true;
+    }
+    function resume() {
+      if (!hidden) { return; }
+      hidden = false;
+      t0 = Date.now();
+    }
     function beat() {
       var d = onPage();
       if (d - lastBeat < 3) { return; }
@@ -92,15 +109,16 @@
       send('beat', d);
     }
     function leaving() {
+      beat();
       if (gone) { return; }
       gone = true;
-      beat();
+      freeze();
     }
     function start() {
       send('view', null);
       setTimeout(function () { if (!gone) { beat(); } }, 30000);
       document.addEventListener('visibilitychange', function () {
-        if (document.hidden) { leaving(); } else { gone = false; }
+        if (document.hidden) { leaving(); } else { gone = false; resume(); }
       });
       window.addEventListener('pagehide', leaving);
       window.addEventListener('beforeunload', leaving);
