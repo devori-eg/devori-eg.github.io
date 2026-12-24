@@ -3825,5 +3825,11 @@ window.DVI18N_SENT = {
 "مج شوربة بورسلين ٤٠٠ مل": "Porcelain soup mug, 400 ml",
 "مج شوربة بورسلين ٤٠٠ مل بتصميم مضلع، ينفع للشوربة والمشروبات السخنة.": "A ribbed porcelain soup mug, 400 ml, for soup and hot drinks.",
 "برطمان توابل زجاج بغطاء خشب ٢٥٠ مل": "Glass spice jar with wooden lid, 250 ml",
-"برطمان توابل زجاج بغطاء خشب، سعة ٢٥٠ مل، بيتحسب فرداني.": "A 250 ml glass spice jar with a wooden lid, sold singly."
+"برطمان توابل زجاج بغطاء خشب، سعة ٢٥٠ مل، بيتحسب فرداني.": "A 250 ml glass spice jar with a wooden lid, sold singly.",
+"طقم كاسات كريستال ٦ قطع": "Crystal glasses, six pieces",
+"طقم كاسات كريستال ٦ قطع، الصورة فيها كاسين من الستة.": "A six-piece crystal glass set; the photo shows two of the six.",
+"ستارة إضاءة هلال ونجوم": "Crescent and star light curtain",
+"ستارة إضاءة هلال ونجوم، بتشتغل بالكهرباء بفيشتين، وفيها وحدة تحكم تخلي الإضاءة ثابتة أو متحركة بطيئة أو سريعة. مكونة من ٢ هلال كبير و٣ نجوم كبيرة و٥ نجوم صغيرة.": "A crescent and star light curtain that runs on electricity with two plugs and a controller for still or moving light; two large crescents, three large stars and five small ones.",
+"طقم رف ديكور طاير ٣ قطع": "Floating decor shelf set, three pieces",
+"طقم رفوف ديكور طايرة ٣ قطع من خشب MDF بمقاسات ٦٠ و٥٠ و٤٠ سم وعرض ١٥ سم، ومعاه مسامير التركيب. الصورة فيها اللون الأسود، ومتوفر كمان بالأبيض والخشبي.": "A three-piece floating shelf set in MDF, 60, 50 and 40 cm wide and 15 cm deep, with the fixing screws; shown in black, also in white and wood."
 };
