@@ -3056,7 +3056,6 @@ window.DVI18N_SENT = {
 "شبك أسود على شكل بولة، بمقبض مقوّس بلون فاتح.": "A black mesh bowl shape, with a curved light-coloured handle.",
 "بيستخدم في التقديم اليومي. بيتحط فيه الأكل على السفرة.": "Used for everyday serving. Food is placed in it at the table.",
 "طقم قطعتين سيراميك بشكل وش مبتسم، على استاند خشب.": "A two-piece ceramic set shaped like a smiling face, on a wooden stand.",
-"ستاند توابل دوّار بـ٦ برطمانات أكريليك ٢٠٠ مل.": "A rotating spice stand with 6 acrylic jars, 200 ml.",
 "٥ لتر و٦ كوب.": "5 L and 6 cups.",
 "١.٥ لتر و٦ كوب.": "1.5 L and 6 cups.",
 "بتتحفظ فيها المية طول اليوم. بتتشال في الشنطة أو الجيم.": "Water is kept in it all day. Carried in the bag or to the gym.",
@@ -3866,5 +3865,6 @@ window.DVI18N_SENT = {
 "غطا بلاستيك شفاف ٢٥ سم بيتحط على الطبق جوه الميكروويف.": "A clear plastic 25 cm cover that goes over the plate inside the microwave.",
 "غطا غسالة 3D لفوق أوتوماتيك": "3D washer cover for top-load machines",
 "غطا غسالة 3D بيتحط على الغسالة الفوق أوتوماتيك، مطبوع عليه هلال وفوانيس وكلمة رمضان كريم.": "A 3D washer cover for a top-load machine, printed with a crescent, lanterns and the words Ramadan Kareem.",
-"بتتحط في الأدراج أو على رف المطبخ. بتستخدم في ترتيب البيت. بمقاسين: ٥ كيلو و١٠ كيلو.": "Goes in drawers or on a kitchen shelf. Sizes: 5 kg and 10 kg."
+"بتتحط في الأدراج أو على رف المطبخ. بتستخدم في ترتيب البيت. بمقاسين: ٥ كيلو و١٠ كيلو.": "Goes in drawers or on a kitchen shelf. Sizes: 5 kg and 10 kg.",
+"ست برطمانات أكريليك شفافة بأغطية سوداء على ستاند دوار أسود، ومعاها معالق بيضاء.": "Six clear acrylic jars with black lids and white spoons on a black rotating stand."
 };
