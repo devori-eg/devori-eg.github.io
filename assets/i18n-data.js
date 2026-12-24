@@ -3807,5 +3807,7 @@ window.DVI18N_SENT = {
 "جريل جرانيت ٢٨ سم": "Granite grill pan, 28 cm",
 "جريل جرانيت مقاس ٢٨ سم، بمقبض بلاستيك.": "A 28 cm granite grill pan with a plastic handle.",
 "طقم أكواب زجاج مقسم بنقشة ألماس ٦ قطع": "Diamond-cut glass cup set, six pieces",
-"زجاج مقسم بنقشة ألماس، ٦ قطع، بمقاسين: قهوة ٩٠ مل وشاي.": "Diamond-cut glass, six pieces, in two sizes: 90 ml coffee and tea."
+"زجاج مقسم بنقشة ألماس، ٦ قطع، بمقاسين: قهوة ٩٠ مل وشاي.": "Diamond-cut glass, six pieces, in two sizes: 90 ml coffee and tea.",
+"طقم شاي زجاج ٦ أكواب بمقبض": "Handled glass tea set, six glasses",
+"طقم شاي زجاج بمقبض، ٦ أكواب.": "A handled glass tea set with six glasses."
 };
