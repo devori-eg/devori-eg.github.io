@@ -383,7 +383,6 @@ window.DVI18N_NAMES = {
 "ترمس ستانلس رياضي بحبل": "Sports stainless flask with strap",
 "صواني كلبس لقالب الكيك ٣ في ١": "3-in-1 cake tin clip trays",
 "مج دبل جلاس": "Double-glass mug",
-"علبة تخزين 6 لتر": "Storage box, 6 L",
 "طقم أدوات مطبخ ٥ قطع": "Kitchen utensil set, 5 pieces",
 "مروحة وتربروف برسومات كرتونية": "Waterproof fan with cartoon designs",
 "منظم إكسسوارات قطيفة وأكريليك": "Velvet and acrylic accessory organiser",
