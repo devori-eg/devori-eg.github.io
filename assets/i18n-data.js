@@ -3876,5 +3876,7 @@ window.DVI18N_SENT = {
 "طقم ٦ بولات زجاج مضلع ومحبب": "Set of six ribbed and hammered glass bowls",
 "طقم ٦ بولات زجاج، مضلع من جوه ومحبب من بره.": "A set of six glass bowls, ribbed on the inside and hammered on the outside.",
 "كفر عداد غاز جلد": "Leather gas meter cover",
-"كفر عداد غاز جلد بحواف سودا، بفتحة شفافة فوق تشوف منها قراية العداد.": "A leather cover for the gas meter with black trim and a clear window at the top to read the meter through."
+"كفر عداد غاز جلد بحواف سودا، بفتحة شفافة فوق تشوف منها قراية العداد.": "A leather cover for the gas meter with black trim and a clear window at the top to read the meter through.",
+"استيكر بوتجاز": "Cooker sticker",
+"استيكر بوتجاز بمقاس ٦٠ × ٩٠ سم، شكل جلد ومقاوم للمية والمنظفات، برسمة هلال وفوانيس وكلمة رمضان كريم.": "A cooker sticker 60 by 90 cm, leather-look and resistant to water and detergent, printed with a crescent, lanterns and the words Ramadan Kareem."
 };
