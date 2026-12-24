@@ -3837,5 +3837,11 @@ window.DVI18N_SENT = {
 "طقم برطمانات زجاج ٣ قطع أغطية فلامنجو على حامل": "Glass jar set, three pieces, flamingo lids on a stand",
 "طقم برطمانات زجاج ٣ قطع بأغطية وردية ورسومات فلامنجو على حامل معدني وردي، لتخزين التوابل أو البقوليات أو المكونات الجافة.": "Three glass jars with pink lids and flamingo prints on a pink metal stand, for spices, pulses or dry goods.",
 "شرشوبة أرضيات ٥ ستار بيد بامبو ١.٥ متر": "Five-star floor duster, bamboo handle, 1.5 m",
-"شرشوبة أرضيات ٥ ستار بكثافة عالية ويد خشب بامبو طولها ١.٥ متر، لتنظيف الأرضيات والأسقف والأسطح، وبتتفك لتلميع الأثاث وتنظيف الغبار.": "A high-density five-star floor duster with a bamboo handle, 1.5 m long, for floors, ceilings and surfaces; it unscrews for polishing furniture and dusting."
+"شرشوبة أرضيات ٥ ستار بكثافة عالية ويد خشب بامبو طولها ١.٥ متر، لتنظيف الأرضيات والأسقف والأسطح، وبتتفك لتلميع الأثاث وتنظيف الغبار.": "A high-density five-star floor duster with a bamboo handle, 1.5 m long, for floors, ceilings and surfaces; it unscrews for polishing furniture and dusting.",
+"طقم شاي سكر": "Six-piece beaded glass tea set",
+"طقم شاي فيينا": "Six-piece square glass tea mug set",
+"طقم مج شاي زجاج ٣ قطع": "Three-piece plain glass tea mug set",
+"طقم ٦ كبايات شاي زجاج، كل كوباية بحلية مخرزة حوالين الجسم وقاعدة سميكة. الكوباية واسعة وبتشيل الشاي والمشروبات الساخنة. الطقم ٦ قطع.": "Six glass tea glasses, each with a beaded band around the body and a thick base. The glass is wide and holds tea and other hot drinks. Set of six.",
+"طقم ٦ مجات شاي زجاج مربعة بقاعدة سميكة ويد ماسكة. المج واسع وبيشيل الشاي والمشروبات الساخنة. الطقم ٦ قطع.": "Six square glass tea mugs with a thick base and a loop handle. The mug is wide and holds tea and other hot drinks. Set of six.",
+"طقم ٣ مجات شاي زجاج سادة، المج أسطواني بقاعدة مدورة ويد ماسكة. الطقم ٣ قطع.": "Three plain glass tea mugs, cylindrical with a rounded base and a loop handle. Set of three."
 };
