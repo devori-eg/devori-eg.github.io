@@ -3835,5 +3835,7 @@ window.DVI18N_SENT = {
 "طقم أكواب زجاج ملونة ٦ قطع ٣٢٠ مل": "Coloured glass tumblers, six pieces, 320 ml",
 "طقم أكواب زجاج ملونة ٦ قطع، ٣٢٠ مل، بنقش نباتي محفور وقواعد بألوان مختلفة، من ماركة باشابتشي Pasabahce سلسلة Azur.": "Six coloured glass tumblers, 320 ml, with an etched plant pattern and coloured bases, Pasabahce Azur.",
 "طقم برطمانات زجاج ٣ قطع أغطية فلامنجو على حامل": "Glass jar set, three pieces, flamingo lids on a stand",
-"طقم برطمانات زجاج ٣ قطع بأغطية وردية ورسومات فلامنجو على حامل معدني وردي، لتخزين التوابل أو البقوليات أو المكونات الجافة.": "Three glass jars with pink lids and flamingo prints on a pink metal stand, for spices, pulses or dry goods."
+"طقم برطمانات زجاج ٣ قطع بأغطية وردية ورسومات فلامنجو على حامل معدني وردي، لتخزين التوابل أو البقوليات أو المكونات الجافة.": "Three glass jars with pink lids and flamingo prints on a pink metal stand, for spices, pulses or dry goods.",
+"شرشوبة أرضيات ٥ ستار بيد بامبو ١.٥ متر": "Five-star floor duster, bamboo handle, 1.5 m",
+"شرشوبة أرضيات ٥ ستار بكثافة عالية ويد خشب بامبو طولها ١.٥ متر، لتنظيف الأرضيات والأسقف والأسطح، وبتتفك لتلميع الأثاث وتنظيف الغبار.": "A high-density five-star floor duster with a bamboo handle, 1.5 m long, for floors, ceilings and surfaces; it unscrews for polishing furniture and dusting."
 };
