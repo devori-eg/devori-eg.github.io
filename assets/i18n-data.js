@@ -3884,5 +3884,7 @@ window.DVI18N_SENT = {
 "طقم ٣ برطمانات أكريليك مضلع على ستاند بشكل خشب": "Set of three ribbed acrylic jars on a wood-look stand",
 "طقم ٣ برطمانات أكريليك مضلع بأغطية ومسكة غزال ذهبي، على ستاند بشكل خشب.": "A set of three ribbed acrylic jars with lids and gold deer knobs, on a wood-look stand.",
 "طقم ١٠ برطمانات زبادي زجاج ١٥٠ مل بغطاء سيليكون": "Set of 10 glass yoghurt jars 150 ml with silicone lids",
-"طقم ١٠ برطمانات زجاج ١٥٠ مل، مطبوع عليها وشوش كارتونية، في صينية فوم.": "A set of ten 150 ml glass jars with cartoon faces printed on them, in a foam tray."
+"طقم ١٠ برطمانات زجاج ١٥٠ مل، مطبوع عليها وشوش كارتونية، في صينية فوم.": "A set of ten 150 ml glass jars with cartoon faces printed on them, in a foam tray.",
+"طقم خشاف زجاج ١٢ قطعة بحواف ذهبية عريضة ونقشة وردة": "12-piece glass khoshaf set with wide gold rims and an embossed rose",
+"طقم خشاف ١٢ قطعة: ٦ بولات زجاج و٦ صحون مسننة، بحواف ذهبية عريضة ونقشة وردة محفورة على قاعدة كل بولة.": "A twelve-piece set: six glass bowls and six scalloped plates, with wide gold rims and an embossed rose on the base of each bowl."
 };
