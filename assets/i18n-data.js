@@ -3811,5 +3811,11 @@ window.DVI18N_SENT = {
 "طقم شاي زجاج ٦ أكواب بمقبض": "Handled glass tea set, six glasses",
 "طقم شاي زجاج بمقبض، ٦ أكواب.": "A handled glass tea set with six glasses.",
 "طقم ٦ مجات شاي زجاج ٢٤٠ مل": "Glass tea mug set, six pieces, 240 ml",
-"طقم ٦ مجات شاي زجاج ٢٤٠ مل، بتصميم مضلع وقاعدة.": "Six 240 ml glass tea mugs with a ribbed body and a footed base."
+"طقم ٦ مجات شاي زجاج ٢٤٠ مل، بتصميم مضلع وقاعدة.": "Six 240 ml glass tea mugs with a ribbed body and a footed base.",
+"مطحنة فلفل خشب": "Wooden pepper mill",
+"مطحنة فلفل خشب، أساسية في المطبخ لطحن الفلفل طازة. السلاح قوي، والماتريال عالية، وطعم الفلفل الأسود المطحون طازة مختلف، لأن الفلفل المطحون بيفقد زيته ورائحته ونكهته.": "A wooden pepper mill for grinding pepper fresh.",
+"غسالة فرش أطباق": "Dish brush washer",
+"غسالة فرش أطباق بجسم أبيض وقاعدة رمادي ومفتاح تشغيل على الوش.": "A dish brush washer with a white body, a grey base and a switch on the front.",
+"صفاية معالق وشوك بلاستيك": "Plastic cutlery drainer",
+"صفاية معالق وشوك بلاستيك، بألوان مختلفة، بتتثبت على الحيطة.": "A plastic cutlery drainer in different colours that fixes to the wall."
 };
