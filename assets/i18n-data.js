@@ -3882,5 +3882,7 @@ window.DVI18N_SENT = {
 "دورق زجاج ١٢٥٠ مل": "Glass jug 1250 ml",
 "دورق زجاج بغطا أحمر بمصفاة، ١٢٥٠ مل.": "A glass jug with a red lid and an infuser, 1250 ml.",
 "طقم ٣ برطمانات أكريليك مضلع على ستاند بشكل خشب": "Set of three ribbed acrylic jars on a wood-look stand",
-"طقم ٣ برطمانات أكريليك مضلع بأغطية ومسكة غزال ذهبي، على ستاند بشكل خشب.": "A set of three ribbed acrylic jars with lids and gold deer knobs, on a wood-look stand."
+"طقم ٣ برطمانات أكريليك مضلع بأغطية ومسكة غزال ذهبي، على ستاند بشكل خشب.": "A set of three ribbed acrylic jars with lids and gold deer knobs, on a wood-look stand.",
+"طقم ١٠ برطمانات زبادي زجاج ١٥٠ مل بغطاء سيليكون": "Set of 10 glass yoghurt jars 150 ml with silicone lids",
+"طقم ١٠ برطمانات زجاج ١٥٠ مل، مطبوع عليها وشوش كارتونية، في صينية فوم.": "A set of ten 150 ml glass jars with cartoon faces printed on them, in a foam tray."
 };
