@@ -3831,5 +3831,9 @@ window.DVI18N_SENT = {
 "ستارة إضاءة هلال ونجوم": "Crescent and star light curtain",
 "ستارة إضاءة هلال ونجوم، بتشتغل بالكهرباء بفيشتين، وفيها وحدة تحكم تخلي الإضاءة ثابتة أو متحركة بطيئة أو سريعة. مكونة من ٢ هلال كبير و٣ نجوم كبيرة و٥ نجوم صغيرة.": "A crescent and star light curtain that runs on electricity with two plugs and a controller for still or moving light; two large crescents, three large stars and five small ones.",
 "طقم رف ديكور طاير ٣ قطع": "Floating decor shelf set, three pieces",
-"طقم رفوف ديكور طايرة ٣ قطع من خشب MDF بمقاسات ٦٠ و٥٠ و٤٠ سم وعرض ١٥ سم، ومعاه مسامير التركيب. الصورة فيها اللون الأسود، ومتوفر كمان بالأبيض والخشبي.": "A three-piece floating shelf set in MDF, 60, 50 and 40 cm wide and 15 cm deep, with the fixing screws; shown in black, also in white and wood."
+"طقم رفوف ديكور طايرة ٣ قطع من خشب MDF بمقاسات ٦٠ و٥٠ و٤٠ سم وعرض ١٥ سم، ومعاه مسامير التركيب. الصورة فيها اللون الأسود، ومتوفر كمان بالأبيض والخشبي.": "A three-piece floating shelf set in MDF, 60, 50 and 40 cm wide and 15 cm deep, with the fixing screws; shown in black, also in white and wood.",
+"طقم أكواب زجاج ملونة ٦ قطع ٣٢٠ مل": "Coloured glass tumblers, six pieces, 320 ml",
+"طقم أكواب زجاج ملونة ٦ قطع، ٣٢٠ مل، بنقش نباتي محفور وقواعد بألوان مختلفة، من ماركة باشابتشي Pasabahce سلسلة Azur.": "Six coloured glass tumblers, 320 ml, with an etched plant pattern and coloured bases, Pasabahce Azur.",
+"طقم برطمانات زجاج ٣ قطع أغطية فلامنجو على حامل": "Glass jar set, three pieces, flamingo lids on a stand",
+"طقم برطمانات زجاج ٣ قطع بأغطية وردية ورسومات فلامنجو على حامل معدني وردي، لتخزين التوابل أو البقوليات أو المكونات الجافة.": "Three glass jars with pink lids and flamingo prints on a pink metal stand, for spices, pulses or dry goods."
 };
