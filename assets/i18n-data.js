@@ -3817,5 +3817,13 @@ window.DVI18N_SENT = {
 "غسالة فرش أطباق": "Dish brush washer",
 "غسالة فرش أطباق بجسم أبيض وقاعدة رمادي ومفتاح تشغيل على الوش.": "A dish brush washer with a white body, a grey base and a switch on the front.",
 "صفاية معالق وشوك بلاستيك": "Plastic cutlery drainer",
-"صفاية معالق وشوك بلاستيك، بألوان مختلفة، بتتثبت على الحيطة.": "A plastic cutlery drainer in different colours that fixes to the wall."
+"صفاية معالق وشوك بلاستيك، بألوان مختلفة، بتتثبت على الحيطة.": "A plastic cutlery drainer in different colours that fixes to the wall.",
+"برطمان تخزين كلبس مربع ٦ مقاسات": "Square clamp storage jar, six sizes",
+"برطمان تخزين كلبس زجاج محكم الغلق بشكل مربع، متوفر بستة مقاسات من ٥٥٠ مل إلى ٣ لتر.": "A square glass clamp storage jar, available in six sizes from 550 ml to 3 litres.",
+"برطمان تخزين كلبس مدور ٦ مقاسات": "Round clamp storage jar, six sizes",
+"برطمان تخزين كلبس زجاج محكم الغلق بشكل مدور، متوفر بستة مقاسات من ٥٥٠ مل إلى ٣ لتر.": "A round glass clamp storage jar, available in six sizes from 550 ml to 3 litres.",
+"مج شوربة بورسلين ٤٠٠ مل": "Porcelain soup mug, 400 ml",
+"مج شوربة بورسلين ٤٠٠ مل بتصميم مضلع، ينفع للشوربة والمشروبات السخنة.": "A ribbed porcelain soup mug, 400 ml, for soup and hot drinks.",
+"برطمان توابل زجاج بغطاء خشب ٢٥٠ مل": "Glass spice jar with wooden lid, 250 ml",
+"برطمان توابل زجاج بغطاء خشب، سعة ٢٥٠ مل، بيتحسب فرداني.": "A 250 ml glass spice jar with a wooden lid, sold singly."
 };
