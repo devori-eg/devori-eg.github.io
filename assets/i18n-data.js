@@ -3801,7 +3801,7 @@ window.DVI18N_SENT = {
 "مج حراري ٤٥٠ مل": "Thermal mug, 450 ml",
 "مج حراري ستانلس يحفظ السخن والبارد لفترات طويلة، متاح بحلقة للحمل بسهولة، بفتحتين: فتحة شاليموه وفتحة عادية، وخام ستانلس ٣٠٤، وحجم ٤٥٠ مل.": "A stainless thermal mug that keeps hot and cold for long stretches, with a carry loop, a straw opening and a plain opening, 304 stainless steel, 450 ml.",
 "مج بورسلين شخصيات كارتون": "Porcelain mug, cartoon characters",
-"خامته بورسلين، ومتاح بأربع أشكال: ديزي وميني ويني وهالو كيتي.": "A porcelain mug in four designs: Daisy, Minnie, Winnie the Pooh and Hello Kitty.",
+"خامته بورسلين، ومتاح بثلاثة أشكال: ديزي وميني وهالو كيتي.": "A porcelain mug in three designs: Daisy, Minnie and Hello Kitty.",
 "طقم فنجان وبراد بورسلين ديزي ٦٥٠ مل": "Porcelain teapot and cup set, duck design, 650 ml",
 "طقم بورسلين: براد سعة ٦٥٠ مل وفنجانين، بشكل بطة.": "A porcelain set with a 650 ml teapot and two cups, duck design."
 };
