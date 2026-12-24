@@ -3011,7 +3011,6 @@ window.DVI18N_SENT = {
 "طقم معيار بأكواب دهبي بمقابض خشب، وكل كوب بحجم مختلف، والكوب بيتعلق من المقبض.": "A measuring set with gold cups and wooden handles, each cup a different size, and the cup hangs from the handle.",
 "طقم ٤ برطمانات تخزين أكريليك بأغطية محكمة، ٤٦٠ و٧٠٠ و١٣٠٠ و١٨٠٠ مل.": "A set of 4 acrylic storage jars with tight lids, 460, 700, 1300 and 1800 ml.",
 "لونها لبني فاتح، وعليها رسومات بخط أزرق.": "Light milk colour, with drawings in a blue line.",
-"بتتحط في الأدراج أو على رف المطبخ. بتستخدم في ترتيب البيت.": "Placed in drawers or on a kitchen shelf. Used for organising the house.",
 "طقم علب صاج ٣ قطع للسكر والقهوة والشاي، مكتوب على كل علبة اللي بيتحط فيها، وبييجي في علبة.": "A 3-piece tin box set for sugar, coffee and tea, with what goes in each box written on it, and it comes in a box.",
 "وارتفاعه ٤٢ سم وعمقه ١١ سم. الأغراض اللي على المنظم في الصور مش جزء من الطقم.": "Its height is 42 cm and its depth 11 cm. The items on the organiser in the photos are not part of the set.",
 "بيتجمع فيه الزبالة أو التراب. بيستخدم في تنضيف البيت.": "Rubbish or dust is collected in it. Used in cleaning the house.",
@@ -3862,5 +3861,10 @@ window.DVI18N_SENT = {
 "كوب شاي زجاج محبب ٣٠٠ مل": "Stone-embossed glass tea cup, 300 ml",
 "استيكر تلاجة فينيل 7D": "7D vinyl fridge sticker",
 "ورقة استيكر فينيل 7D مطبوعة برسمة مطبخ كاملة: تلاجة مليانة ورد، وشخصية بلبس وردي، وستاند جاتوه، ومكتوب عليها Happy Anniversary.": "A printed 7D vinyl sticker sheet with a whole kitchen scene: a fridge covered in roses, a figure in a pink dress, a cake stand and Happy Anniversary written on it.",
-"كوب زجاج ٣٠٠ مل بملمس محبب بارز على الجسم كله وحواف سميكة. الكوب من طقم ٦ قطع، والسعر لكوب واحد.": "A 300 ml glass cup with a raised stone texture and a thick rim. The glass is part of a six-piece set; the price is for one cup."
+"كوب زجاج ٣٠٠ مل بملمس محبب بارز على الجسم كله وحواف سميكة. الكوب من طقم ٦ قطع، والسعر لكوب واحد.": "A 300 ml glass cup with a raised stone texture and a thick rim. The glass is part of a six-piece set; the price is for one cup.",
+"غطا ميكروويف شفاف ٢٥ سم": "Clear microwave cover, 25 cm",
+"غطا بلاستيك شفاف ٢٥ سم بيتحط على الطبق جوه الميكروويف.": "A clear plastic 25 cm cover that goes over the plate inside the microwave.",
+"غطا غسالة 3D لفوق أوتوماتيك": "3D washer cover for top-load machines",
+"غطا غسالة 3D بيتحط على الغسالة الفوق أوتوماتيك، مطبوع عليه هلال وفوانيس وكلمة رمضان كريم.": "A 3D washer cover for a top-load machine, printed with a crescent, lanterns and the words Ramadan Kareem.",
+"بتتحط في الأدراج أو على رف المطبخ. بتستخدم في ترتيب البيت. بمقاسين: ٥ كيلو و١٠ كيلو.": "Goes in drawers or on a kitchen shelf. Sizes: 5 kg and 10 kg."
 };
