@@ -20,6 +20,9 @@
     try { off = localStorage.getItem(MARK) === '1' || sessionStorage.getItem(MARK) === '1'; } catch (e) { off = false; }
     if (off) { return; }
 
+    /* the shop's own panel is not a customer page: never counted, at any stage */
+    if (/admin/i.test(location.pathname || '')) { return; }
+
     /* an automated browser is not a visitor */
     if (navigator.webdriver) { return; }
     var UA = navigator.userAgent || '';
@@ -52,6 +55,7 @@
       return w < 420 ? 's' : (w < 768 ? 'm' : (w < 1200 ? 'l' : 'xl'));
     }
     function send(ev, dwell) {
+      if (/admin/i.test(location.pathname || '')) { return null; }
       var body = JSON.stringify([{
         path: (location.pathname || '/').slice(0, 180),
         sid: SID,
