@@ -3866,5 +3866,7 @@ window.DVI18N_SENT = {
 "غطا غسالة 3D لفوق أوتوماتيك": "3D washer cover for top-load machines",
 "غطا غسالة 3D بيتحط على الغسالة الفوق أوتوماتيك، مطبوع عليه هلال وفوانيس وكلمة رمضان كريم.": "A 3D washer cover for a top-load machine, printed with a crescent, lanterns and the words Ramadan Kareem.",
 "بتتحط في الأدراج أو على رف المطبخ. بتستخدم في ترتيب البيت. بمقاسين: ٥ كيلو و١٠ كيلو.": "Goes in drawers or on a kitchen shelf. Sizes: 5 kg and 10 kg.",
-"ست برطمانات أكريليك شفافة بأغطية سوداء على ستاند دوار أسود، ومعاها معالق بيضاء.": "Six clear acrylic jars with black lids and white spoons on a black rotating stand."
+"ست برطمانات أكريليك شفافة بأغطية سوداء على ستاند دوار أسود، ومعاها معالق بيضاء.": "Six clear acrylic jars with black lids and white spoons on a black rotating stand.",
+"خاتم تسبيح إلكتروني أحمر": "Red electronic prayer finger counter",
+"خاتم تسبيح إلكتروني أحمر بشاشة صغيرة بتعرض العدد، وزر كبير بتدوس عليه، وزر تصفير.": "A red electronic prayer finger counter with a small screen showing the count, a large press button and a reset button."
 };
