@@ -3916,5 +3916,11 @@ window.DVI18N_SENT = {
 "طقم ٦ كاسات تقديم زجاج": "Set of 6 stemmed serving glasses",
 "طقم ٦ كاسات تقديم زجاج استيم. ينفع للأفراح والخطوبة والعزومات.": "A set of six stemmed serving glasses. For weddings, engagements and gatherings.",
 "برطمان زجاج مضلع بغطاء زجاج": "Ribbed glass jar with a glass lid",
-"برطمان زجاج بغطاء زجاج، مضلع وشفاف فبتشوفي اللي جواه من غير ما تفتحيه. ينفع للقهوة والبسكوت والسكر والمكسرات، وبيبقى ديكور حلو على رف المطبخ. متوفر مقاسين: ١ لتر و٥٠٠ مل.": "A ribbed, clear glass jar with a glass lid, so you can see what is inside without opening it. For coffee, biscuits, sugar or nuts, and a good look on a kitchen shelf. Two sizes: 1 litre and 500 ml."
+"برطمان زجاج بغطاء زجاج، مضلع وشفاف فبتشوفي اللي جواه من غير ما تفتحيه. ينفع للقهوة والبسكوت والسكر والمكسرات، وبيبقى ديكور حلو على رف المطبخ. متوفر مقاسين: ١ لتر و٥٠٠ مل.": "A ribbed, clear glass jar with a glass lid, so you can see what is inside without opening it. For coffee, biscuits, sugar or nuts, and a good look on a kitchen shelf. Two sizes: 1 litre and 500 ml.",
+"بولات زجاج بشكل قلب بحواف دهبي": "Heart-shaped glass bowls with gold rims",
+"طقم بولات زجاج بشكل قلب بحواف دهبي، في علبة مغلفة. ينفع للمكسرات والرز بلبن والحلويات. الطقم ٦ بولات.": "A set of heart-shaped glass bowls with gold rims, in a wrapped box. For nuts, rice pudding and desserts. Six bowls.",
+"طقم ٣ صواني تقديم ميلامين بفيونكة": "Set of 3 melamine serving trays with a bow print",
+"طقم ٣ صواني تقديم ميلامين مستطيلة، بطبعة فيونكة وورد، وتنفع للتقديم على السفرة.": "Three rectangular melamine serving trays with a bow and flower print, for serving at the table.",
+"ستيكر حرارة خلف البوتاجاز ٦٠×٩٠ سم": "Heat-resistant splashback sticker 60x90 cm",
+"استيكر خلف البوتاجاز بمقاس ٦٠×٩٠ سم، عازل للحرارة والمية، سهل التنظيف وبيتغسل.": "A sticker for the wall behind the stove, 60x90 cm, resistant to heat and water, easy to clean and washable."
 };
