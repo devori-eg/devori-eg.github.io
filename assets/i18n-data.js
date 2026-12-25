@@ -3892,5 +3892,7 @@ window.DVI18N_SENT = {
 "طقم ٣ حشايات عجين بلاستيك وردي": "Set of 3 pink plastic dough presses",
 "طقم ٣ حشايات عجين بلاستيك باللون الوردي: واحدة صغيرة واتنين أكبر، وكل واحدة ليها مقبض مفرغ.": "A set of three pink plastic dough presses, one small and two larger, each with an open handle.",
 "طقم ٦ بولات كريستال مضلع": "Set of 6 fluted crystal bowls",
-"طقم ٦ بولات كريستال مضلع، زجاج شفاف بتضليع رأسي، للحلويات والخشاف والفواكه.": "Six clear fluted crystal bowls with vertical ribbing, for desserts, khoshaf and fruit."
+"طقم ٦ بولات كريستال مضلع، زجاج شفاف بتضليع رأسي، للحلويات والخشاف والفواكه.": "Six clear fluted crystal bowls with vertical ribbing, for desserts, khoshaf and fruit.",
+"كوفي كورنر ٣ أدوار ركنة": "Three tier corner shelf in wood and black metal",
+"كوفي كورنر ٣ أدوار ركنة: تلات أرفف خشب على أرجل معدنية سودا، متقسمة بشكل ركنة عشان تقعد في زاوية الحيطة، وتشيل برطمانات وإزاز زيت وعلب توابل.": "Three wooden shelves on black metal legs, cut in a corner shape so it sits into the angle of a wall, for jars, oil bottles and spice tins."
 };
