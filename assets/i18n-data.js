@@ -3914,5 +3914,7 @@ window.DVI18N_SENT = {
 "مفرش صينية مطبوع ٤٥×٤٥ سم بحواف كروشيه": "Printed tray mat 45x45 cm with crochet edges",
 "مفرش صينية مطبوع ٤٥×٤٥ سم، قماش مطبوع والألوان ثابتة مش بتبهت مع الغسيل، بحواف كروشيه.": "A printed tray mat, 45x45 cm, in printed fabric with colours that hold and do not fade in the wash, with crochet edges.",
 "طقم ٦ كاسات تقديم زجاج": "Set of 6 stemmed serving glasses",
-"طقم ٦ كاسات تقديم زجاج استيم. ينفع للأفراح والخطوبة والعزومات.": "A set of six stemmed serving glasses. For weddings, engagements and gatherings."
+"طقم ٦ كاسات تقديم زجاج استيم. ينفع للأفراح والخطوبة والعزومات.": "A set of six stemmed serving glasses. For weddings, engagements and gatherings.",
+"برطمان زجاج مضلع بغطاء زجاج": "Ribbed glass jar with a glass lid",
+"برطمان زجاج بغطاء زجاج، مضلع وشفاف فبتشوفي اللي جواه من غير ما تفتحيه. ينفع للقهوة والبسكوت والسكر والمكسرات، وبيبقى ديكور حلو على رف المطبخ. متوفر مقاسين: ١ لتر و٥٠٠ مل.": "A ribbed, clear glass jar with a glass lid, so you can see what is inside without opening it. For coffee, biscuits, sugar or nuts, and a good look on a kitchen shelf. Two sizes: 1 litre and 500 ml."
 };
