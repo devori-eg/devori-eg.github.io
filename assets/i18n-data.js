@@ -3948,5 +3948,7 @@ window.DVI18N_SENT = {
 "طقم ٦ أكواب زجاج وردي وأحمر": "Set of six ribbed glass tumblers in pink and red",
 "طقم ٦ أكواب زجاج مضلع بقاعدة مموجة، بلونين: وردي مطفي وأحمر مطفي. ينفع للعصائر والمشروبات الباردة والاستخدام اليومي.": "Six ribbed glass tumblers with a wavy footed base, in matte pink and matte red, for juices, cold drinks and everyday use.",
 "فنجان وصحن سيراميك بنقشة كرز": "Ceramic cup and saucer with a cherry print",
-"فنجان وصحن سيراميك بنقشة كرز، بحواف حمراء ومقبض أحمر.": "A ceramic cup and saucer with a cherry print, a red rim and a red handle."
+"فنجان وصحن سيراميك بنقشة كرز، بحواف حمراء ومقبض أحمر.": "A ceramic cup and saucer with a cherry print, a red rim and a red handle.",
+"كوستر خوص بشراشيب جامبو ٤٠ سم": "Jumbo fringed straw coaster 40 cm",
+"كوستر خوص جامبو بقطر ٤٠ سم، منسوج بلونين طبيعي وكريمي، وبحواف شراشيب كريمي.": "A jumbo woven straw coaster 40 cm across, in natural and cream, with cream fringes around the edge."
 };
