@@ -3904,5 +3904,15 @@ window.DVI18N_SENT = {
 "أقراص تنظيف الغسالة ١٢ قرص": "Washing machine cleaning tablets, 12 tablets",
 "أقراص تنظيف الغسالة، كل قرص مغلف لوحده، والعلبة فيها ١٢ قرص.": "Washing machine cleaning tablets, each one wrapped on its own, twelve in the box.",
 "وحدة أدراج تخزين قوائم حديد ٩٤×٤٠ سم": "Storage drawer unit, iron frame, 94x40 cm",
-"وحدة أدراج تخزين بقوائم حديد متينة، وأدراج من الكتان المقوّى بمقابض خشب. تنفع مكتبة أو ترولي تخزين أو ستاند ديكور أو منظم أغراض، وتتحط في غرفة النوم أو الأطفال أو المكتب أو المطبخ أو المدخل.": "A storage drawer unit on a sturdy iron frame, with reinforced-linen drawers and wooden handles. Works as a bookcase, a storage trolley, a decor stand or an organiser, in the bedroom, kids room, office, kitchen or hallway."
+"وحدة أدراج تخزين بقوائم حديد متينة، وأدراج من الكتان المقوّى بمقابض خشب. تنفع مكتبة أو ترولي تخزين أو ستاند ديكور أو منظم أغراض، وتتحط في غرفة النوم أو الأطفال أو المكتب أو المطبخ أو المدخل.": "A storage drawer unit on a sturdy iron frame, with reinforced-linen drawers and wooden handles. Works as a bookcase, a storage trolley, a decor stand or an organiser, in the bedroom, kids room, office, kitchen or hallway.",
+"طبق تقديم مستطيل بحواف دهبي + ٢ بولة": "Rectangular serving tray with gold edges and 2 small bowls",
+"الطقم: طبق تقديم مستطيل بحواف دهبي + ٢ بولة صغيرة. ينفع للمقبلات أو المكسرات أو الصوص.": "The set: a rectangular serving tray with gold edges plus two small bowls. For appetisers, nuts or sauce.",
+"٣ بولات سيراميك بحواف كحلي": "Set of 3 ceramic bowls with navy rim",
+"الطقم: ٣ بولات سيراميك بحواف كحلي. تنفع للصوص والمقبلات والسلطات الصغيرة.": "The set: three ceramic bowls with a navy rim. For sauces, appetisers and small salads.",
+"صينيتين خشب غامق بمقابض دهبي": "Two dark wood trays with gold handles",
+"صينيتين خشب غامق بمقابض دهبي، وخامة تقيلة. الشكل بيتختار: بيضاوي أو مدور أو مستطيل.": "Two dark wood trays with gold handles, in a heavy material. The shape is chosen: oval, round or rectangular.",
+"مفرش صينية مطبوع ٤٥×٤٥ سم بحواف كروشيه": "Printed tray mat 45x45 cm with crochet edges",
+"مفرش صينية مطبوع ٤٥×٤٥ سم، قماش مطبوع والألوان ثابتة مش بتبهت مع الغسيل، بحواف كروشيه.": "A printed tray mat, 45x45 cm, in printed fabric with colours that hold and do not fade in the wash, with crochet edges.",
+"طقم ٦ كاسات تقديم زجاج": "Set of 6 stemmed serving glasses",
+"طقم ٦ كاسات تقديم زجاج استيم. ينفع للأفراح والخطوبة والعزومات.": "A set of six stemmed serving glasses. For weddings, engagements and gatherings."
 };
