@@ -3902,5 +3902,7 @@ window.DVI18N_SENT = {
 "فاصل رفوف أكريليك ٢٠×٣٠ سم": "Acrylic shelf dividers 20x30 cm",
 "فواصل أكريليك شفافة بتتحط على الرف وتقسمه لأقسام، عشان ترتبي الفوط والهدوم.": "Clear acrylic dividers that stand on a shelf and split it into sections, for towels and clothes.",
 "أقراص تنظيف الغسالة ١٢ قرص": "Washing machine cleaning tablets, 12 tablets",
-"أقراص تنظيف الغسالة، كل قرص مغلف لوحده، والعلبة فيها ١٢ قرص.": "Washing machine cleaning tablets, each one wrapped on its own, twelve in the box."
+"أقراص تنظيف الغسالة، كل قرص مغلف لوحده، والعلبة فيها ١٢ قرص.": "Washing machine cleaning tablets, each one wrapped on its own, twelve in the box.",
+"وحدة أدراج تخزين قوائم حديد ٩٤×٤٠ سم": "Storage drawer unit, iron frame, 94x40 cm",
+"وحدة أدراج تخزين بقوائم حديد متينة، وأدراج من الكتان المقوّى بمقابض خشب. تنفع مكتبة أو ترولي تخزين أو ستاند ديكور أو منظم أغراض، وتتحط في غرفة النوم أو الأطفال أو المكتب أو المطبخ أو المدخل.": "A storage drawer unit on a sturdy iron frame, with reinforced-linen drawers and wooden handles. Works as a bookcase, a storage trolley, a decor stand or an organiser, in the bedroom, kids room, office, kitchen or hallway."
 };
