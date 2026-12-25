@@ -228,7 +228,7 @@
     if (rangeOf(id)) {
       var prr = card.querySelector('.price');
       var rp = priceFor(r);
-      if (prr && rp != null) { prr.textContent = 'من ' + rp + ' جنيه'; }
+      if (prr && rp != null) { prr.textContent = 'من ' + fromPrice(r) + ' جنيه'; }
       var ab = card.querySelector('[data-add]');
       if (ab && ab.parentNode) { ab.parentNode.removeChild(ab); }
       return;
@@ -281,6 +281,13 @@
   var VARIANTS = {};
   window.DV_VARIANTS = VARIANTS;
   function rangeOf(id) { return VARIANTS[id] || null; }
+  /* a card for a product with variants shows the lowest a buyer can actually pay */
+  function fromPrice(r) {
+    var p = (r.price == null ? 0 : Number(r.price));
+    var vs = r.variants || VARIANTS[r.id] || null;
+    if (vs) { for (var i = 0; i < vs.length; i++) { var v = Number(vs[i] && vs[i].price); if (v > 0 && v < p) { p = v; } } }
+    return p;
+  }
 
   /* alt text never repeats a count the photo contradicts (David, 2026-12-22) */
   var ALT = { n1118: 'طقم بولات امبيرو زجاج كريستال برجل',
@@ -298,7 +305,7 @@
       return '<li class="card" data-id="' + r.id + '" data-range="1" data-live-new="1">'
         + (r.is_new ? '<span class="newtag">جديد</span>' : '')
         + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(altOf(r.id, r.name)) + '" loading="lazy" decoding="async"></span>'
-        + '<span class="name">' + esc(r.name) + '</span><span class="price">من ' + price + ' جنيه</span></a>'
+        + '<span class="name">' + esc(r.name) + '</span><span class="price">من ' + fromPrice(r) + ' جنيه</span></a>'
         + '<button class="fav" type="button" data-fav="' + r.id + '" aria-label="ضيف للمفضلة">♡</button></li>';
     }
     var old = '<s>' + struck(price, r) + ' جنيه</s> ';
