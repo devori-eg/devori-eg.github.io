@@ -3894,5 +3894,9 @@ window.DVI18N_SENT = {
 "طقم ٦ بولات كريستال مضلع": "Set of 6 fluted crystal bowls",
 "طقم ٦ بولات كريستال مضلع، زجاج شفاف بتضليع رأسي، للحلويات والخشاف والفواكه.": "Six clear fluted crystal bowls with vertical ribbing, for desserts, khoshaf and fruit.",
 "كوفي كورنر ٣ أدوار ركنة": "Three tier corner shelf in wood and black metal",
-"كوفي كورنر ٣ أدوار ركنة: تلات أرفف خشب على أرجل معدنية سودا، متقسمة بشكل ركنة عشان تقعد في زاوية الحيطة، وتشيل برطمانات وإزاز زيت وعلب توابل.": "Three wooden shelves on black metal legs, cut in a corner shape so it sits into the angle of a wall, for jars, oil bottles and spice tins."
+"كوفي كورنر ٣ أدوار ركنة: تلات أرفف خشب على أرجل معدنية سودا، متقسمة بشكل ركنة عشان تقعد في زاوية الحيطة، وتشيل برطمانات وإزاز زيت وعلب توابل.": "Three wooden shelves on black metal legs, cut in a corner shape so it sits into the angle of a wall, for jars, oil bottles and spice tins.",
+"طقم ٦ أكواب زجاج جراديانت أخضر قصير": "Set of 6 short green gradient glass cups",
+"ستة أكواب زجاج قصيرة وواسعة، بلون أخضر جراديانت بيتدرج من القاعدة، بحواف ذهبية وتضليع رأسي.": "Six short wide glass cups with a green gradient rising from the base, gold rims and vertical ribbing.",
+"طقم ٦ أكواب زجاج جراديانت أخضر طويل": "Set of 6 tall green gradient glass tumblers",
+"ستة أكواب زجاج طويلة، بلون أخضر جراديانت بيتدرج من القاعدة، بحواف ذهبية وتضليع رأسي.": "Six tall glass tumblers with a green gradient rising from the base, gold rims and vertical ribbing."
 };
