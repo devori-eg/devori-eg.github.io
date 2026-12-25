@@ -3926,5 +3926,9 @@ window.DVI18N_SENT = {
 "رول ستيكر موزاييك أندلسي ٤.٥ متر": "Andalusian mosaic sticker roll 4.5 m",
 "رول ستيكر موزاييك أندلسي بطول ٤.٥ متر، بيتلصق على الحوائط والخشب والسيراميك والرخام والألوميتال والزجاج والمكاتب.": "A 4.5 metre Andalusian mosaic sticker roll that sticks to walls, wood, ceramic, marble, aluminium, glass and desks.",
 "لافتة شرفتونا ونورتونا": "Sharfatouna wa Nawartouna sign",
-"لافتة زجاج على ستاند معدن، بطبعة ورد. اللافتة قطعة واحدة، والكلمة تختاريها: شرفتونا أو نورتونا.": "A glass sign on a metal stand with a flower print. One piece, and you choose the word: Sharfatouna or Nawartouna."
+"لافتة زجاج على ستاند معدن، بطبعة ورد. اللافتة قطعة واحدة، والكلمة تختاريها: شرفتونا أو نورتونا.": "A glass sign on a metal stand with a flower print. One piece, and you choose the word: Sharfatouna or Nawartouna.",
+"مج بورسلين بحروف Love مع صحن": "Porcelain mug with Love lettering and a saucer",
+"مج بورسلين بحروف Love مع صحن، بتصميم قلوب حمراء على المج والصحن.": "A porcelain mug with Love lettering and a saucer, with a red heart design on both.",
+"طقم عشاء بورسلين ١٦ قطعة": "16-piece porcelain dinner set",
+"طقم عشاء بورسلين ١٦ قطعة: ٤ مج، ٤ بولة، ٤ طبق جاتوه، ٤ طبق تقديم. ينفع للاستخدام اليومي وللعزومات. متوفر بتصميمين: كريمي وبيج.": "A 16-piece porcelain dinner set: four mugs, four bowls, four cake plates and four serving plates. For everyday use and for guests. Two designs: cream and beige."
 };
