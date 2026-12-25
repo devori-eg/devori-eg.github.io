@@ -648,7 +648,9 @@
       if (ph) {
         for (var i = 0; i < figs.length; i++) {
           var im = figs[i].querySelector('img');
-          if (im && im.getAttribute('src') === ph) { return i; }
+          if (!im) { continue; }
+          /* the chip may carry the resolved url while the slide keeps the relative one */
+          if (im.getAttribute('src') === ph || im.src === ph || im.currentSrc === ph) { return i; }
         }
         return -1;
       }
