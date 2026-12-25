@@ -3932,5 +3932,9 @@ window.DVI18N_SENT = {
 "طقم عشاء بورسلين ١٦ قطعة": "16-piece porcelain dinner set",
 "طقم عشاء بورسلين ١٦ قطعة: ٤ مج، ٤ بولة، ٤ طبق جاتوه، ٤ طبق تقديم. ينفع للاستخدام اليومي وللعزومات. متوفر بتصميمين: كريمي وبيج.": "A 16-piece porcelain dinner set: four mugs, four bowls, four cake plates and four serving plates. For everyday use and for guests. Two designs: cream and beige.",
 "طقم كاسات كريستال طويلة منقوشة بقاعدة كورة": "Tall engraved crystal glasses with a ball base",
-"كاسات كريستال طويلة منقوشة بنقشة معينات، وقاعدتها كورة كريستال. تنفع للعصير والكركديه، وللعزومات وركن القهوة.": "Tall crystal glasses engraved with a diamond pattern, on a crystal ball base. For juice and hibiscus, for guests and the coffee corner."
+"كاسات كريستال طويلة منقوشة بنقشة معينات، وقاعدتها كورة كريستال. تنفع للعصير والكركديه، وللعزومات وركن القهوة.": "Tall crystal glasses engraved with a diamond pattern, on a crystal ball base. For juice and hibiscus, for guests and the coffee corner.",
+"طقم خشاف قلب بإطار جولد ١٢ قطعة": "12-piece heart dessert set with gold rims",
+"الطقم ١٢ قطعة: ٦ بولات + ٦ أطباق. تصميم قلب بإطار ذهبي. البولات تنفع للمهلبية والأرز باللبن وقمر الدين والخشاف، والأطباق للجاتوه والمخللات والمقبلات.": "The set is 12 pieces: six bowls and six plates, with a heart shape and a gold rim. The bowls suit mahalabia, rice pudding, qamar al-din and karkade; the plates suit cake, pickles and appetisers.",
+"شنطة تخزين 3D": "3D printed storage bag",
+"شنطة تخزين 3D بجسم قماش مطبوع بألوان باستيل، بسحاب كامل على الوش ويدين للشيل، وتشطيب أسود على الحواف.": "A 3D storage bag in printed fabric with pastel colours, a full zip across the top, carry handles and black trim on the edges."
 };
