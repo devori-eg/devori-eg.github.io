@@ -3898,5 +3898,9 @@ window.DVI18N_SENT = {
 "طقم ٦ أكواب زجاج جراديانت أخضر قصير": "Set of 6 short green gradient glass cups",
 "ستة أكواب زجاج قصيرة وواسعة، بلون أخضر جراديانت بيتدرج من القاعدة، بحواف ذهبية وتضليع رأسي.": "Six short wide glass cups with a green gradient rising from the base, gold rims and vertical ribbing.",
 "طقم ٦ أكواب زجاج جراديانت أخضر طويل": "Set of 6 tall green gradient glass tumblers",
-"ستة أكواب زجاج طويلة، بلون أخضر جراديانت بيتدرج من القاعدة، بحواف ذهبية وتضليع رأسي.": "Six tall glass tumblers with a green gradient rising from the base, gold rims and vertical ribbing."
+"ستة أكواب زجاج طويلة، بلون أخضر جراديانت بيتدرج من القاعدة، بحواف ذهبية وتضليع رأسي.": "Six tall glass tumblers with a green gradient rising from the base, gold rims and vertical ribbing.",
+"فاصل رفوف أكريليك ٢٠×٣٠ سم": "Acrylic shelf dividers 20x30 cm",
+"فواصل أكريليك شفافة بتتحط على الرف وتقسمه لأقسام، عشان ترتبي الفوط والهدوم.": "Clear acrylic dividers that stand on a shelf and split it into sections, for towels and clothes.",
+"أقراص تنظيف الغسالة ١٢ قرص": "Washing machine cleaning tablets, 12 tablets",
+"أقراص تنظيف الغسالة، كل قرص مغلف لوحده، والعلبة فيها ١٢ قرص.": "Washing machine cleaning tablets, each one wrapped on its own, twelve in the box."
 };
