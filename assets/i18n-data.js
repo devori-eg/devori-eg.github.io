@@ -3936,5 +3936,7 @@ window.DVI18N_SENT = {
 "طقم خشاف قلب بإطار جولد ١٢ قطعة": "12-piece heart dessert set with gold rims",
 "الطقم ١٢ قطعة: ٦ بولات + ٦ أطباق. تصميم قلب بإطار ذهبي. البولات تنفع للمهلبية والأرز باللبن وقمر الدين والخشاف، والأطباق للجاتوه والمخللات والمقبلات.": "The set is 12 pieces: six bowls and six plates, with a heart shape and a gold rim. The bowls suit mahalabia, rice pudding, qamar al-din and karkade; the plates suit cake, pickles and appetisers.",
 "شنطة تخزين 3D": "3D printed storage bag",
-"شنطة تخزين 3D بجسم قماش مطبوع بألوان باستيل، بسحاب كامل على الوش ويدين للشيل، وتشطيب أسود على الحواف.": "A 3D storage bag in printed fabric with pastel colours, a full zip across the top, carry handles and black trim on the edges."
+"شنطة تخزين 3D بجسم قماش مطبوع بألوان باستيل، بسحاب كامل على الوش ويدين للشيل، وتشطيب أسود على الحواف.": "A 3D storage bag in printed fabric with pastel colours, a full zip across the top, carry handles and black trim on the edges.",
+"فاصل مصحف اقرأ ١٢ سم": "Iqra Quran bookmark 12 cm",
+"فاصل مصحف بتصميم «اقرأ» وحلية مزخرفة، طوله ١٢ سم. متوفر بنوعين: اكريليك سيلفر وخشب جولد، والوشين مزخرفين في النوعين.": "A Quran bookmark with an Iqra medallion and an ornate border, 12 cm long. Two kinds: acrylic silver and wood gold, both faces decorated."
 };
