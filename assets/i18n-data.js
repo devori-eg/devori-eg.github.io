@@ -3938,5 +3938,7 @@ window.DVI18N_SENT = {
 "شنطة تخزين 3D": "3D printed storage bag",
 "شنطة تخزين 3D بجسم قماش مطبوع بألوان باستيل، بسحاب كامل على الوش ويدين للشيل، وتشطيب أسود على الحواف.": "A 3D storage bag in printed fabric with pastel colours, a full zip across the top, carry handles and black trim on the edges.",
 "فاصل مصحف اقرأ ١٢ سم": "Iqra Quran bookmark 12 cm",
-"فاصل مصحف بتصميم «اقرأ» وحلية مزخرفة، طوله ١٢ سم. متوفر بنوعين: اكريليك سيلفر وخشب جولد، والوشين مزخرفين في النوعين.": "A Quran bookmark with an Iqra medallion and an ornate border, 12 cm long. Two kinds: acrylic silver and wood gold, both faces decorated."
+"فاصل مصحف بتصميم «اقرأ» وحلية مزخرفة، طوله ١٢ سم. متوفر بنوعين: اكريليك سيلفر وخشب جولد، والوشين مزخرفين في النوعين.": "A Quran bookmark with an Iqra medallion and an ornate border, 12 cm long. Two kinds: acrylic silver and wood gold, both faces decorated.",
+"طقم كوفي كورنر سيراميك ٣ قطع بأغطية خشبية وستاند": "Three-piece ceramic coffee corner set with wooden lids and a stand",
+"طقم كوفي كورنر سيراميك ٣ قطع برسومات ورد رقيقة وألوان هادية، بأغطية خشبية وستاند لترتيب البرطمانات.": "A three-piece ceramic coffee corner set with delicate rose prints and soft colours, wooden lids, and a stand that keeps the jars tidy."
 };
