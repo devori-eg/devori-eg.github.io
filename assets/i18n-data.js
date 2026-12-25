@@ -3944,5 +3944,7 @@ window.DVI18N_SENT = {
 "ترمس بتصميم عصري ورسومات زهور": "Modern thermos with flower drawings",
 "ترمس بتصميم عصري ورسومات زهور أنيقة، بألوان هادئة. ينفع للقهوة والشاي والمشروبات اليومية.": "A modern thermos with delicate flower drawings in quiet colours, for coffee, tea and everyday drinks.",
 "طقم مجات زجاج ٦ قطع بلون بينك": "Set of six pink glass mugs",
-"طقم مجات زجاج ٦ قطع بلون بينك، بنقشة مميزة ومسكة مريحة. ينفع للشاي والقهوة والعصائر.": "A set of six pink glass mugs with a textured pattern and a comfortable handle, for tea, coffee and juices."
+"طقم مجات زجاج ٦ قطع بلون بينك، بنقشة مميزة ومسكة مريحة. ينفع للشاي والقهوة والعصائر.": "A set of six pink glass mugs with a textured pattern and a comfortable handle, for tea, coffee and juices.",
+"طقم ٦ أكواب زجاج وردي وأحمر": "Set of six ribbed glass tumblers in pink and red",
+"طقم ٦ أكواب زجاج مضلع بقاعدة مموجة، بلونين: وردي مطفي وأحمر مطفي. ينفع للعصائر والمشروبات الباردة والاستخدام اليومي.": "Six ribbed glass tumblers with a wavy footed base, in matte pink and matte red, for juices, cold drinks and everyday use."
 };
