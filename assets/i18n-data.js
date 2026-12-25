@@ -3950,5 +3950,9 @@ window.DVI18N_SENT = {
 "فنجان وصحن سيراميك بنقشة كرز": "Ceramic cup and saucer with a cherry print",
 "فنجان وصحن سيراميك بنقشة كرز، بحواف حمراء ومقبض أحمر.": "A ceramic cup and saucer with a cherry print, a red rim and a red handle.",
 "كوستر خوص بشراشيب جامبو ٤٠ سم": "Jumbo fringed straw coaster 40 cm",
-"كوستر خوص جامبو بقطر ٤٠ سم، منسوج بلونين طبيعي وكريمي، وبحواف شراشيب كريمي.": "A jumbo woven straw coaster 40 cm across, in natural and cream, with cream fringes around the edge."
+"كوستر خوص جامبو بقطر ٤٠ سم، منسوج بلونين طبيعي وكريمي، وبحواف شراشيب كريمي.": "A jumbo woven straw coaster 40 cm across, in natural and cream, with cream fringes around the edge.",
+"المنظم الذكي ٢ في ١ ستانلس": "Smart 2-in-1 stainless organiser",
+"منظم ذكي ٢ في ١ ستانلس: سلة كبيرة بغطا عليه فتحة، وسلة صغيرة مربعة مفتوحة، الاتنين على قاعدة سوداء واحدة. الوش ستانلس لامع.": "A smart 2-in-1 stainless organiser: a large bin with a lidded opening and a smaller open square bin, both on one black base, in polished stainless steel.",
+"طقم باسكت رتان مجدول ٣ قطع": "Set of three woven rattan baskets",
+"طقم باسكت رتان مجدول ٣ قطع بأحجام متداخلة، وكل واحدة ببطانة قطن مطبوعة بحواف دانتيل.": "A set of three woven rattan baskets in nesting sizes, each with a printed cotton liner and a lace trim."
 };
