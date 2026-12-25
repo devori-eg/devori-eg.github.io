@@ -3946,5 +3946,7 @@ window.DVI18N_SENT = {
 "طقم مجات زجاج ٦ قطع بلون بينك": "Set of six pink glass mugs",
 "طقم مجات زجاج ٦ قطع بلون بينك، بنقشة مميزة ومسكة مريحة. ينفع للشاي والقهوة والعصائر.": "A set of six pink glass mugs with a textured pattern and a comfortable handle, for tea, coffee and juices.",
 "طقم ٦ أكواب زجاج وردي وأحمر": "Set of six ribbed glass tumblers in pink and red",
-"طقم ٦ أكواب زجاج مضلع بقاعدة مموجة، بلونين: وردي مطفي وأحمر مطفي. ينفع للعصائر والمشروبات الباردة والاستخدام اليومي.": "Six ribbed glass tumblers with a wavy footed base, in matte pink and matte red, for juices, cold drinks and everyday use."
+"طقم ٦ أكواب زجاج مضلع بقاعدة مموجة، بلونين: وردي مطفي وأحمر مطفي. ينفع للعصائر والمشروبات الباردة والاستخدام اليومي.": "Six ribbed glass tumblers with a wavy footed base, in matte pink and matte red, for juices, cold drinks and everyday use.",
+"فنجان وصحن سيراميك بنقشة كرز": "Ceramic cup and saucer with a cherry print",
+"فنجان وصحن سيراميك بنقشة كرز، بحواف حمراء ومقبض أحمر.": "A ceramic cup and saucer with a cherry print, a red rim and a red handle."
 };
