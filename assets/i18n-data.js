@@ -3942,5 +3942,7 @@ window.DVI18N_SENT = {
 "طقم كوفي كورنر سيراميك ٣ قطع بأغطية خشبية وستاند": "Three-piece ceramic coffee corner set with wooden lids and a stand",
 "طقم كوفي كورنر سيراميك ٣ قطع برسومات ورد رقيقة وألوان هادية، بأغطية خشبية وستاند لترتيب البرطمانات.": "A three-piece ceramic coffee corner set with delicate rose prints and soft colours, wooden lids, and a stand that keeps the jars tidy.",
 "ترمس بتصميم عصري ورسومات زهور": "Modern thermos with flower drawings",
-"ترمس بتصميم عصري ورسومات زهور أنيقة، بألوان هادئة. ينفع للقهوة والشاي والمشروبات اليومية.": "A modern thermos with delicate flower drawings in quiet colours, for coffee, tea and everyday drinks."
+"ترمس بتصميم عصري ورسومات زهور أنيقة، بألوان هادئة. ينفع للقهوة والشاي والمشروبات اليومية.": "A modern thermos with delicate flower drawings in quiet colours, for coffee, tea and everyday drinks.",
+"طقم مجات زجاج ٦ قطع بلون بينك": "Set of six pink glass mugs",
+"طقم مجات زجاج ٦ قطع بلون بينك، بنقشة مميزة ومسكة مريحة. ينفع للشاي والقهوة والعصائر.": "A set of six pink glass mugs with a textured pattern and a comfortable handle, for tea, coffee and juices."
 };
