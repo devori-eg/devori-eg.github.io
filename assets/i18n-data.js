@@ -3956,5 +3956,7 @@ window.DVI18N_SENT = {
 "منظم ذكي ٢ في ١ ستانلس: سلة كبيرة بغطا عليه فتحة، وسلة صغيرة مربعة مفتوحة، الاتنين على قاعدة سوداء واحدة. الوش ستانلس لامع.": "A smart 2-in-1 stainless organiser: a large bin with a lidded opening and a smaller open square bin, both on one black base, in polished stainless steel.",
 "طقم باسكت رتان مجدول ٣ قطع": "Set of three woven rattan baskets",
 "طقم باسكت رتان مجدول ٣ قطع بأحجام متداخلة، وكل واحدة ببطانة قطن مطبوعة بحواف دانتيل.": "A set of three woven rattan baskets in nesting sizes, each with a printed cotton liner and a lace trim.",
-"طقم ٦ كوبيات زجاج: ٣ كوبيات برسمة الولد و٣ كوبيات برسمة البنت. طقم شيك للاستخدام اليومي وينفع هدية.": "Six glass cups: three with the boy design and three with the girl design. A neat set for everyday use, and it makes a good gift."
+"طقم ٦ كوبيات زجاج: ٣ كوبيات برسمة الولد و٣ كوبيات برسمة البنت. طقم شيك للاستخدام اليومي وينفع هدية.": "Six glass cups: three with the boy design and three with the girl design. A neat set for everyday use, and it makes a good gift.",
+"طفايه كريستال بنقش هندسي": "Crystal ashtray with a geometric cut",
+"قطعة تعكس التفاصيل الهندسية للكريستال وتبرز بريقها في ديكورات الضيافة الراقية.": "A piece that shows off the crystal's geometric cutting and its shine in a smart serving corner."
 };
