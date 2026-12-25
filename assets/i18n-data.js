@@ -3922,5 +3922,9 @@ window.DVI18N_SENT = {
 "طقم ٣ صواني تقديم ميلامين بفيونكة": "Set of 3 melamine serving trays with a bow print",
 "طقم ٣ صواني تقديم ميلامين مستطيلة، بطبعة فيونكة وورد، وتنفع للتقديم على السفرة.": "Three rectangular melamine serving trays with a bow and flower print, for serving at the table.",
 "ستيكر حرارة خلف البوتاجاز ٦٠×٩٠ سم": "Heat-resistant splashback sticker 60x90 cm",
-"استيكر خلف البوتاجاز بمقاس ٦٠×٩٠ سم، عازل للحرارة والمية، سهل التنظيف وبيتغسل.": "A sticker for the wall behind the stove, 60x90 cm, resistant to heat and water, easy to clean and washable."
+"استيكر خلف البوتاجاز بمقاس ٦٠×٩٠ سم، عازل للحرارة والمية، سهل التنظيف وبيتغسل.": "A sticker for the wall behind the stove, 60x90 cm, resistant to heat and water, easy to clean and washable.",
+"رول ستيكر موزاييك أندلسي ٤.٥ متر": "Andalusian mosaic sticker roll 4.5 m",
+"رول ستيكر موزاييك أندلسي بطول ٤.٥ متر، بيتلصق على الحوائط والخشب والسيراميك والرخام والألوميتال والزجاج والمكاتب.": "A 4.5 metre Andalusian mosaic sticker roll that sticks to walls, wood, ceramic, marble, aluminium, glass and desks.",
+"لافتة شرفتونا ونورتونا": "Sharfatouna wa Nawartouna sign",
+"لافتة زجاج على ستاند معدن، بطبعة ورد. اللافتة قطعة واحدة، والكلمة تختاريها: شرفتونا أو نورتونا.": "A glass sign on a metal stand with a flower print. One piece, and you choose the word: Sharfatouna or Nawartouna."
 };
