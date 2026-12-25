@@ -3930,5 +3930,7 @@ window.DVI18N_SENT = {
 "مج بورسلين بحروف Love مع صحن": "Porcelain mug with Love lettering and a saucer",
 "مج بورسلين بحروف Love مع صحن، بتصميم قلوب حمراء على المج والصحن.": "A porcelain mug with Love lettering and a saucer, with a red heart design on both.",
 "طقم عشاء بورسلين ١٦ قطعة": "16-piece porcelain dinner set",
-"طقم عشاء بورسلين ١٦ قطعة: ٤ مج، ٤ بولة، ٤ طبق جاتوه، ٤ طبق تقديم. ينفع للاستخدام اليومي وللعزومات. متوفر بتصميمين: كريمي وبيج.": "A 16-piece porcelain dinner set: four mugs, four bowls, four cake plates and four serving plates. For everyday use and for guests. Two designs: cream and beige."
+"طقم عشاء بورسلين ١٦ قطعة: ٤ مج، ٤ بولة، ٤ طبق جاتوه، ٤ طبق تقديم. ينفع للاستخدام اليومي وللعزومات. متوفر بتصميمين: كريمي وبيج.": "A 16-piece porcelain dinner set: four mugs, four bowls, four cake plates and four serving plates. For everyday use and for guests. Two designs: cream and beige.",
+"طقم كاسات كريستال طويلة منقوشة بقاعدة كورة": "Tall engraved crystal glasses with a ball base",
+"كاسات كريستال طويلة منقوشة بنقشة معينات، وقاعدتها كورة كريستال. تنفع للعصير والكركديه، وللعزومات وركن القهوة.": "Tall crystal glasses engraved with a diamond pattern, on a crystal ball base. For juice and hibiscus, for guests and the coffee corner."
 };
