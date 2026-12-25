@@ -3958,5 +3958,11 @@ window.DVI18N_SENT = {
 "طقم باسكت رتان مجدول ٣ قطع بأحجام متداخلة، وكل واحدة ببطانة قطن مطبوعة بحواف دانتيل.": "A set of three woven rattan baskets in nesting sizes, each with a printed cotton liner and a lace trim.",
 "طقم ٦ كوبيات زجاج: ٣ كوبيات برسمة الولد و٣ كوبيات برسمة البنت. طقم شيك للاستخدام اليومي وينفع هدية.": "Six glass cups: three with the boy design and three with the girl design. A neat set for everyday use, and it makes a good gift.",
 "طفايه كريستال بنقش هندسي": "Crystal ashtray with a geometric cut",
-"قطعة تعكس التفاصيل الهندسية للكريستال وتبرز بريقها في ديكورات الضيافة الراقية.": "A piece that shows off the crystal's geometric cutting and its shine in a smart serving corner."
+"قطعة تعكس التفاصيل الهندسية للكريستال وتبرز بريقها في ديكورات الضيافة الراقية.": "A piece that shows off the crystal's geometric cutting and its shine in a smart serving corner.",
+"سكرية كريستال بغطاء": "Crystal sugar bowl with a lid",
+"سكرية كريستال بغطاء بتفاصيل هندسية تدي ركن القهوة والضيافة لمسة فخامة من أول نظرة.": "A crystal sugar bowl with a lid; its geometric cutting gives the coffee and serving corner a rich look at first glance.",
+"طقم مجات شاي استكانه بالطبق ١٨ قطعة": "18-piece istikana tea set with saucers",
+"طقم استكانه يعني شاي، ويمشي شاي ويمشي قهوه. عباره ٦ كوب استكانه + ٦ طبق + ٦ طبق جاتوه. الطقم زجاج عالي الجودة، و٦ طبق ليهم تقديم ينفع للتسالي والحلويات.": "An istikana set means tea, and it works for coffee too. It is 6 istikana cups + 6 saucers + 6 cake plates. The set is good-quality glass, and the six plates have a stand that works for nuts and sweets.",
+"طقم ٦ بولات زجاج بنقش كريستال ١٧ سم": "Set of six 17 cm crystal-cut glass bowls",
+"طقم ٦ بولات زجاج بتصميم الكريستال المطروق، مقاس ١٧ سم. خامة زجاجية عالية الجودة وشكل عصري يخطف العين في التقديم.": "Six glass bowls with a hammered-crystal design, 17 cm. A good-quality glass body and a modern look that stands out on the table."
 };
