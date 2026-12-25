@@ -3940,5 +3940,7 @@ window.DVI18N_SENT = {
 "فاصل مصحف اقرأ ١٢ سم": "Iqra Quran bookmark 12 cm",
 "فاصل مصحف بتصميم «اقرأ» وحلية مزخرفة، طوله ١٢ سم. متوفر بنوعين: اكريليك سيلفر وخشب جولد، والوشين مزخرفين في النوعين.": "A Quran bookmark with an Iqra medallion and an ornate border, 12 cm long. Two kinds: acrylic silver and wood gold, both faces decorated.",
 "طقم كوفي كورنر سيراميك ٣ قطع بأغطية خشبية وستاند": "Three-piece ceramic coffee corner set with wooden lids and a stand",
-"طقم كوفي كورنر سيراميك ٣ قطع برسومات ورد رقيقة وألوان هادية، بأغطية خشبية وستاند لترتيب البرطمانات.": "A three-piece ceramic coffee corner set with delicate rose prints and soft colours, wooden lids, and a stand that keeps the jars tidy."
+"طقم كوفي كورنر سيراميك ٣ قطع برسومات ورد رقيقة وألوان هادية، بأغطية خشبية وستاند لترتيب البرطمانات.": "A three-piece ceramic coffee corner set with delicate rose prints and soft colours, wooden lids, and a stand that keeps the jars tidy.",
+"ترمس بتصميم عصري ورسومات زهور": "Modern thermos with flower drawings",
+"ترمس بتصميم عصري ورسومات زهور أنيقة، بألوان هادئة. ينفع للقهوة والشاي والمشروبات اليومية.": "A modern thermos with delicate flower drawings in quiet colours, for coffee, tea and everyday drinks."
 };
