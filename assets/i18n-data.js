@@ -1260,7 +1260,8 @@ window.DVI18N_NAMES = {
 "طقم عصير دورق ١٦٠٠ مل وصينية و٤ أكواب": "1,600 ml juice jug set with tray and four cups",
 "سلة قمامة بلاستيك ١٠ لتر": "10 litre plastic waste bin",
 "بوكس تخزين ١٦ لتر": "16 litre clear storage box with locking clips",
-"قالب تلج بغطاء": "Plastic ice cube tray with a lid"
+"قالب تلج بغطاء": "Plastic ice cube tray with a lid",
+"طقم ٦ مجات زجاج برسمة ولد وبنت": "Set of six glass mugs, three with a boy and three with a girl"
 };
 window.DVI18N_SENT = {
 "طقم فوانيس مودرن مفرغة ٣ قطع.": "Set of 3 modern cut-out lanterns.",
@@ -3954,5 +3955,6 @@ window.DVI18N_SENT = {
 "المنظم الذكي ٢ في ١ ستانلس": "Smart 2-in-1 stainless organiser",
 "منظم ذكي ٢ في ١ ستانلس: سلة كبيرة بغطا عليه فتحة، وسلة صغيرة مربعة مفتوحة، الاتنين على قاعدة سوداء واحدة. الوش ستانلس لامع.": "A smart 2-in-1 stainless organiser: a large bin with a lidded opening and a smaller open square bin, both on one black base, in polished stainless steel.",
 "طقم باسكت رتان مجدول ٣ قطع": "Set of three woven rattan baskets",
-"طقم باسكت رتان مجدول ٣ قطع بأحجام متداخلة، وكل واحدة ببطانة قطن مطبوعة بحواف دانتيل.": "A set of three woven rattan baskets in nesting sizes, each with a printed cotton liner and a lace trim."
+"طقم باسكت رتان مجدول ٣ قطع بأحجام متداخلة، وكل واحدة ببطانة قطن مطبوعة بحواف دانتيل.": "A set of three woven rattan baskets in nesting sizes, each with a printed cotton liner and a lace trim.",
+"طقم ٦ كوبيات زجاج: ٣ كوبيات برسمة الولد و٣ كوبيات برسمة البنت. طقم شيك للاستخدام اليومي وينفع هدية.": "Six glass cups: three with the boy design and three with the girl design. A neat set for everyday use, and it makes a good gift."
 };
