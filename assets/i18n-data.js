@@ -3981,5 +3981,7 @@ window.DVI18N_SENT = {
 "بوتي أطفال سفر ٣ في ١": "3-in-1 travel potty for children",
 "بوتي أطفال ٣ في ١: بيشتغل بوتي مستقل بأرجل، وبيتحول لقطعة تتثبت على التوالتة. مناسب للسفر.": "A 3-in-1 travel potty: it works as a standalone potty on its legs and turns into a seat that fits the toilet.",
 "ووك ستانلس ٣٤ سم بغطاء زجاج": "Stainless steel wok, 34 cm, with a glass lid",
-"ووك ستانلس مقاس ٣٤ سم بغطاء زجاج، والوش الداخلي بنقشة خلية النحل، ومقابضه ستانلس.": "A 34 cm stainless steel wok with a glass lid, a honeycomb pattern on the inside and stainless handles."
+"ووك ستانلس مقاس ٣٤ سم بغطاء زجاج، والوش الداخلي بنقشة خلية النحل، ومقابضه ستانلس.": "A 34 cm stainless steel wok with a glass lid, a honeycomb pattern on the inside and stainless handles.",
+"طقم ٦ أكواب زجاج كريستال مموج ٢١٥ مل": "Set of 6 hammered crystal glass tumblers, 215 ml",
+"طقم ٦ أكواب زجاج كريستال مموج سعة ٢١٥ مل، بلونين: عسلي وفاميه. ينفع للعصائر والمشروبات الباردة والاستخدام اليومي.": "A set of six hammered crystal glass tumblers, 215 ml, in two colours: honey and smoky."
 };
