@@ -35,7 +35,7 @@
 (function(){
   var KEY='devori_fav_v1';
   function favs(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
-  fetch('assets/products.json?v=ee1f9ac1').then(function(r){return r.json()}).then(function(d){
+  fetch('assets/products.json?v=4106b5d8').then(function(r){return r.json()}).then(function(d){
     var ids=favs(), wrap=document.getElementById('favlist');
     var picked=d.products.filter(function(p){return ids.indexOf(p.id)!==-1});
     if(!picked.length){wrap.innerHTML='<li class="empty">لسه مفيش حاجة في المفضلة. دوسي على القلب في أي منتج وهتلاقيه هنا.</li>';return}
