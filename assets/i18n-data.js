@@ -3969,5 +3969,6 @@ window.DVI18N_SENT = {
 "طقم دسبنسر عصير زجاج ٢ جار ٥ لتر بحامل معدني": "Set of two 5 L glass juice dispensers on a black metal stand",
 "الطقم ٢ جار ٥ لتر = ١٠ لتر. حامل معدني أسود ثابت، ولكل جار حنفية وغطاء معدني. مناسب للعصائر والمشروبات الباردة.": "The set is two 5 L jars, 10 L in all, on a steady black metal stand, each jar with its own tap and metal lid. Good for juices and cold drinks.",
 "صفاية أطباق معدنية بصينية سفلية بلاستيك بمجرى بيوجه المية على الحوض. الدور مقسوم لتنظيم الأطباق المسطحة واقفة، وفي مساحة جانبية تتسع للأكواب والبولات. الهيكل معدني مطلي أسود مقاوم للصدأ.": "Metal dish rack with a plastic lower tray and a channel that sends the water into the sink. One divided tier holds the plates upright, with a side space for cups and bowls. The frame is black-coated, rust-resistant metal.",
-"حامل مناديل مطبخ بتصميم معدني، قاعدة سوداء ثابتة، ومزود بقاطع بيسهّل سحب المناديل.": "Kitchen paper holder with a metal body, a steady black base, and a cutter that makes the paper easy to pull."
+"حامل مناديل مطبخ بتصميم معدني، قاعدة سوداء ثابتة، ومزود بقاطع بيسهّل سحب المناديل.": "Kitchen paper holder with a metal body, a steady black base, and a cutter that makes the paper easy to pull.",
+"طقم ٦ بولات وردة زجاجية بتصميم مضلع، زجاج شفاف عالي النقاء. مناسب للحلويات والمكسرات والصوصات. الصينية والورد اللي في الصورة مش جزء من الطقم.": "Set of six rose-shaped glass bowls with a ribbed design in clear high-clarity glass. Good for sweets, nuts and sauces. The tray and flowers in the picture are not part of the set."
 };
