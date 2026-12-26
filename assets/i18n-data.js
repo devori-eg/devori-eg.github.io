@@ -3973,5 +3973,7 @@ window.DVI18N_SENT = {
 "طقم ٦ بولات وردة زجاجية بتصميم مضلع، زجاج شفاف عالي النقاء. مناسب للحلويات والمكسرات والصوصات. الصينية والورد اللي في الصورة مش جزء من الطقم.": "Set of six rose-shaped glass bowls with a ribbed design in clear high-clarity glass. Good for sweets, nuts and sauces. The tray and flowers in the picture are not part of the set.",
 "باسكت تخزين مقاس 35×40 سم، مطبوع على وشه رسمة كرتونية.": "A 35×40 cm storage basket with a cartoon print on the front.",
 "باسكت تخزين مربع كبير مقاس 50×40×48 سم، مطبوع على وشه رسمة كرتونية.": "A large square 50×40×48 cm storage basket with a cartoon print on the front.",
-"بتتحط في الأوضة أو المكتب. اللون بيتأكد معاك بالتليفون قبل الشحن.": "Goes in a room or an office. The colour is confirmed with you by phone before shipping."
+"بتتحط في الأوضة أو المكتب. اللون بيتأكد معاك بالتليفون قبل الشحن.": "Goes in a room or an office. The colour is confirmed with you by phone before shipping.",
+"منظم درج معالق خشب موسكي ٧ خانات مع حامل سكاكين": "Wooden cutlery drawer organizer, 7 compartments, with a knife holder",
+"منظم درج المعالق الخشب بالحجم الكبير، ٧ خانات، مقاس ٥٥ × ٤٣ × ٥ سم، ومعاه حامل سكاكين خشب منفصل. الخانات تنفع للمعالق والشوك والسكاكين، وسهلة التنظيف.": "Large wooden cutlery drawer organizer, 7 compartments, 55 x 43 x 5 cm, with a separate wooden knife holder. The compartments take spoons, forks and knives, and wipe clean."
 };
