@@ -3979,5 +3979,7 @@ window.DVI18N_SENT = {
 "طقم منظمات شنط سفر ٧ قطع ووتر بروف": "Seven-piece waterproof travel organizer set",
 "طقم ٧ قطع لتنظيم شنطة السفر: شنطة بحبل، وشنط بمقاسات مختلفة، وأكياس صغيرة. خامة ووتر بروف.": "A seven-piece set for packing a suitcase: a drawstring bag, bags in different sizes and small pouches. Waterproof.",
 "بوتي أطفال سفر ٣ في ١": "3-in-1 travel potty for children",
-"بوتي أطفال ٣ في ١: بيشتغل بوتي مستقل بأرجل، وبيتحول لقطعة تتثبت على التوالتة. مناسب للسفر.": "A 3-in-1 travel potty: it works as a standalone potty on its legs and turns into a seat that fits the toilet."
+"بوتي أطفال ٣ في ١: بيشتغل بوتي مستقل بأرجل، وبيتحول لقطعة تتثبت على التوالتة. مناسب للسفر.": "A 3-in-1 travel potty: it works as a standalone potty on its legs and turns into a seat that fits the toilet.",
+"ووك ستانلس ٣٤ سم بغطاء زجاج": "Stainless steel wok, 34 cm, with a glass lid",
+"ووك ستانلس مقاس ٣٤ سم بغطاء زجاج، والوش الداخلي بنقشة خلية النحل، ومقابضه ستانلس.": "A 34 cm stainless steel wok with a glass lid, a honeycomb pattern on the inside and stainless handles."
 };
