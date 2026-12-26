@@ -3975,5 +3975,9 @@ window.DVI18N_SENT = {
 "باسكت تخزين مربع كبير مقاس 50×40×48 سم، مطبوع على وشه رسمة كرتونية.": "A large square 50×40×48 cm storage basket with a cartoon print on the front.",
 "بتتحط في الأوضة أو المكتب. اللون بيتأكد معاك بالتليفون قبل الشحن.": "Goes in a room or an office. The colour is confirmed with you by phone before shipping.",
 "منظم درج معالق خشب موسكي ٧ خانات مع حامل سكاكين": "Wooden cutlery drawer organizer, 7 compartments, with a knife holder",
-"منظم درج المعالق الخشب بالحجم الكبير، ٧ خانات، مقاس ٥٥ × ٤٣ × ٥ سم، ومعاه حامل سكاكين خشب منفصل. الخانات تنفع للمعالق والشوك والسكاكين، وسهلة التنظيف.": "Large wooden cutlery drawer organizer, 7 compartments, 55 x 43 x 5 cm, with a separate wooden knife holder. The compartments take spoons, forks and knives, and wipe clean."
+"منظم درج المعالق الخشب بالحجم الكبير، ٧ خانات، مقاس ٥٥ × ٤٣ × ٥ سم، ومعاه حامل سكاكين خشب منفصل. الخانات تنفع للمعالق والشوك والسكاكين، وسهلة التنظيف.": "Large wooden cutlery drawer organizer, 7 compartments, 55 x 43 x 5 cm, with a separate wooden knife holder. The compartments take spoons, forks and knives, and wipe clean.",
+"طقم منظمات شنط سفر ٧ قطع ووتر بروف": "Seven-piece waterproof travel organizer set",
+"طقم ٧ قطع لتنظيم شنطة السفر: شنطة بحبل، وشنط بمقاسات مختلفة، وأكياس صغيرة. خامة ووتر بروف.": "A seven-piece set for packing a suitcase: a drawstring bag, bags in different sizes and small pouches. Waterproof.",
+"بوتي أطفال سفر ٣ في ١": "3-in-1 travel potty for children",
+"بوتي أطفال ٣ في ١: بيشتغل بوتي مستقل بأرجل، وبيتحول لقطعة تتثبت على التوالتة. مناسب للسفر.": "A 3-in-1 travel potty: it works as a standalone potty on its legs and turns into a seat that fits the toilet."
 };
