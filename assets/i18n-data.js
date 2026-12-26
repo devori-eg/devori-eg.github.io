@@ -4001,5 +4001,7 @@ window.DVI18N_SENT = {
 "طقم ٥ علب تخزين أكريليك بأغطية محكمة ٢.٣ لتر إلى ١٨ لتر": "Set of 5 acrylic storage jars with airtight lids, 2.3 to 18 litres",
 "طقم ٥ علب تخزين أكريليك بأغطية محكمة الغلق بمقبض، ومقاساتها ٢.٣ لتر و٣.٨ لتر و٦.٥ لتر و١١ لتر و١٨ لتر. ينفع للبقوليات والمكرونة والبن في المطبخ أو الثلاجة.": "Five acrylic storage jars with airtight knobbed lids, 2.3, 3.8, 6.5, 11 and 18 litres. For pulses, pasta and coffee in the kitchen or the fridge.",
 "طقم بولات زجاج شفاف ١٢ و١٤ و١٧ سم": "Clear glass bowls, 12, 14 and 17 cm",
-"بولات زجاج شفاف للتقديم، ٣ مقاسات: ١٢ سم ٦ بولات، و١٤ سم ٦ بولات، و١٧ سم ٤ بولات.": "Clear glass serving bowls in three sizes: 12 cm (6 bowls), 14 cm (6 bowls) and 17 cm (4 bowls)."
+"بولات زجاج شفاف للتقديم، ٣ مقاسات: ١٢ سم ٦ بولات، و١٤ سم ٦ بولات، و١٧ سم ٤ بولات.": "Clear glass serving bowls in three sizes: 12 cm (6 bowls), 14 cm (6 bowls) and 17 cm (4 bowls).",
+"طقم تمرية زجاج ٦ كوبايات بستاند ذهبي": "Glass tamriya set: date tray with dome lid, six cups and a gold stand",
+"طقم التمرية: صينية زجاج بقبة هرمية ومسكتين ذهبيتين، و٦ كوبايات زجاج بحواف ذهبية، وستاند ذهبي. التمر واللبن اللي في الصور للعرض بس، مش جزء من اللي بيوصل.": "A glass date tray with a pyramid lid and gold handles, six gold-rimmed glasses and a gold stand. The dates and milk in the photos are styling only, not part of what arrives."
 };
