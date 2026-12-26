@@ -3985,5 +3985,15 @@ window.DVI18N_SENT = {
 "طقم ٦ أكواب زجاج كريستال مموج ٢١٥ مل": "Set of 6 hammered crystal glass tumblers, 215 ml",
 "طقم ٦ أكواب زجاج كريستال مموج سعة ٢١٥ مل، بلونين: عسلي وفاميه. ينفع للعصائر والمشروبات الباردة والاستخدام اليومي.": "A set of six hammered crystal glass tumblers, 215 ml, in two colours: honey and smoky.",
 "مج زجاج دبدوب بغطاء سيليكون وشفاطة": "Teddy bear glass mug with a silicone lid and a straw",
-"مج زجاج على شكل دبدوب بغطاء سيليكون وشفاطة. بيستخدم على سفرة الفطار وفي المكتب. الصورة فيها اللونين.": "A glass mug shaped like a teddy bear, with a silicone lid and a straw. The photo shows both colours."
+"مج زجاج على شكل دبدوب بغطاء سيليكون وشفاطة. بيستخدم على سفرة الفطار وفي المكتب. الصورة فيها اللونين.": "A glass mug shaped like a teddy bear, with a silicone lid and a straw. The photo shows both colours.",
+"حلة تحمير بباسكت وغطاء زجاج": "Frying pot with a basket and a glass lid",
+"حلة تحمير ٣ لتر بغطاء زجاج": "Frying pot, 3 L, with a glass lid",
+"حلة تحمير ٣ لتر بباسكت": "Frying pot, 3 L, with a basket",
+"صينية مافن غير لاصقة ٦ عيون": "Non-stick muffin tray, 6 cups",
+"صينية توست وكيك غير لاصقة": "Non-stick toast and cake tray",
+"غطاء بديل لمج حراري بيد ومصاصة": "Replacement lid for a handled travel mug with a straw",
+"مج ترمس ستانلس ٨٩٠ مل بيد": "Stainless steel travel mug, 890 ml, with a handle",
+"مج ترمس ستانلس ٨٩٠ مل بغطا ومقبض، والطبعة اللي على الجسم جزء من تصميمه.": "مج ترمس ستانلس ٨٩٠ مل بغطا ومقبض، والطبعة اللي على الجسم جزء من تصميمه.",
+"طقم ٢ مج بورسلين بنقشة كابلز وبرسمة كارتون": "Set of 2 porcelain mugs, cable-knit pattern with a cartoon print",
+"طقم ٢ مج بورسلين بنقشة كابلز وبرسمة كارتون، ٢ قطعة.": "طقم ٢ مج بورسلين بنقشة كابلز وبرسمة كارتون، ٢ قطعة."
 };
