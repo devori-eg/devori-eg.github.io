@@ -4003,5 +4003,7 @@ window.DVI18N_SENT = {
 "طقم بولات زجاج شفاف ١٢ و١٤ و١٧ سم": "Clear glass bowls, 12, 14 and 17 cm",
 "بولات زجاج شفاف للتقديم، ٣ مقاسات: ١٢ سم ٦ بولات، و١٤ سم ٦ بولات، و١٧ سم ٤ بولات.": "Clear glass serving bowls in three sizes: 12 cm (6 bowls), 14 cm (6 bowls) and 17 cm (4 bowls).",
 "طقم تمرية زجاج ٦ كوبايات بستاند ذهبي": "Glass tamriya set: date tray with dome lid, six cups and a gold stand",
-"طقم التمرية: صينية زجاج بقبة هرمية ومسكتين ذهبيتين، و٦ كوبايات زجاج بحواف ذهبية، وستاند ذهبي. التمر واللبن اللي في الصور للعرض بس، مش جزء من اللي بيوصل.": "A glass date tray with a pyramid lid and gold handles, six gold-rimmed glasses and a gold stand. The dates and milk in the photos are styling only, not part of what arrives."
+"طقم التمرية: صينية زجاج بقبة هرمية ومسكتين ذهبيتين، و٦ كوبايات زجاج بحواف ذهبية، وستاند ذهبي. التمر واللبن اللي في الصور للعرض بس، مش جزء من اللي بيوصل.": "A glass date tray with a pyramid lid and gold handles, six gold-rimmed glasses and a gold stand. The dates and milk in the photos are styling only, not part of what arrives.",
+"طقم ٣ صواني بورسلين للفرن والتقديم ٣٢ و٢٧ و٢٥ سم": "Set of 3 porcelain baking and serving dishes, 32, 27 and 25 cm",
+"طقم ٣ صواني بورسلين بأيدي ليلك ورسمة توليب، مقاساتها ٣٢ و٢٧ و٢٥ سم، ومن الفرن للسفرة على طول. اللي بيوصل هو الصواني التلاتة، والصينية المليانة في الصور للعرض بس.": "Three porcelain baking dishes with lilac handles and a tulip print, 32, 27 and 25 cm, straight from the oven to the table. The set is the three dishes; the filled one in the photos is styling."
 };
