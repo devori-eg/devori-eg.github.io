@@ -59,7 +59,12 @@
     strip.appendChild(tray);
     var note=document.createElement('a'); note.href=(/^\/p\//.test(location.pathname)?'../':'')+'shipping.html';
     note.textContent=en?'Below 999 EGP, shipping is shown at checkout.':'الشحن لأقل من ٩٩٩ بيظهر قبل تأكيد الطلب.';
-    strip.appendChild(note); h1.after(strip); paint();
+    strip.appendChild(note); h1.after(strip);
+    /* on pages with a size or colour picker the option row moves up under the title,
+       so it is never the thing the sticky buy bar covers on a phone. */
+    var pick = document.querySelector('.colourpick');
+    if (pick && pick.parentNode === h1.parentNode) h1.after(pick);
+    paint();
     window.addEventListener('pageshow',paint);
   }
   function start() { mount();

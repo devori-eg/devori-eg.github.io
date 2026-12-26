@@ -649,3 +649,6 @@ html[dir=ltr] body{text-align:left}
 .checkbefore h2{margin:0 0 6px;font-size:15px;line-height:1.4;font-weight:700;color:var(--ink)}
 .checkbefore p{margin:0;font-size:14px;line-height:1.75;color:var(--ink)}
 .checkbefore a{color:var(--accent,#8a5a3b)}
+
+/* variant pages: the option row sits under the title, clear of the sticky buy bar */
+body.has-picks main > .colourpick{margin:8px 0 10px}
