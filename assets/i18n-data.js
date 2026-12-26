@@ -4005,5 +4005,15 @@ window.DVI18N_SENT = {
 "طقم تمرية زجاج ٦ كوبايات بستاند ذهبي": "Glass tamriya set: date tray with dome lid, six cups and a gold stand",
 "طقم التمرية: صينية زجاج بقبة هرمية ومسكتين ذهبيتين، و٦ كوبايات زجاج بحواف ذهبية، وستاند ذهبي. التمر واللبن اللي في الصور للعرض بس، مش جزء من اللي بيوصل.": "A glass date tray with a pyramid lid and gold handles, six gold-rimmed glasses and a gold stand. The dates and milk in the photos are styling only, not part of what arrives.",
 "طقم ٣ صواني بورسلين للفرن والتقديم ٣٢ و٢٧ و٢٥ سم": "Set of 3 porcelain baking and serving dishes, 32, 27 and 25 cm",
-"طقم ٣ صواني بورسلين بأيدي ليلك ورسمة توليب، مقاساتها ٣٢ و٢٧ و٢٥ سم، ومن الفرن للسفرة على طول. اللي بيوصل هو الصواني التلاتة، والصينية المليانة في الصور للعرض بس.": "Three porcelain baking dishes with lilac handles and a tulip print, 32, 27 and 25 cm, straight from the oven to the table. The set is the three dishes; the filled one in the photos is styling."
+"طقم ٣ صواني بورسلين بأيدي ليلك ورسمة توليب، مقاساتها ٣٢ و٢٧ و٢٥ سم، ومن الفرن للسفرة على طول. اللي بيوصل هو الصواني التلاتة، والصينية المليانة في الصور للعرض بس.": "Three porcelain baking dishes with lilac handles and a tulip print, 32, 27 and 25 cm, straight from the oven to the table. The set is the three dishes; the filled one in the photos is styling.",
+"طقم ٦ كوبايات زجاج مخدد بحواف ذهبية مع ٦ صحون": "Set of 6 fluted glass cups with gold rims and 6 saucers",
+"٦ كوبايات زجاج مخدد بحواف ذهبية، ومعاهم ٦ صحون زجاج بنفس الرسمة. الصورة فيها كوباية وصحن واحد للعرض بس، واللي بيوصل الطقم كامل ٦ كوبايات و٦ صحون. التمر والمكسرات والفانوس اللي في الصورة ديكور.": "Six fluted glass cups with gold rims, with six matching glass saucers. The photo shows one cup and one saucer; what arrives is the full set of six and six. The dates, nuts and lantern in the photo are styling.",
+"طقم ٦ مجات زجاج مطفي بحواف ذهبية ٣٠٠ مل": "Set of 6 matt glass mugs with gold rims, 300 ml",
+"طقم ٦ مجات زجاج مطفي بحواف ذهبية، سعة ٣٠٠ مل. البراد والشاي اللي في الصورة مش جزء من الطقم.": "Six matt glass mugs with gold rims, 300 ml each. The teapot and the tea in the photo are not part of the set.",
+"برطمانات توابل زجاج ١٥٠ مل بأغطية أكاسيا": "150 ml glass spice jars with acacia lids, 12 or 24 pieces",
+"برطمانات توابل زجاج ١٥٠ مل بأغطية أكاسيا محكمة، ١٢ قطعة أو ٢٤ قطعة. اللي بيوصل البرطمانات بأغطيتها، والحاجات التانية اللي في الصورة مش جزء من الطقم.": "Glass spice jars of 150 ml with airtight acacia lids, in a set of 12 or 24. The jars with their lids are what arrives; the other items in the photo are not part of the set.",
+"طقم ٣ صواني زجاج للفرن برسمة كريز ١.٥ و٢ و٣ لتر": "Set of 3 rectangular glass baking dishes with a cherry print, 1.5, 2 and 3 litres",
+"طقم ٣ صواني زجاج شفاف للفرن برسمة كريز، سعاتها ١.٥ و٢ و٣ لتر.": "Three clear glass baking dishes with a cherry print, 1.5, 2 and 3 litres.",
+"ستاند خشب ٣٤ سم ب٣ عبارات رمضان معدنية": "Wooden stand 34 cm with three Ramadan metal phrases",
+"ستاند خشب بطول ٣٤ سم، ومعاه ٣ عبارات معدنية بتتبدل عليه: رمضان كريم، وأهلاً رمضان، وكل عام وأنتم بخير.": "A 34 cm wooden stand with three metal phrases that swap on it: Ramadan Kareem, Ahlan Ramadan, and Kol Aam Wa Entom Bekheir."
 };
