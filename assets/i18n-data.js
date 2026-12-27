@@ -4019,5 +4019,9 @@ window.DVI18N_SENT = {
 "طقم ٦ كاسات زجاج مضلع بحواف ذهبية وقاعدة مدورة": "Set of 6 faceted glass dessert cups with gold rims",
 "طقم ٦ كاسات زجاج مضلع بحواف ذهبية وقواعد مدورة، مناسبة للحلويات والمثلجات. الحلويات والفستق والورد اللي في الصورة للعرض بس، واللي بيوصل ٦ كاسات.": "Six faceted glass cups with gold rims on round feet, for desserts and ice cream. The dessert, pistachios and flowers in the photo are styling; what arrives is the six cups.",
 "طقم ٧ قطع زجاج عسلي دورق ١.٥ لتر و٦ كوبات بغطاء ذهبي": "Seven-piece honey glass water set, 1.5 litre jug with gold lid and six cups",
-"طقم ٧ قطع زجاج عسلي: دورق ١.٥ لتر بغطاء ومقبض ذهبي، و٦ كوبات بنفس الخامة والتضليع.": "A seven-piece honey-coloured glass set: a 1.5 litre jug with a gold lid and gold handle, and six cups in the same glass and ribbing."
+"طقم ٧ قطع زجاج عسلي: دورق ١.٥ لتر بغطاء ومقبض ذهبي، و٦ كوبات بنفس الخامة والتضليع.": "A seven-piece honey-coloured glass set: a 1.5 litre jug with a gold lid and gold handle, and six cups in the same glass and ribbing.",
+"سلسلة ليد ١٠٠ لمبة ١٠ متر بإضاءة دافئة": "LED string, 100 bulbs, 10 metres, warm light",
+"سلسلة ليد ١٠٠ لمبة وطولها ١٠ متر تقريباً، بإضاءة دافئة وسلك تقيل وفيشتين، ومعاها وحدة تحكم في طريقة الإضاءة. مناسبة للبلكونة والمساحات الكبيرة.": "A 100-bulb LED string about 10 metres long, warm light, heavy wire and two plugs, with a controller for the lighting mode. Good for a balcony or a large space.",
+"زجاجة بلاستيك برسومات رمضان، قطعة واحدة بتصميم من اختيارك": "Clear plastic bottle printed with Ramadan designs, one bottle, your choice of design",
+"قطعة واحدة، والتصميم اللي تختاره من التلاتة. زجاجة بلاستيك شفاف برسومات رمضان: هلال ونجوم وكلمة رمضان، خفيفة على الإيد وتنفع مياه وعصير على السفرة.": "One bottle, and you pick the design out of the three. A clear plastic bottle printed with Ramadan designs - a crescent, stars and the word Ramadan - light in the hand, for water or juice on the table."
 };
