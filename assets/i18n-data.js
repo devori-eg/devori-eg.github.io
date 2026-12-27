@@ -4033,5 +4033,7 @@ window.DVI18N_SENT = {
 "طبق فاكهة زجاج مرايا بإطار دهبي محفور ومقبض مقوّس": "Mirrored crystal fruit plate in an openwork gold frame with an arched handle",
 "طبق فاكهة زجاج مرايا بإطار دهبي مخرّم ومقبض مقوّس على شكل قوس بأطراف ورد، بأربع رجلين. الفواكه اللي في الصورة للعرض بس.": "A mirrored crystal fruit plate in an openwork gold frame, with an arched handle finished in flowers and four little feet. The fruit in the photo is styling only.",
 "زينة رمضان جولد ٧ قطع هلال ونجمة ودرويش وفوانيس": "Gold Ramadan garland, 7 cut shapes: two crescents, a star, a dervish and three lanterns",
-"سبع قطع جولد مقصوصة: هلالين، ونجمة، ودرويش، وتلات فوانيس، معلّقة على حبل جولد، وكلها بتفاصيل مخرّمة بتلمع مع النور.": "Seven gold cut-out shapes: two crescents, a star, a dervish and three lanterns, hung on a gold cord, all with pierced detail that catches the light."
+"سبع قطع جولد مقصوصة: هلالين، ونجمة، ودرويش، وتلات فوانيس، معلّقة على حبل جولد، وكلها بتفاصيل مخرّمة بتلمع مع النور.": "Seven gold cut-out shapes: two crescents, a star, a dervish and three lanterns, hung on a gold cord, all with pierced detail that catches the light.",
+"طقم ٣ صواني تقديم ميلامين بأربع تصاميم، التصميم من اختيارك": "Set of three melamine serving trays, four designs to choose from",
+"طقم ٣ قطع ملامين خامة تقيلة ومتينة، مقاسات مختلفة بتركب جوه بعض، تنفع للتقديم والضيافة وسهلة التنظيف. متاح ٤ تصاميم، والصور بتوضح منهم الفيونكة والكريز. تحب أنهي تصميم؟ اكتبه في خانة الملاحظات (اختياري) في صفحة الطلب.": "Three heavy-duty melamine trays in three nesting sizes, for serving and guests, easy to clean. Four designs available; write the one you want in the notes field on the order page."
 };
