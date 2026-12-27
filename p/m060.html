@@ -48,7 +48,7 @@
 <button class="fav big" type="button" data-fav="m060" aria-label="ضيف للمفضلة">♡</button>
 </div>
 <p class="desc">بتستخدم في تصفية الزيت بعد التحمير. بتتطبخ فيها البطاطس والسمك.</p>
-<p class="price"><s>400 جنيه</s> 320 جنيه</p>
+<div class="colourpick sizepick" role="group" aria-label="اختر الخامة"><span class="clabel">الخامة</span><button type="button" class="cchip is-on" data-size="ستانلس" data-price="320" data-strike="400" data-photo="../assets/photos/m060-2.jpg"><img src="../assets/photos/s/m060-2.jpg" alt="" width="18" height="18" style="width:18px;height:18px;border-radius:4px;object-fit:cover;vertical-align:-4px;margin-left:5px">ستانلس</button><button type="button" class="cchip" data-size="نحاسي" data-price="310" data-strike="388" data-photo="../assets/photos/m060-3.jpg"><img src="../assets/photos/s/m060-3.jpg" alt="" width="18" height="18" style="width:18px;height:18px;border-radius:4px;object-fit:cover;vertical-align:-4px;margin-left:5px">نحاسي</button></div><p class="price"><s>400 جنيه</s> 320 جنيه</p>
 <p class="eta" id="eta" hidden></p>
 <p class="colourline">اللون بيتأكد معاكي بالتليفون قبل الشحن</p>
 <p class="stock"><span class="dot"></span>متاح للطلب</p>
@@ -244,3 +244,35 @@
 <script defer src="../assets/i18n-ui.js?v=ac87f332"></script>
 <script defer src="../assets/i18n.js?v=665b7997"></script>
 <script defer src="../assets/analytics.js?v=4f11bfa9"></script>
+<script>
+(function () {
+  var PID = document.body.getAttribute('data-pid') || '';
+  function apply(ch) {
+    var size = ch.getAttribute('data-size') || '';
+    var price = parseInt(ch.getAttribute('data-price'), 10) || 0;
+    var strike = parseInt(ch.getAttribute('data-strike'), 10) || 0;
+    var money = price + ' جنيه';
+    var html = strike > price ? '<s>' + strike + ' جنيه</s> ' + money : money;
+    var pp = document.querySelector('p.price'); if (pp) { pp.innerHTML = html; }
+    var bp = document.querySelector('.barprice'); if (bp) { bp.innerHTML = html; }
+    var ph = ch.getAttribute('data-photo') || '';
+    var btns = document.querySelectorAll('[data-add="' + PID + '"]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute('data-price', price);
+      btns[i].setAttribute('data-pricetext', money);
+      if (size) { btns[i].setAttribute('data-size', size); }
+      if (ph) { btns[i].setAttribute('data-photo', ph); }
+    }
+  }
+  window.DVApplySize = apply;
+  document.addEventListener('click', function (ev) {
+    var ch = ev.target.closest ? ev.target.closest('.sizepick .cchip') : null;
+    if (!ch) { return; }
+    ev.preventDefault();
+    var sibs = ch.parentNode.querySelectorAll('.cchip');
+    for (var j = 0; j < sibs.length; j++) { sibs[j].classList.remove('is-on'); }
+    ch.classList.add('is-on');
+    apply(ch);
+  }, true);
+})();
+</script>
