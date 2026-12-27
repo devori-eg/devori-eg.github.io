@@ -4055,5 +4055,7 @@ window.DVI18N_SENT = {
 "طقم ٦ مجات زجاج عسلي بنقشة وردة بارزة ٢٧٠ مل": "Set of 6 honey amber glass mugs with a raised rose relief, 270 ml",
 "طقم ٦ مجات زجاج بلون عسلي دافي، وكل مج وشه ماليان نقشة وردة بارزة هي اللي بتميزه، سعة ٢٧٠ مل، وينفع للمشروبات الساخنة والباردة.": "Set of six honey amber glass mugs, each with a raised rose relief across the front, 270 ml, for hot and cold drinks.",
 "طقم ٤ علب لانش بوكس ستانلس ٣٠٤ بأغطية حمراء وشنطة": "Set of 4 stainless steel lunch boxes with red lids and a zip bag",
-"طقم ٤ علب لانش بوكس بتصميم كريز، كل علبة بغطاء أحمر بيتقفل محكم، والعلب من الداخل استانلس ستيل ٣٠٤، وبييجوا في شنطة مبطنة بسوستة ومقبض، للشغل والجامعة والخروجات.": "Set of four lunch boxes with red screw lids and a cherry print, stainless steel SUS 304 inside, in a lined zip bag."
+"طقم ٤ علب لانش بوكس بتصميم كريز، كل علبة بغطاء أحمر بيتقفل محكم، والعلب من الداخل استانلس ستيل ٣٠٤، وبييجوا في شنطة مبطنة بسوستة ومقبض، للشغل والجامعة والخروجات.": "Set of four lunch boxes with red screw lids and a cherry print, stainless steel SUS 304 inside, in a lined zip bag.",
+"منظم أدراج ببيج بورد للأطباق والبولات والأغطية": "Drawer pegboard organizer for plates, bowls and lids, 47.3 x 49.3 cm",
+"منظم أدراج ببيج بورد بيوقف الأطباق والبولات والأغطية واقفة بين الدبابيس بدل ما يتراكموا فوق بعض. لوح البيج ٤٧٫٣ × ٤٩٫٣ سم والدبابيس ١٣٫٢ سم.": "Pegboard drawer organizer that holds plates, bowls and lids upright between the pegs. The board is 47.3 x 49.3 cm and the pegs are 13.2 cm."
 };
