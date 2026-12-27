@@ -4045,5 +4045,7 @@ window.DVI18N_SENT = {
 "طقم صواني فرن جرانيت دائرية عميقة": "Set of deep round granite oven trays",
 "طقم صواني فرن دائرية عميقة من طبقات جرانيت مش لازقة، خامة تقيلة وسُمك من ٥ لـ٦ مم ومقاومة للحرارة. الصورة بتوضح تلات صواني بتركب جوه بعض.": "Deep round oven trays in non-stick granite layers, heavy, 5 to 6 mm thick and heat resistant. The photo shows three trays nesting inside each other.",
 "منظم حمام أكريليك ٢٧×١٤ سم بدابل فيس": "Acrylic bathroom organizer, 27 x 14 cm",
-"منظم حمام أكريليك مقاس ٢٧×١٤ سم، بيركب على الحيطة بالدابل فيس اللي معاه من غير خروم.": "Acrylic bathroom organizer, 27 by 14 cm, mounts on the wall with the double-face tape included, no drilling."
+"منظم حمام أكريليك مقاس ٢٧×١٤ سم، بيركب على الحيطة بالدابل فيس اللي معاه من غير خروم.": "Acrylic bathroom organizer, 27 by 14 cm, mounts on the wall with the double-face tape included, no drilling.",
+"فصاصة زيتون وكرز وبلح": "Cherry, olive and date pitter",
+"فصاصة يدوية للزيتون والكرز والبلح، بتشيل النواة واحدة واحدة، وملعقة الفصاصة بتلم النواة جواها. استانلس ستيل.": "Hand pitter for cherries, olives and dates, one fruit at a time, with a spoon bowl that catches the stone. Stainless steel."
 };
