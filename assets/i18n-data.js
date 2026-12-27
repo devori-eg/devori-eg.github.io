@@ -890,7 +890,7 @@ window.DVI18N_NAMES = {
 "منظم أدراج أكريليك شفاف ٥ خانات": "Clear acrylic drawer organiser, 5 slots",
 "باسكت بغطاء": "Basket with lid",
 "صفاية معالق بورسلين بحامل خشب": "Porcelain cutlery drainer with wooden stand",
-"طقم بولات زجاج شفاف للسناكس": "Clear glass snack bowl set",
+"طقم ٦ بولات زجاج شفاف للسناكس": "Set of 6 clear glass snack bowls",
 "طقم بولات زجاج بأطراف ذهبي ٦ قطع": "6-piece glass bowl set with gold edges",
 "باسكت غسيل كتان": "Linen laundry basket",
 "باسكت غسيل ووتر بروف": "Waterproof laundry basket",
