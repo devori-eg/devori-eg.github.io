@@ -4053,5 +4053,7 @@ window.DVI18N_SENT = {
 "طقم ٦ صواني زجاج بيضاوية بشكلين": "Six small oval glass dishes in two shapes, gift boxed",
 "طقم ٦ صواني زجاج بيضاوية صغيرة بشكلين، للمقبلات والجبن والحلويات، وبييجوا في علبة هدية مطبوعة.": "Six small oval glass dishes in two shapes, for dips, cheese and desserts, in a printed gift box.",
 "طقم ٦ مجات زجاج عسلي بنقشة وردة بارزة ٢٧٠ مل": "Set of 6 honey amber glass mugs with a raised rose relief, 270 ml",
-"طقم ٦ مجات زجاج بلون عسلي دافي، وكل مج وشه ماليان نقشة وردة بارزة هي اللي بتميزه، سعة ٢٧٠ مل، وينفع للمشروبات الساخنة والباردة.": "Set of six honey amber glass mugs, each with a raised rose relief across the front, 270 ml, for hot and cold drinks."
+"طقم ٦ مجات زجاج بلون عسلي دافي، وكل مج وشه ماليان نقشة وردة بارزة هي اللي بتميزه، سعة ٢٧٠ مل، وينفع للمشروبات الساخنة والباردة.": "Set of six honey amber glass mugs, each with a raised rose relief across the front, 270 ml, for hot and cold drinks.",
+"طقم ٤ علب لانش بوكس ستانلس ٣٠٤ بأغطية حمراء وشنطة": "Set of 4 stainless steel lunch boxes with red lids and a zip bag",
+"طقم ٤ علب لانش بوكس بتصميم كريز، كل علبة بغطاء أحمر بيتقفل محكم، والعلب من الداخل استانلس ستيل ٣٠٤، وبييجوا في شنطة مبطنة بسوستة ومقبض، للشغل والجامعة والخروجات.": "Set of four lunch boxes with red screw lids and a cherry print, stainless steel SUS 304 inside, in a lined zip bag."
 };
