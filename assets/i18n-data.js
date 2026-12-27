@@ -4047,5 +4047,9 @@ window.DVI18N_SENT = {
 "منظم حمام أكريليك ٢٧×١٤ سم بدابل فيس": "Acrylic bathroom organizer, 27 x 14 cm",
 "منظم حمام أكريليك مقاس ٢٧×١٤ سم، بيركب على الحيطة بالدابل فيس اللي معاه من غير خروم.": "Acrylic bathroom organizer, 27 by 14 cm, mounts on the wall with the double-face tape included, no drilling.",
 "فصاصة زيتون وكرز وبلح": "Cherry, olive and date pitter",
-"فصاصة يدوية للزيتون والكرز والبلح، بتشيل النواة واحدة واحدة، وملعقة الفصاصة بتلم النواة جواها. استانلس ستيل.": "Hand pitter for cherries, olives and dates, one fruit at a time, with a spoon bowl that catches the stone. Stainless steel."
+"فصاصة يدوية للزيتون والكرز والبلح، بتشيل النواة واحدة واحدة، وملعقة الفصاصة بتلم النواة جواها. استانلس ستيل.": "Hand pitter for cherries, olives and dates, one fruit at a time, with a spoon bowl that catches the stone. Stainless steel.",
+"طقم ٢ مج لاتيه زجاج ٣٦٠ مل بطبعة ولد وبنت": "Pair of 360 ml glass latte mugs with a boy and a girl print, gift boxed",
+"طقم ٢ مج لاتيه زجاج ٣٦٠ مل، واحد بطبعة ولد والتاني بطبعة بنت بتاج ورد، وبييجوا في علبة هدية.": "Pair of 360 ml glass latte mugs, one printed with a boy and one with a girl in flower crowns, in a gift box.",
+"طقم ٦ صواني زجاج بيضاوية بشكلين": "Six small oval glass dishes in two shapes, gift boxed",
+"طقم ٦ صواني زجاج بيضاوية صغيرة بشكلين، للمقبلات والجبن والحلويات، وبييجوا في علبة هدية مطبوعة.": "Six small oval glass dishes in two shapes, for dips, cheese and desserts, in a printed gift box."
 };
