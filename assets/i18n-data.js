@@ -4051,5 +4051,7 @@ window.DVI18N_SENT = {
 "طقم ٢ مج لاتيه زجاج ٣٦٠ مل بطبعة ولد وبنت": "Pair of 360 ml glass latte mugs with a boy and a girl print, gift boxed",
 "طقم ٢ مج لاتيه زجاج ٣٦٠ مل، واحد بطبعة ولد والتاني بطبعة بنت بتاج ورد، وبييجوا في علبة هدية.": "Pair of 360 ml glass latte mugs, one printed with a boy and one with a girl in flower crowns, in a gift box.",
 "طقم ٦ صواني زجاج بيضاوية بشكلين": "Six small oval glass dishes in two shapes, gift boxed",
-"طقم ٦ صواني زجاج بيضاوية صغيرة بشكلين، للمقبلات والجبن والحلويات، وبييجوا في علبة هدية مطبوعة.": "Six small oval glass dishes in two shapes, for dips, cheese and desserts, in a printed gift box."
+"طقم ٦ صواني زجاج بيضاوية صغيرة بشكلين، للمقبلات والجبن والحلويات، وبييجوا في علبة هدية مطبوعة.": "Six small oval glass dishes in two shapes, for dips, cheese and desserts, in a printed gift box.",
+"طقم ٦ مجات زجاج عسلي بنقشة وردة بارزة ٢٧٠ مل": "Set of 6 honey amber glass mugs with a raised rose relief, 270 ml",
+"طقم ٦ مجات زجاج بلون عسلي دافي، وكل مج وشه ماليان نقشة وردة بارزة هي اللي بتميزه، سعة ٢٧٠ مل، وينفع للمشروبات الساخنة والباردة.": "Set of six honey amber glass mugs, each with a raised rose relief across the front, 270 ml, for hot and cold drinks."
 };
