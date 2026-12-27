@@ -4037,5 +4037,13 @@ window.DVI18N_SENT = {
 "طقم ٣ صواني تقديم ميلامين بأربع تصاميم، التصميم من اختيارك": "Set of three melamine serving trays, four designs to choose from",
 "طقم ٣ قطع ملامين خامة تقيلة ومتينة، مقاسات مختلفة بتركب جوه بعض، تنفع للتقديم والضيافة وسهلة التنظيف. متاح ٤ تصاميم، والصور بتوضح منهم الفيونكة والكريز. تحب أنهي تصميم؟ اكتبه في خانة الملاحظات (اختياري) في صفحة الطلب.": "Three heavy-duty melamine trays in three nesting sizes, for serving and guests, easy to clean. Four designs available; write the one you want in the notes field on the order page.",
 "طقم ٦ استكانات شاي زجاج مدخن بحواف دهبي": "Set of six smoked-glass tea glasses with gold rims",
-"ست استكانات شاي زجاج مدخن بحواف دهبي، مقاس الاستكانة الصغيرة اللي الشاي بيتحط فيها. استكانات شاي مش مجات. الصينية والتمر والسكرية اللي في الصورة للعرض بس ومش جزء من الطقم.": "Six smoked-glass tea glasses with gold rims, the small glass tea is served in. They are tea glasses, not mugs. The tray, dates and sugar bowl in the photo are styling only and are not part of the set."
+"ست استكانات شاي زجاج مدخن بحواف دهبي، مقاس الاستكانة الصغيرة اللي الشاي بيتحط فيها. استكانات شاي مش مجات. الصينية والتمر والسكرية اللي في الصورة للعرض بس ومش جزء من الطقم.": "Six smoked-glass tea glasses with gold rims, the small glass tea is served in. They are tea glasses, not mugs. The tray, dates and sugar bowl in the photo are styling only and are not part of the set.",
+"طقم ٢ طواجن فرن جرانيت مستطيلة ٣٠ و٣٥ سم": "Set of two rectangular granite oven dishes, 30 and 35 cm",
+"طقم ٢ طواجن فرن جرانيت مستطيلة، مقاس ٣٠ و٣٥ سم، خامة تقيلة وجرانيت مش لازق، تنفع للبطاطس والسمك وأي حاجة في الفرن.": "Two rectangular granite oven dishes, 30 and 35 cm, heavy non-stick granite, for potatoes, fish and anything in the oven.",
+"طقم ٣ صواني جرانيت مدورة ٢٨ و٣٢ و٣٦ سم": "Set of three round granite trays, 28, 32 and 36 cm",
+"٣ صواني جرانيت مدورة بمقاس ٢٨ و٣٢ و٣٦ سم، تنفع للبيتزا والبسبوسة والتقديم. اللون بيتأكد مع الأوردر، ولو عايز لون معين اكتبه في خانة الملاحظات (اختياري) في صفحة الطلب.": "Three round granite trays, 28, 32 and 36 cm, for pizza, basbousa and serving. The colour is confirmed with the order; write the colour you want in the notes field on the order page.",
+"طقم صواني فرن جرانيت دائرية عميقة": "Set of deep round granite oven trays",
+"طقم صواني فرن دائرية عميقة من طبقات جرانيت مش لازقة، خامة تقيلة وسُمك من ٥ لـ٦ مم ومقاومة للحرارة. الصورة بتوضح تلات صواني بتركب جوه بعض.": "Deep round oven trays in non-stick granite layers, heavy, 5 to 6 mm thick and heat resistant. The photo shows three trays nesting inside each other.",
+"منظم حمام أكريليك ٢٧×١٤ سم بدابل فيس": "Acrylic bathroom organizer, 27 x 14 cm",
+"منظم حمام أكريليك مقاس ٢٧×١٤ سم، بيركب على الحيطة بالدابل فيس اللي معاه من غير خروم.": "Acrylic bathroom organizer, 27 by 14 cm, mounts on the wall with the double-face tape included, no drilling."
 };
