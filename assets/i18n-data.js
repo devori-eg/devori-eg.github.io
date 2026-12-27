@@ -4015,5 +4015,9 @@ window.DVI18N_SENT = {
 "طقم ٣ صواني زجاج للفرن برسمة كريز ١.٥ و٢ و٣ لتر": "Set of 3 rectangular glass baking dishes with a cherry print, 1.5, 2 and 3 litres",
 "طقم ٣ صواني زجاج شفاف للفرن برسمة كريز، سعاتها ١.٥ و٢ و٣ لتر.": "Three clear glass baking dishes with a cherry print, 1.5, 2 and 3 litres.",
 "ستاند خشب ٣٤ سم ب٣ عبارات رمضان معدنية": "Wooden stand 34 cm with three Ramadan metal phrases",
-"ستاند خشب بطول ٣٤ سم، ومعاه ٣ عبارات معدنية بتتبدل عليه: رمضان كريم، وأهلاً رمضان، وكل عام وأنتم بخير.": "A 34 cm wooden stand with three metal phrases that swap on it: Ramadan Kareem, Ahlan Ramadan, and Kol Aam Wa Entom Bekheir."
+"ستاند خشب بطول ٣٤ سم، ومعاه ٣ عبارات معدنية بتتبدل عليه: رمضان كريم، وأهلاً رمضان، وكل عام وأنتم بخير.": "A 34 cm wooden stand with three metal phrases that swap on it: Ramadan Kareem, Ahlan Ramadan, and Kol Aam Wa Entom Bekheir.",
+"طقم ٦ كاسات زجاج مضلع بحواف ذهبية وقاعدة مدورة": "Set of 6 faceted glass dessert cups with gold rims",
+"طقم ٦ كاسات زجاج مضلع بحواف ذهبية وقواعد مدورة، مناسبة للحلويات والمثلجات. الحلويات والفستق والورد اللي في الصورة للعرض بس، واللي بيوصل ٦ كاسات.": "Six faceted glass cups with gold rims on round feet, for desserts and ice cream. The dessert, pistachios and flowers in the photo are styling; what arrives is the six cups.",
+"طقم ٧ قطع زجاج عسلي دورق ١.٥ لتر و٦ كوبات بغطاء ذهبي": "Seven-piece honey glass water set, 1.5 litre jug with gold lid and six cups",
+"طقم ٧ قطع زجاج عسلي: دورق ١.٥ لتر بغطاء ومقبض ذهبي، و٦ كوبات بنفس الخامة والتضليع.": "A seven-piece honey-coloured glass set: a 1.5 litre jug with a gold lid and gold handle, and six cups in the same glass and ribbing."
 };
