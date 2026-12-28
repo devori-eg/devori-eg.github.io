@@ -4108,5 +4108,7 @@ window.DVI18N_SENT = {
 "سبحة خشب كبيرة بدلاية رمضان كريم": "Large wooden prayer beads with a Ramadan Kareem pendant",
 "سبحة من الخشب بحجم كبير جدا، بخرزات لونها كريمي وشرابة قطن، وفي آخرها دلاية خشب محفور عليها «رمضان كريم». الأشكال عشوائية حسب المتاح، واللي في الصورة واحد من الأشكال.": "Large wooden prayer beads with cream beads and a cotton tassel, finished with a wooden pendant cut with «Ramadan Kareem». The designs come at random depending on what is available, and the photo shows one of them.",
 "مج تقليب ذاتي استانلس ٤٠٠ مل": "Self-stirring stainless steel mug, 400 ml",
-"مج بتقليب ذاتي بماتور من الداخل وحافظ للحرارة، ينفع للنسكافيه والكابتشينو، وفيه خاصية تنظيف ذاتي. من جوه استانلس مختوم ٣٠٤ ومن بره بلاستيك قوي، سعته ٤٠٠ مل، وبيتشحن بوصلة يو إس بي.": "A self-stirring mug with a motor inside and a keep-warm body, for Nescafe and cappuccino, with a self-cleaning function. Stainless steel 304 inside, strong plastic outside, 400 ml, charged over USB."
+"مج بتقليب ذاتي بماتور من الداخل وحافظ للحرارة، ينفع للنسكافيه والكابتشينو، وفيه خاصية تنظيف ذاتي. من جوه استانلس مختوم ٣٠٤ ومن بره بلاستيك قوي، سعته ٤٠٠ مل، وبيتشحن بوصلة يو إس بي.": "A self-stirring mug with a motor inside and a keep-warm body, for Nescafe and cappuccino, with a self-cleaning function. Stainless steel 304 inside, strong plastic outside, 400 ml, charged over USB.",
+"بولة شوربة بورسلين بمسكتين كورة": "Porcelain soup bowl with ball handles",
+"بولة بورسلين بمسكتين كورة، بتضيف لمسة رقيقة لمطبخك وسفرتك. السعر للبولة الواحدة.": "A porcelain bowl with round ball handles, a soft touch for the kitchen and the table. The price is for one bowl."
 };
