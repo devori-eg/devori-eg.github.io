@@ -4089,5 +4089,7 @@ window.DVI18N_SENT = {
 "طاسة بشكل دبدوب غير لاصقة": "Bear-shaped non-stick mini frying pan",
 "طاسة ميني بشكل دبدوب بخامة غير لاصقة، مفيش حاجة بتلزق فيها. بتعملي البيض والبان كيك لأطفالك بشكل بيحبوه.": "A bear-shaped mini frying pan with a non-stick surface. For eggs and pancakes in a shape children love.",
 "طبق تقديم بورسلين على شكل مأذنة مقاسين": "Porcelain serving dish shaped like a minaret, two sizes",
-"طبق تقديم من البورسلين على شكل مأذنة، ينفع للياميش والتمور والمكسرات. متوفر في مقاسين: ٢٥ و٢٠ سم.": "A porcelain serving dish shaped like a minaret, for Eid treats, dates and nuts. Two sizes: 25 and 20 cm."
+"طبق تقديم من البورسلين على شكل مأذنة، ينفع للياميش والتمور والمكسرات. متوفر في مقاسين: ٢٥ و٢٠ سم.": "A porcelain serving dish shaped like a minaret, for Eid treats, dates and nuts. Two sizes: 25 and 20 cm.",
+"طقم ١٢ برطمان بهارات بأغطية بلون الخشب ورف منظم": "Set of 12 spice jars with wood-look lids on a rack",
+"طقم من ١٢ برطمان لحفظ وتنظيم البهارات، بتصميم شفاف بيبين اللي جواه، وأغطية محكمة الغلق بلون الخشب، ومزود برف منظم بيوفر مساحة في المطبخ. ضد الكسر، وسعة البرطمان ١٣٠ مل، والطقم معاه شريط ملصقات بأسماء البهارات.": "A set of 12 clear jars for storing and organising spices, with airtight wood-look lids and a rack that saves counter space. Shatterproof, 130 ml per jar, and the set comes with a sheet of spice-name stickers."
 };
