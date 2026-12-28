@@ -4111,5 +4111,9 @@ window.DVI18N_SENT = {
 "علبة مناديل خشب بشكل شخصية رمضان": "Wooden tissue box shaped like a Ramadan character",
 "علبة مناديل خشب بشكل شخصية رمضان، حجم كبير. متوفرة بحوالي ٤ شخصيات مختلفة، والسعر للعلبة الواحدة.": "A wooden tissue box shaped like a Ramadan character, large size. About four characters are available, and the price is for one box.",
 "طقم ٦ كوبايات زجاج سادة للشاي والعصير": "Set of six plain glass tumblers for tea and juice",
-"طقم ٦ كوبايات زجاج سادة للشاي والعصير، زجاج نقي. الصورة فيها كوبايتين من الطقم، والسعر للطقم كامل.": "A set of six plain glass tumblers for tea and juice, clear glass. The photo shows two of them, and the price is for the whole set."
+"طقم ٦ كوبايات زجاج سادة للشاي والعصير، زجاج نقي. الصورة فيها كوبايتين من الطقم، والسعر للطقم كامل.": "A set of six plain glass tumblers for tea and juice, clear glass. The photo shows two of them, and the price is for the whole set.",
+"استاند ديكور مضيء ٣ أشكال هلال ونجمة وفانوس": "Illuminated Ramadan decoration stand in three shapes: crescent, star and lantern",
+"استاند ديكور مضيء، معدن على حبل مكرمية وبسلك LED دافي. ٣ أشكال: هلال، نجمة، فانوس. القطعة الواحدة شكل واحد، والطقم فيه التلاتة، والسعر بيتغير حسب اختيارك.": "An illuminated decoration stand, metal on a braided rope cord with a warm LED wire. Three shapes: crescent, star and lantern. One piece is one shape, the set has all three, and the price changes with your choice.",
+"فاصل مصحف معدن حجم كبير": "Large metal Quran bookmark",
+"فاصل مصحف من المعدن بحجم كبير، بنقشة خط عربي مفرغة، وسلسلة صغيرة متصلة بطرفه.": "A large metal Quran bookmark with openwork Arabic calligraphy and a small chain attached to its end."
 };
