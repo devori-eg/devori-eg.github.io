@@ -4065,5 +4065,7 @@ window.DVI18N_SENT = {
 "منظم خبز وقهوة أسود دورين بدرج ولوح تقطيع ٤٠×٣٥×٢٥ سم": "Two-tier matte black bread and coffee organiser with a drawer, board and knife, 40x35x25 cm",
 "منظم خبز وقهوة أسود مطفي دورين مقاس ٤٠×٣٥×٢٥ سم، واجهاته زجاج، وفيه درج تحت بيتفتح على لوح تقطيع وسكينة.": "Two-tier matte black bread and coffee organiser, 40x35x25 cm, with glass fronts and a lower drawer that opens onto a wooden board and a knife.",
 "طقم مفرش سفرة بلاستيك ٣ قطع رول بشراشيب برسومات رمضان": "Three-piece printed plastic tablecloth set with Ramadan motifs, sold as a roll with fringes",
-"طقم مفرش سفرة بلاستيك ٣ قطع برسومات رمضان، الرول ملفوف وبشراشيب وسهل التقطيع، والطبعة لونين. بيتحط على السفرة في العزومات وبيوفر عليك تنظيفها.": "Three-piece printed plastic tablecloth set with Ramadan motifs, sold as a roll with fringes for easy cutting and a two-colour print. Goes over the table for big meals and saves cleaning it."
+"طقم مفرش سفرة بلاستيك ٣ قطع برسومات رمضان، الرول ملفوف وبشراشيب وسهل التقطيع، والطبعة لونين. بيتحط على السفرة في العزومات وبيوفر عليك تنظيفها.": "Three-piece printed plastic tablecloth set with Ramadan motifs, sold as a roll with fringes for easy cutting and a two-colour print. Goes over the table for big meals and saves cleaning it.",
+"علبة ٢٠ فوطة ميكروفيبر ٢٠×٢٠ سم بثلاث ألوان": "Box of 20 microfibre cloths, 20x20 cm, in three colours",
+"علبة فيها ٢٠ فوطة ميكروفيبر مقاس ٢٠×٢٠ سم، بثلاث ألوان: بمبي وأخضر فاتح وأزرق. بتنفع في تنظيف المطبخ والمواعين والأسطح وتنشيف الإيد.": "A box of 20 microfibre cloths, 20x20 cm, in three colours: pink, light sage and blue. For cleaning the kitchen, dishes and surfaces, and for drying hands."
 };
