@@ -4059,5 +4059,9 @@ window.DVI18N_SENT = {
 "منظم أدراج ببيج بورد للأطباق والبولات والأغطية": "Drawer pegboard organizer for plates, bowls and lids, 47.3 x 49.3 cm",
 "منظم أدراج ببيج بورد بيوقف الأطباق والبولات والأغطية واقفة بين الدبابيس بدل ما يتراكموا فوق بعض. لوح البيج ٤٧٫٣ × ٤٩٫٣ سم والدبابيس ١٣٫٢ سم.": "Pegboard drawer organizer that holds plates, bowls and lids upright between the pegs. The board is 47.3 x 49.3 cm and the pegs are 13.2 cm.",
 "طقم ٦ شوب زجاج ٣٩٠ مل بنقشة محفورة بعلبة هدية": "Set of 6 engraved glass tumblers, 390 ml, gift boxed",
-"طقم ٦ شوب زجاج نقي سعة ٣٩٠ مل، بنقشة هندسية محفورة في الزجاج نفسه، وبييجوا في علبة هدية.": "Set of six 390 ml clear glass tumblers with an engraved pattern, in a gift box."
+"طقم ٦ شوب زجاج نقي سعة ٣٩٠ مل، بنقشة هندسية محفورة في الزجاج نفسه، وبييجوا في علبة هدية.": "Set of six 390 ml clear glass tumblers with an engraved pattern, in a gift box.",
+"منظم مطبخ خشب دورين بواجهات زجاج مضلع ٤٠×٢٠×٣٥ سم": "Two-tier wooden kitchen organiser with ribbed glass fronts, 40x20x35 cm",
+"منظم مطبخ خشب دورين مقاس ٤٠×٢٠×٣٥ سم، الدور العلوي خزانة بواجهة زجاج مضلع بتشيل البرطمانات، والدور السفلي رف عليه مجات وأكياس شاي ورا باب زجاج بيتفتح لتحت.": "Two-tier wooden kitchen organiser, 40x20x35 cm: an upper cabinet with a ribbed glass front for jars, and a lower shelf for cups and tea bags behind a drop-down glass door.",
+"منظم خبز وقهوة أسود دورين بدرج ولوح تقطيع ٤٠×٣٥×٢٥ سم": "Two-tier matte black bread and coffee organiser with a drawer, board and knife, 40x35x25 cm",
+"منظم خبز وقهوة أسود مطفي دورين مقاس ٤٠×٣٥×٢٥ سم، واجهاته زجاج، وفيه درج تحت بيتفتح على لوح تقطيع وسكينة.": "Two-tier matte black bread and coffee organiser, 40x35x25 cm, with glass fronts and a lower drawer that opens onto a wooden board and a knife."
 };
