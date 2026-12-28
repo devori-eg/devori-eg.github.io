@@ -4095,5 +4095,7 @@ window.DVI18N_SENT = {
 "مج سيراميك بنقش بارز": "Ceramic mug with an embossed motif",
 "مج سيراميك بألوان باستيل هادية وتصميم أنيق بنقوش بارزة مميزة، متوفر بلونين.": "A ceramic mug in soft pastel colours with a raised, embossed motif. Available in two colours.",
 "سبورة تنظيم الشهر والأسبوع قطعتين": "Two-piece monthly and weekly planner board",
-"سبورة من قطعتين لتنظيم الشهر والأسبوع: جدول شهري وجدول أسبوعي، ومعاها ٦ أقلام بألوان مختلفة وبشاورة للمسح وحامل مغناطيسي للأقلام. قابلة لإعادة الاستخدام، وتنفع للبيت والمكتب والدراسة.": "A two-piece planner board: a monthly sheet and a weekly sheet, with six coloured pens, an eraser and a magnetic pen holder. Reusable, for home, office or study."
+"سبورة من قطعتين لتنظيم الشهر والأسبوع: جدول شهري وجدول أسبوعي، ومعاها ٦ أقلام بألوان مختلفة وبشاورة للمسح وحامل مغناطيسي للأقلام. قابلة لإعادة الاستخدام، وتنفع للبيت والمكتب والدراسة.": "A two-piece planner board: a monthly sheet and a weekly sheet, with six coloured pens, an eraser and a magnetic pen holder. Reusable, for home, office or study.",
+"علبة أكريليك مضلعة بغطاء غزالة ذهبي ٥٠٠ مل": "Ribbed acrylic box with a gold gazelle lid, 500 ml",
+"علبة أكريليك مضلعة بغطاء محكم عليه غزالة ذهبي، ٥٠٠ مل. تنفع للشوكولاتة والمكسرات والبونبوني والتوابل، وتدي شكل حلو على النيش أو السفرة أو المطبخ. متاحة بثلاثة ألوان: شفاف ورمادي وشامبين. الملعقة اللي في الصور مش جزء من العرض.": "A ribbed acrylic box with a tight lid topped with a gold gazelle, 500 ml. For chocolate, nuts, sweets or spices, for the shelf, table or kitchen. Comes in three colours: clear, grey and champagne. The spoon in the photos is not included."
 };
