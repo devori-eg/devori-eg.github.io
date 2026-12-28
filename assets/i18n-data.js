@@ -4087,5 +4087,7 @@ window.DVI18N_SENT = {
 "طبق تقديم بورسلين على شكل مأذنة ٢٥ سم": "Porcelain serving dish shaped like a minaret, 25 cm",
 "طبق تقديم من البورسلين على شكل مأذنة، ينفع للياميش والتمور والمكسرات. المقاس ٢٥ سم.": "A porcelain serving dish shaped like a minaret, for Eid treats, dates and nuts. 25 cm.",
 "طاسة بشكل دبدوب غير لاصقة": "Bear-shaped non-stick mini frying pan",
-"طاسة ميني بشكل دبدوب بخامة غير لاصقة، مفيش حاجة بتلزق فيها. بتعملي البيض والبان كيك لأطفالك بشكل بيحبوه.": "A bear-shaped mini frying pan with a non-stick surface. For eggs and pancakes in a shape children love."
+"طاسة ميني بشكل دبدوب بخامة غير لاصقة، مفيش حاجة بتلزق فيها. بتعملي البيض والبان كيك لأطفالك بشكل بيحبوه.": "A bear-shaped mini frying pan with a non-stick surface. For eggs and pancakes in a shape children love.",
+"طبق تقديم بورسلين على شكل مأذنة مقاسين": "Porcelain serving dish shaped like a minaret, two sizes",
+"طبق تقديم من البورسلين على شكل مأذنة، ينفع للياميش والتمور والمكسرات. متوفر في مقاسين: ٢٥ و٢٠ سم.": "A porcelain serving dish shaped like a minaret, for Eid treats, dates and nuts. Two sizes: 25 and 20 cm."
 };
