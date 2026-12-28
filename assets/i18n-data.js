@@ -93,7 +93,7 @@ window.DVI18N_NAMES = {
 "مبخرة هرمية حجرية": "Stone pyramid incense burner",
 "مبخرة بورسلين بخط عربي أبيض وأسود": "Porcelain incense burner with Arabic script, black and white",
 "فانوس مئذنة كريمي مضيء ٦٠ سم": "Cream minaret lantern, lit, 60 cm",
-"بلانشة تقطيع استانلس ستيل ٤٠ × ٣٠ سم": "Stainless steel cutting board 40 × 30 cm",
+"بلانشة تقطيع استانلس ستيل": "Stainless steel cutting board",
 "علبة مناديل بلاستيك بارز بغطاء خشب": "Tissue box with embossed plastic body and wooden lid",
 "برواز حائط ٢٠×٣٠ سم بواجهة زجاج": "Wall frame 20×30 cm with glass front",
 "منظم ركنة معدني للحائط أسود": "Black metal corner shelf for the wall",
