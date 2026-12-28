@@ -4107,5 +4107,9 @@ window.DVI18N_SENT = {
 "مج تقليب ذاتي استانلس ٤٠٠ مل": "Self-stirring stainless steel mug, 400 ml",
 "مج بتقليب ذاتي بماتور من الداخل وحافظ للحرارة، ينفع للنسكافيه والكابتشينو، وفيه خاصية تنظيف ذاتي. من جوه استانلس مختوم ٣٠٤ ومن بره بلاستيك قوي، سعته ٤٠٠ مل، وبيتشحن بوصلة يو إس بي.": "A self-stirring mug with a motor inside and a keep-warm body, for Nescafe and cappuccino, with a self-cleaning function. Stainless steel 304 inside, strong plastic outside, 400 ml, charged over USB.",
 "بولة شوربة بورسلين بمسكتين كورة": "Porcelain soup bowl with ball handles",
-"بولة بورسلين بمسكتين كورة، بتضيف لمسة رقيقة لمطبخك وسفرتك. السعر للبولة الواحدة.": "A porcelain bowl with round ball handles, a soft touch for the kitchen and the table. The price is for one bowl."
+"بولة بورسلين بمسكتين كورة، بتضيف لمسة رقيقة لمطبخك وسفرتك. السعر للبولة الواحدة.": "A porcelain bowl with round ball handles, a soft touch for the kitchen and the table. The price is for one bowl.",
+"علبة مناديل خشب بشكل شخصية رمضان": "Wooden tissue box shaped like a Ramadan character",
+"علبة مناديل خشب بشكل شخصية رمضان، حجم كبير. متوفرة بحوالي ٤ شخصيات مختلفة، والسعر للعلبة الواحدة.": "A wooden tissue box shaped like a Ramadan character, large size. About four characters are available, and the price is for one box.",
+"طقم ٦ كوبايات زجاج سادة للشاي والعصير": "Set of six plain glass tumblers for tea and juice",
+"طقم ٦ كوبايات زجاج سادة للشاي والعصير، زجاج نقي. الصورة فيها كوبايتين من الطقم، والسعر للطقم كامل.": "A set of six plain glass tumblers for tea and juice, clear glass. The photo shows two of them, and the price is for the whole set."
 };
