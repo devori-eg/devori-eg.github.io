@@ -4083,5 +4083,9 @@ window.DVI18N_SENT = {
 "ملعقة أرز سيليكون سطح منقط بمقبض واقف": "Silicone rice spoon with a dotted non-stick surface and a stand-up handle",
 "ملعقة أرز من السيليكون بسطح منقّط مانع للالتصاق، والمقبض بيقف عمودي على الرخامة من غير ما تحتاج حاجة تشيلها. السيليكون متين ومقاوم للحرارة وآمن مع الأكل السخن.": "A silicone rice spoon with a dotted non-stick surface. The handle stands upright on the counter. The silicone is durable, heat resistant and safe with hot food.",
 "بولة ستانلس بصمة دهبي ٤ مقاسات": "Hammered gold stainless steel bowl, four sizes",
-"بولة ستانلس ستيل بصمة باللون الدهبي، مقاومة للصدأ، وبتتحط جوه بعض في التخزين. متوفرة في ٤ مقاسات: ٢٥ و٢٠ و١٧ و١٥ سم، تنفع للسلطات والفواكه والتقديم على السفرة.": "A hammered stainless steel bowl in gold, rust resistant, nesting for storage. Four sizes: 25, 20, 17 and 15 cm, for salads, fruit and serving at the table."
+"بولة ستانلس ستيل بصمة باللون الدهبي، مقاومة للصدأ، وبتتحط جوه بعض في التخزين. متوفرة في ٤ مقاسات: ٢٥ و٢٠ و١٧ و١٥ سم، تنفع للسلطات والفواكه والتقديم على السفرة.": "A hammered stainless steel bowl in gold, rust resistant, nesting for storage. Four sizes: 25, 20, 17 and 15 cm, for salads, fruit and serving at the table.",
+"طبق تقديم بورسلين على شكل مأذنة ٢٥ سم": "Porcelain serving dish shaped like a minaret, 25 cm",
+"طبق تقديم من البورسلين على شكل مأذنة، ينفع للياميش والتمور والمكسرات. المقاس ٢٥ سم.": "A porcelain serving dish shaped like a minaret, for Eid treats, dates and nuts. 25 cm.",
+"طاسة بشكل دبدوب غير لاصقة": "Bear-shaped non-stick mini frying pan",
+"طاسة ميني بشكل دبدوب بخامة غير لاصقة، مفيش حاجة بتلزق فيها. بتعملي البيض والبان كيك لأطفالك بشكل بيحبوه.": "A bear-shaped mini frying pan with a non-stick surface. For eggs and pancakes in a shape children love."
 };
