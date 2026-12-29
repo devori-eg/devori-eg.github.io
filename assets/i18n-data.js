@@ -4238,5 +4238,11 @@ window.DVI18N_SENT = {
 "مج بورسلين بالكوستر ٣٠٠ مل": "Porcelain cup with a coaster, 300 ml",
 "مج بورسلين ٣٠٠ مل بالكوستر، قطعة فنية هاند ميد، وبييجي معاه كوستر بورسلين.": "A 300 ml handmade porcelain cup with a porcelain coaster.",
 "ستارة نجوم رمضان المضيئة بالشخصيات": "Lit Ramadan star curtain with characters",
-"ستارة نجوم بإضاءة دافئة، كل نجمة فيها شخصية كرتونية، ومعلقة على عصاية معدنية. الصورة فيها لانتيرون وهلال وتمر ونبات للتوضيح، مش جزء من الطقم.": "A curtain of stars with warm lights, each star holding a cartoon character, hung on a metal rod. The lantern, crescent, dates and plant in the photo are styling and are not part of the set."
+"ستارة نجوم بإضاءة دافئة، كل نجمة فيها شخصية كرتونية، ومعلقة على عصاية معدنية. الصورة فيها لانتيرون وهلال وتمر ونبات للتوضيح، مش جزء من الطقم.": "A curtain of stars with warm lights, each star holding a cartoon character, hung on a metal rod. The lantern, crescent, dates and plant in the photo are styling and are not part of the set.",
+"ميدالية فانوس هاند ميد": "Handmade lantern keyring",
+"ميدالية فانوس هاند ميد بالخرز على حلقة معدنية. اللون أسود أو أبيض حسب المتاح.": "A handmade beaded lantern keyring on a metal ring. Black or white as available.",
+"باكت ١٢ ميدالية رمضان ريزن": "Pack of twelve resin Ramadan keyrings",
+"باكت ١٢ ميدالية رمضان ريزن، بألوان وأشكال مختلفة، وكل واحدة على حلقة معدنية.": "Twelve resin Ramadan keyrings in mixed colours and designs, each on a metal ring.",
+"فاصل مصحف ريزن مقاس كبير": "Large resin Quran bookmark",
+"فاصل مصحف ريزن مقاس كبير بالخرز والجليز، والألوان حسب المتاح.": "A large resin bookmark with beads and glitter. Colours as available."
 };
