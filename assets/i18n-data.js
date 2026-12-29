@@ -4152,5 +4152,7 @@ window.DVI18N_SENT = {
 "بولة عجان ستانلس ٥ مقاسات": "Stainless steel kneading bowl in five sizes",
 "بولة عجان استانلس ستيل متعددة الاستخدامات، خامة تقيلة. متوفرة بـ٥ مقاسات: ٢٤ سم ٢ لتر، ٢٦ سم ٣ لتر، ٢٨ سم ٤ لتر، ٣٠ سم ٤٫٦ لتر، و٣٢ سم ٦ لتر. السعر لبولة واحدة، والمقاس تختاره.": "A heavy stainless steel kneading bowl that works for more than dough. Available in five sizes: 24 cm 2 L, 26 cm 3 L, 28 cm 4 L, 30 cm 4.6 L and 32 cm 6 L. The price is for one bowl and you pick the size.",
 "بولة عجان ستانلس مزخرفة ٦ مقاسات": "Embossed stainless steel kneading bowl in six sizes",
-"بولة عجان استانلس ستيل بنقشة مزخرفة، خامة تقيلة وسهلة التنضيف، تنفع للعجن والخلط والتتبيل. متوفرة بـ٦ مقاسات: ٢٨ سم، ٣٠ سم، ٣٢ سم، ٣٦ سم، ٣٨ سم، و٤٠ سم. السعر لبولة واحدة، والمقاس تختاره.": "An embossed stainless steel kneading bowl, heavy and easy to clean, for kneading, mixing and seasoning. Available in six sizes: 28, 30, 32, 36, 38 and 40 cm. The price is for one bowl and you pick the size."
+"بولة عجان استانلس ستيل بنقشة مزخرفة، خامة تقيلة وسهلة التنضيف، تنفع للعجن والخلط والتتبيل. متوفرة بـ٦ مقاسات: ٢٨ سم، ٣٠ سم، ٣٢ سم، ٣٦ سم، ٣٨ سم، و٤٠ سم. السعر لبولة واحدة، والمقاس تختاره.": "An embossed stainless steel kneading bowl, heavy and easy to clean, for kneading, mixing and seasoning. Available in six sizes: 28, 30, 32, 36, 38 and 40 cm. The price is for one bowl and you pick the size.",
+"طقم مصافي ستانلس ٣ قطع": "Set of three stainless steel colanders",
+"طقم ٣ مصافي استانلس ستيل بمقاسات مختلفة، خامة ضد الصدأ، لتصفية الخضروات. الطقم ٣ قطع، والسعر للطقم كله.": "A set of three stainless steel colanders in different sizes, rust-proof, for draining vegetables. The set is three pieces, and the price is for the whole set."
 };
