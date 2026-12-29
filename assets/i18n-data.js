@@ -4148,5 +4148,9 @@ window.DVI18N_SENT = {
 "القارورة بمقبض والكاسات بساق. الطقم ٦ قطع، والسعر للطقم كله.": "The carafe has a handle and the glasses have a stem. The set is 6 pieces and the price is for the whole set.",
 "طقم ليفة استحمام قطعتين.": "2-piece bath loofah set.",
 "طقم سجادة تنشيف ميكروفايبر قطعتين.": "Two-piece microfibre drying mat set.",
-"بيتحط عليه الفطار أو الحلويات للضيوف. بيستخدم في التقديم على السفرة.": "Breakfast or sweets for guests are placed on it. Used for serving at the table."
+"بيتحط عليه الفطار أو الحلويات للضيوف. بيستخدم في التقديم على السفرة.": "Breakfast or sweets for guests are placed on it. Used for serving at the table.",
+"بولة عجان ستانلس ٥ مقاسات": "Stainless steel kneading bowl in five sizes",
+"بولة عجان استانلس ستيل متعددة الاستخدامات، خامة تقيلة. متوفرة بـ٥ مقاسات: ٢٤ سم ٢ لتر، ٢٦ سم ٣ لتر، ٢٨ سم ٤ لتر، ٣٠ سم ٤٫٦ لتر، و٣٢ سم ٦ لتر. السعر لبولة واحدة، والمقاس تختاره.": "A heavy stainless steel kneading bowl that works for more than dough. Available in five sizes: 24 cm 2 L, 26 cm 3 L, 28 cm 4 L, 30 cm 4.6 L and 32 cm 6 L. The price is for one bowl and you pick the size.",
+"بولة عجان ستانلس مزخرفة ٦ مقاسات": "Embossed stainless steel kneading bowl in six sizes",
+"بولة عجان استانلس ستيل بنقشة مزخرفة، خامة تقيلة وسهلة التنضيف، تنفع للعجن والخلط والتتبيل. متوفرة بـ٦ مقاسات: ٢٨ سم، ٣٠ سم، ٣٢ سم، ٣٦ سم، ٣٨ سم، و٤٠ سم. السعر لبولة واحدة، والمقاس تختاره.": "An embossed stainless steel kneading bowl, heavy and easy to clean, for kneading, mixing and seasoning. Available in six sizes: 28, 30, 32, 36, 38 and 40 cm. The price is for one bowl and you pick the size."
 };
