@@ -4111,8 +4111,6 @@ window.DVI18N_SENT = {
 "في علبة هدية وردي. الطقم ٦ قطع، والسعر للطقم كله.": "In a pink gift box. The set is 6 pieces and the price is for the whole set.",
 "بتصميم أفق المدينة على الأغطية. الطقم قطعتين، والسعر للطقم كله.": "With a city skyline design on the lids. The set is 2 pieces and the price is for the whole set.",
 "على صينية مزخرفة. الطقم قطعتين، والسعر للطقم كله.": "On a decorated tray. The set is 2 pieces and the price is for the whole set.",
-"طقم سجادة تنشيف ميكروفايبر قطعتين. الطقم قطعتين، والسعر للطقم كله.": "Two-piece microfibre drying mat set. The set is 2 pieces and the price is for the whole set.",
-"طقم ليفة استحمام قطعتين. الطقم قطعتين، والسعر للطقم كله.": "2-piece bath loofah set. The set is 2 pieces and the price is for the whole set.",
 "بيتحفظ فيه الأكل في التلاجة. بيتحط في درج التلاجة. الطقم ٣ قطع، والسعر للطقم كله.": "Food is kept in it in the fridge. Placed in the fridge drawer. The set is 3 pieces and the price is for the whole set.",
 "بيشرب فيه المية والعصير. بيستخدم مع الشاي والقهوة. الطقم ٦ قطع، والسعر للطقم كله.": "Water and juice are drunk from it. Used with tea and coffee. The set is 6 pieces and the price is for the whole set.",
 "بيتحفظ فيه الأكل في التلاجة. بيتحط في درج التلاجة. الطقم ١٨ قطعة، والسعر للطقم كله.": "Food is kept in it in the fridge. Placed in the fridge drawer. The set is 18 pieces and the price is for the whole set.",
@@ -4128,7 +4126,6 @@ window.DVI18N_SENT = {
 "خامته معدن. بيستخدم في التنضيف اليومي. الطقم ٣ قطع، والسعر للطقم كله.": "Made of metal. Used in daily cleaning. The set is 3 pieces and the price is for the whole set.",
 "خامته ستانلس ستيل. بيستخدم في عمل الحلويات. الطقم ٩ قطع، والسعر للطقم كله.": "Made of stainless steel. Used in making desserts. The set is 9 pieces and the price is for the whole set.",
 "خامته زجاج. بيتحط على السفرة. الطقم ٧ قطع، والسعر للطقم كله.": "Made of glass. Placed on the table. The set is 7 pieces and the price is for the whole set.",
-"بيتحط عليه الفطار أو الحلويات للضيوف. بيستخدم في التقديم على السفرة. الطقم ٦ قطع، والسعر للطقم كله.": "Breakfast or sweets for guests are placed on it. Used for serving at the table. The set is 6 pieces and the price is for the whole set.",
 "بيتحط عليه الفطار أو الحلويات للضيوف. بيستخدم في التقديم على السفرة. الطقم ٣ قطع، والسعر للطقم كله.": "Breakfast or sweets for guests are placed on it. Used for serving at the table. The set is 3 pieces and the price is for the whole set.",
 "بيتحفظ فيه الأكل في التلاجة. بيتحط في درج التلاجة. الطقم ٥ قطع، والسعر للطقم كله.": "Food is kept in it in the fridge. Placed in the fridge drawer. The set is 5 pieces and the price is for the whole set.",
 "خامته معدن. بيستخدم لترتيب الهدوم. الطقم ١٠ قطع، والسعر للطقم كله.": "Made of metal. Used for organising clothes. The set is 10 pieces and the price is for the whole set.",
@@ -4137,5 +4134,8 @@ window.DVI18N_SENT = {
 "الأغراض اللي في الصور مش جزء منها. الطقم ٥ قطع، والسعر للطقم كله.": "The items in the photos are not included. The set is 5 pieces and the price is for the whole set.",
 "جوانب مضلّعة بالطول، ومقابض مدوّرة. الطقم ٦ قطع، والسعر للطقم كله.": "Ridged sides running lengthwise, and round handles. The set is 6 pieces and the price is for the whole set.",
 "بيتحفظ فيه الأكل في التلاجة. الطقم ٣ قطع، والسعر للطقم كله.": "Food is kept in it in the fridge. The set is 3 pieces and the price is for the whole set.",
-"القارورة بمقبض والكاسات بساق. الطقم ٦ قطع، والسعر للطقم كله.": "The carafe has a handle and the glasses have a stem. The set is 6 pieces and the price is for the whole set."
+"القارورة بمقبض والكاسات بساق. الطقم ٦ قطع، والسعر للطقم كله.": "The carafe has a handle and the glasses have a stem. The set is 6 pieces and the price is for the whole set.",
+"طقم ليفة استحمام قطعتين.": "2-piece bath loofah set.",
+"طقم سجادة تنشيف ميكروفايبر قطعتين.": "Two-piece microfibre drying mat set.",
+"بيتحط عليه الفطار أو الحلويات للضيوف. بيستخدم في التقديم على السفرة.": "Breakfast or sweets for guests are placed on it. Used for serving at the table."
 };
