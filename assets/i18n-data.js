@@ -4054,7 +4054,6 @@ window.DVI18N_SENT = {
 "طقم ٤ علب لانش بوكس ستانلس ٣٠٤ بأغطية حمراء وشنطة": "Set of 4 stainless steel lunch boxes with red lids and a zip bag",
 "طقم ٤ علب لانش بوكس بتصميم كريز، كل علبة بغطاء أحمر بيتقفل محكم، والعلب من الداخل استانلس ستيل ٣٠٤، وبييجوا في شنطة مبطنة بسوستة ومقبض، للشغل والجامعة والخروجات.": "Set of four lunch boxes with red screw lids and a cherry print, stainless steel SUS 304 inside, in a lined zip bag.",
 "منظم أدراج ببيج بورد للأطباق والبولات والأغطية": "Drawer pegboard organizer for plates, bowls and lids, 47.3 x 49.3 cm",
-"منظم أدراج ببيج بورد بيوقف الأطباق والبولات والأغطية واقفة بين الدبابيس بدل ما يتراكموا فوق بعض. لوح البيج ٤٧٫٣ × ٤٩٫٣ سم والدبابيس ١٣٫٢ سم.": "Pegboard drawer organizer that holds plates, bowls and lids upright between the pegs. The board is 47.3 x 49.3 cm and the pegs are 13.2 cm.",
 "طقم ٦ شوب زجاج ٣٩٠ مل بنقشة محفورة بعلبة هدية": "Set of 6 engraved glass tumblers, 390 ml, gift boxed",
 "طقم ٦ شوب زجاج نقي سعة ٣٩٠ مل، بنقشة هندسية محفورة في الزجاج نفسه، وبييجوا في علبة هدية.": "Set of six 390 ml clear glass tumblers with an engraved pattern, in a gift box.",
 "منظم مطبخ خشب دورين بواجهات زجاج مضلع ٤٠×٢٠×٣٥ سم": "Two-tier wooden kitchen organiser with ribbed glass fronts, 40x20x35 cm",
@@ -4119,5 +4118,6 @@ window.DVI18N_SENT = {
 "طقم ٦ أطباق أكريليك مقسمة بقاعدة خشب": "Set of six divided acrylic plates in a wooden base",
 "طقم من ٦ أطباق أكريليك شفاف، كل طبق مقسوم لأقسام من جوه وجوانبه مضلعة، والطقم راكب في قاعدة خشب وليه غطاء شفاف منقوش بنقط دهبي.": "A set of six clear acrylic plates, each divided into sections with ribbed sides, sitting in a wooden base with a clear lid flecked with gold.",
 "طقم ٣ أطباق أكريليك مقسمة بصينية خشب": "Set of three divided acrylic plates in a wooden tray",
-"طقم من ٣ أطباق أكريليك شفاف مقسمة من جوه وجوانبها مضلعة، راكبين في صينية خشب وليها غطاء شفاف منقوش بنقط دهبي. الصينية بتوصلك فاضية، اللي فيها في الصورة تنسيق بس.": "A set of three clear acrylic divided plates with ribbed sides in a wooden tray with a clear lid flecked with gold. The tray arrives empty; the dates and nuts in the photo are styling."
+"طقم من ٣ أطباق أكريليك شفاف مقسمة من جوه وجوانبها مضلعة، راكبين في صينية خشب وليها غطاء شفاف منقوش بنقط دهبي. الصينية بتوصلك فاضية، اللي فيها في الصورة تنسيق بس.": "A set of three clear acrylic divided plates with ribbed sides in a wooden tray with a clear lid flecked with gold. The tray arrives empty; the dates and nuts in the photo are styling.",
+"منظم أدراج لوحي مع أوتاد، لتنظيم الحلل والأغطية واقفة داخل الدرج. مقاس اللوح ٤٧٫٣ × ٤٩٫٣ سم، والأوتاد بطول ١٣٫٢ سم، والمقاسات موضحة في صور المنتج. الصفحة للوح التنظيم والأوتاد فقط؛ الأطباق والأغطية والألواح الظاهرة في الصورة غير مشمولة، وهي توضح ما يحمله المنظم من أطباق وأغطية وحلل وأغطية حلل.": "A slatted drawer organizer with pegs, for standing pots and lids upright in the drawer. The board measures 47.3 x 49.3 cm and the pegs are 13.2 cm long; the measurements are shown in the product photos. The page is for the organizer board and its pegs only; the plates, lids and boards shown in the photo are not included and are there to show what the organizer holds."
 };
