@@ -4236,5 +4236,7 @@ window.DVI18N_SENT = {
 "مفرش سفرة مشمع خيامي ١٣٧×١٨٣ سم": "Printed vinyl table cover 137 x 183 cm",
 "مفرش سفرة مشمع خيامي مقوى ومبطن بحواف دانتيل، ١٣٧×١٨٣ سم.": "A heavy lined vinyl table cover with lace edging, 137 by 183 cm.",
 "مج بورسلين بالكوستر ٣٠٠ مل": "Porcelain cup with a coaster, 300 ml",
-"مج بورسلين ٣٠٠ مل بالكوستر، قطعة فنية هاند ميد، وبييجي معاه كوستر بورسلين.": "A 300 ml handmade porcelain cup with a porcelain coaster."
+"مج بورسلين ٣٠٠ مل بالكوستر، قطعة فنية هاند ميد، وبييجي معاه كوستر بورسلين.": "A 300 ml handmade porcelain cup with a porcelain coaster.",
+"ستارة نجوم رمضان المضيئة بالشخصيات": "Lit Ramadan star curtain with characters",
+"ستارة نجوم بإضاءة دافئة، كل نجمة فيها شخصية كرتونية، ومعلقة على عصاية معدنية. الصورة فيها لانتيرون وهلال وتمر ونبات للتوضيح، مش جزء من الطقم.": "A curtain of stars with warm lights, each star holding a cartoon character, hung on a metal rod. The lantern, crescent, dates and plant in the photo are styling and are not part of the set."
 };
