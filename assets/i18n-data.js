@@ -4176,5 +4176,9 @@ window.DVI18N_SENT = {
 "طقم تقديم بورسلين كريمي: ٣ بولات مدورة وسط على قاعدة خشب بمقبض على شكل قلب. اللي حواليه في الصورة مش جزء من الطقم.": "A cream porcelain serving set: three round bowls on a wooden base with a heart-shaped handle. What surrounds it in the photo is not part of the set.",
 "طقم تقديم بورسلين كريمي: ٤ بولات مدورة على قاعدة خشب بمقبض على شكل قلب. اللي حواليه في الصورة مش جزء من الطقم.": "A cream porcelain serving set: four round bowls on a wooden base with a heart-shaped handle. What surrounds it in the photo is not part of the set.",
 "طقم ٦ كاسات زجاج ٣٠٠ مل بإطار دهبي ونقشة مجزعة": "Set of six 300 ml glass tumblers with a gold rim and a crackle pattern",
-"طقم من ٦ كاسات زجاج سعة ٣٠٠ مل، بإطار دهبي على الحرف ونقشة مجزعة. الصينية اللي في الصورة مش جزء من الطقم.": "Six 300 ml glass tumblers with a gold rim on the lip and a crackle pattern. The tray in the photo is not part of the set."
+"طقم من ٦ كاسات زجاج سعة ٣٠٠ مل، بإطار دهبي على الحرف ونقشة مجزعة. الصينية اللي في الصورة مش جزء من الطقم.": "Six 300 ml glass tumblers with a gold rim on the lip and a crackle pattern. The tray in the photo is not part of the set.",
+"صفاية معالق بورسلين بحرف TOOL'S على قاعدة خشب": "Porcelain utensil holder printed TOOL'S on a wooden base",
+"صفاية معالق وفوارك وسكاكين من البورسلين بقاعدة خشب، ومكتوب عليها TOOL'S. الأدوات اللي جواها في الصورة مش جزء منها.": "A porcelain holder for spoons, forks and knives on a wooden base, printed TOOL'S. The utensils inside it in the photo are not part of it.",
+"صفاية معالق بورسلين بيدين بحرف UTENSILS": "Two-handled porcelain utensil holder printed UTENSILS",
+"صفاية معالق من البورسلين بيدين على الجنبين، ومكتوب عليها UTENSILS. الأدوات اللي جواها في الصورة مش جزء منها.": "A porcelain utensil holder with a handle on each side, printed UTENSILS. The utensils inside it in the photo are not part of it."
 };
