@@ -1263,6 +1263,13 @@ window.DVI18N_NAMES = {
 "طقم ٦ مجات زجاج برسمة ولد وبنت": "Set of six glass mugs, three with a boy and three with a girl"
 };
 window.DVI18N_SENT = {
+"السعر لمج واحد، والنقشة حسب المتاح.": "The price is for one mug, and the pattern depends on what is in stock.",
+"السعر لكوب واحد، والشاليموه معاه.": "The price is for one glass, and the straw comes with it.",
+"السعر لمج واحد، واللون حسب المتاح.": "The price is for one mug, and the colour depends on what is in stock.",
+"السعر لترمس واحد، واللون حسب المتاح.": "The price is for one flask, and the colour depends on what is in stock.",
+"السعر لزجاجة واحدة، واللون حسب المتاح.": "The price is for one bottle, and the colour depends on what is in stock.",
+"الطقم ٣ قطع، والسعر للطقم كله.": "The set is three pieces, and the price is for the whole set.",
+"الطلب قطعتين، والسعر للقطعتين.": "The order is two pieces, and the price is for the two.",
 "طقم فوانيس مودرن مفرغة ٣ قطع.": "Set of 3 modern cut-out lanterns.",
 "لافتة ديكور شرفتونا زجاج ومعدن.": "Sharaftouna glass and metal decor sign.",
 "طقم ديكور فوانيس ٢ قطع أبيض وجولد.": "2-piece white and gold lantern decor set.",
