@@ -4224,5 +4224,17 @@ window.DVI18N_SENT = {
 "براد صاج ١٢٠٠ مل": "Enamelled steel teapot 1,200 ml",
 "براد صاج ١٢٠٠ مل بنقشة ورد وإطار دهبي.": "A 1,200 ml enamelled steel teapot with a floral pattern and a gold band.",
 "استاند خشب بثلاث عبارات": "Wooden stand with three cut-metal phrases",
-"استاند خشب بعبارات مقطوعة من المعدن الأسود على قاعدة خشب، للطاولة أو الرف.": "A wooden stand carrying phrases cut from black metal on a wooden base, for a table or a shelf."
+"استاند خشب بعبارات مقطوعة من المعدن الأسود على قاعدة خشب، للطاولة أو الرف.": "A wooden stand carrying phrases cut from black metal on a wooden base, for a table or a shelf.",
+"زرع ديكور بورسلين": "Porcelain decorative plant",
+"زرع ديكور بورسلين بشكل نبات في فازة بقاعدة دهبي، للطاولة أو الرف.": "A porcelain decorative plant in a vase with a gold base, for a table or a shelf.",
+"زرع ديكور ميلامين": "Melamine decorative plant",
+"زرع ديكور ميلامين بشكل نبات في أصيص أبيض، للطاولة أو الرف.": "A melamine decorative plant in a white pot, for a table or a shelf.",
+"كوب اليسا أكريليك": "Elsa acrylic cup",
+"كوب اليسا أكريليك بشاليموة وغطاء، برسمة كارتون على الجسم.": "An acrylic Elsa cup with a straw and a lid, with a cartoon print on the body.",
+"طقم قوالب اير فاير سيليكون ٦ قطع": "Set of six silicone air-fryer moulds",
+"طقم ٦ قوالب سيليكون للفرن الهوائي، بأحجام وأشكال مختلفة، ومتاح بألوان كتيرة حسب المتاح.": "Six silicone moulds for the air fryer in different shapes and sizes, available in many colours.",
+"مفرش سفرة مشمع خيامي ١٣٧×١٨٣ سم": "Printed vinyl table cover 137 x 183 cm",
+"مفرش سفرة مشمع خيامي مقوى ومبطن بحواف دانتيل، ١٣٧×١٨٣ سم.": "A heavy lined vinyl table cover with lace edging, 137 by 183 cm.",
+"مج بورسلين بالكوستر ٣٠٠ مل": "Porcelain cup with a coaster, 300 ml",
+"مج بورسلين ٣٠٠ مل بالكوستر، قطعة فنية هاند ميد، وبييجي معاه كوستر بورسلين.": "A 300 ml handmade porcelain cup with a porcelain coaster."
 };
