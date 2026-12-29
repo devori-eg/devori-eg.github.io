@@ -4174,5 +4174,7 @@ window.DVI18N_SENT = {
 "مج قهوة ستانلس ستيل ٣٠٤ مختوم، بيحفظ حرارة المشروب من ٦ لـ٨ ساعات، وسعته ٥١٠ مل. متوفر بعدة ألوان: أزرق وزيتي وأبيض وبمبي وأسود، والسعر لمج واحد واللون تختاره.": "A sealed 304 stainless steel coffee mug that holds the temperature for 6 to 8 hours, 510 ml. It comes in several colours: blue, olive, white, pink and black. The price is for one mug and you pick the colour.",
 "طقم تقديم ٣ قطع بورسلين مدور على قاعدة خشب بيد قلب": "Three-piece round porcelain serving set on a wooden base with a heart handle",
 "طقم تقديم بورسلين كريمي: ٣ بولات مدورة وسط على قاعدة خشب بمقبض على شكل قلب. اللي حواليه في الصورة مش جزء من الطقم.": "A cream porcelain serving set: three round bowls on a wooden base with a heart-shaped handle. What surrounds it in the photo is not part of the set.",
-"طقم تقديم بورسلين كريمي: ٤ بولات مدورة على قاعدة خشب بمقبض على شكل قلب. اللي حواليه في الصورة مش جزء من الطقم.": "A cream porcelain serving set: four round bowls on a wooden base with a heart-shaped handle. What surrounds it in the photo is not part of the set."
+"طقم تقديم بورسلين كريمي: ٤ بولات مدورة على قاعدة خشب بمقبض على شكل قلب. اللي حواليه في الصورة مش جزء من الطقم.": "A cream porcelain serving set: four round bowls on a wooden base with a heart-shaped handle. What surrounds it in the photo is not part of the set.",
+"طقم ٦ كاسات زجاج ٣٠٠ مل بإطار دهبي ونقشة مجزعة": "Set of six 300 ml glass tumblers with a gold rim and a crackle pattern",
+"طقم من ٦ كاسات زجاج سعة ٣٠٠ مل، بإطار دهبي على الحرف ونقشة مجزعة. الصينية اللي في الصورة مش جزء من الطقم.": "Six 300 ml glass tumblers with a gold rim on the lip and a crackle pattern. The tray in the photo is not part of the set."
 };
