@@ -4115,5 +4115,9 @@ window.DVI18N_SENT = {
 "استاند ديكور مضيء ٣ أشكال هلال ونجمة وفانوس": "Illuminated Ramadan decoration stand in three shapes: crescent, star and lantern",
 "استاند ديكور مضيء، معدن على حبل مكرمية وبسلك LED دافي. ٣ أشكال: هلال، نجمة، فانوس. القطعة الواحدة شكل واحد، والطقم فيه التلاتة، والسعر بيتغير حسب اختيارك.": "An illuminated decoration stand, metal on a braided rope cord with a warm LED wire. Three shapes: crescent, star and lantern. One piece is one shape, the set has all three, and the price changes with your choice.",
 "فاصل مصحف معدن حجم كبير": "Large metal Quran bookmark",
-"فاصل مصحف من المعدن بحجم كبير، بنقشة خط عربي مفرغة، وسلسلة صغيرة متصلة بطرفه.": "A large metal Quran bookmark with openwork Arabic calligraphy and a small chain attached to its end."
+"فاصل مصحف من المعدن بحجم كبير، بنقشة خط عربي مفرغة، وسلسلة صغيرة متصلة بطرفه.": "A large metal Quran bookmark with openwork Arabic calligraphy and a small chain attached to its end.",
+"طقم ٦ أطباق أكريليك مقسمة بقاعدة خشب": "Set of six divided acrylic plates in a wooden base",
+"طقم من ٦ أطباق أكريليك شفاف، كل طبق مقسوم لأقسام من جوه وجوانبه مضلعة، والطقم راكب في قاعدة خشب وليه غطاء شفاف منقوش بنقط دهبي.": "A set of six clear acrylic plates, each divided into sections with ribbed sides, sitting in a wooden base with a clear lid flecked with gold.",
+"طقم ٣ أطباق أكريليك مقسمة بصينية خشب": "Set of three divided acrylic plates in a wooden tray",
+"طقم من ٣ أطباق أكريليك شفاف مقسمة من جوه وجوانبها مضلعة، راكبين في صينية خشب وليها غطاء شفاف منقوش بنقط دهبي. الصينية بتوصلك فاضية، اللي فيها في الصورة تنسيق بس.": "A set of three clear acrylic divided plates with ribbed sides in a wooden tray with a clear lid flecked with gold. The tray arrives empty; the dates and nuts in the photo are styling."
 };
