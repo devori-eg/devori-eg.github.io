@@ -4158,5 +4158,7 @@ window.DVI18N_SENT = {
 "صواني تقديم استانلس محفورة": "Engraved stainless steel serving tray in two sizes",
 "صواني تقديم استانلس ستيل بنقش محفور وحافة مشغولة، خامة تقيلة وسهلة التنظيف. متوفرة بمقاسين: ٤٥ سم و٥٠ سم. السعر لصينية واحدة، والمقاس تختاره.": "An engraved stainless steel serving tray with a beaded rim, heavy and easy to clean. Available in two sizes, 45 cm and 50 cm. The price is for one tray and you pick the size.",
 "طقم ٣ برطمانات كوفي وشوجر بورسلين بحامل خشب": "Set of three porcelain coffee and sugar jars on a wooden holder",
-"طقم ٣ برطمانات بورسلين بسعة ٥٠٠ مل تقريباً، بأغطية خشب ومقابض ذهبي، راكبين على حامل خشب. الطقم ٣ قطع، والسعر للطقم كله.": "A set of three porcelain jars, about 500 ml each, with wooden lids and gold knobs, sitting on a wooden holder. The set is three pieces, and the price is for the whole set."
+"طقم ٣ برطمانات بورسلين بسعة ٥٠٠ مل تقريباً، بأغطية خشب ومقابض ذهبي، راكبين على حامل خشب. الطقم ٣ قطع، والسعر للطقم كله.": "A set of three porcelain jars, about 500 ml each, with wooden lids and gold knobs, sitting on a wooden holder. The set is three pieces, and the price is for the whole set.",
+"هون خشب طبيعي بمدق خشبي": "Natural wood mortar with a wooden pestle",
+"هون من الخشب الطبيعي بتصميم متين، ومعاه مدق خشبي للطحن. ينفع للمطبخ وكمان كقطعة ديكور.": "A natural wood mortar with a sturdy shape and a wooden pestle for grinding. For the kitchen, and it looks good out on a shelf too."
 };
