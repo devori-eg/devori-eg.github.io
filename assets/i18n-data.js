@@ -1263,6 +1263,9 @@ window.DVI18N_NAMES = {
 "طقم ٦ مجات زجاج برسمة ولد وبنت": "Set of six glass mugs, three with a boy and three with a girl"
 };
 window.DVI18N_SENT = {
+"السعر لفرشة واحدة، واللون حسب المتاح.": "The price is for one brush, and the colour depends on what is in stock.",
+"السعر لطبق واحد.": "The price is for one plate.",
+"السعر لغطاء واحد، واللون حسب المتاح.": "The price is for one lid, and the colour depends on what is in stock.",
 "السعر لمج واحد، والنقشة حسب المتاح.": "The price is for one mug, and the pattern depends on what is in stock.",
 "السعر لكوب واحد، والشاليموه معاه.": "The price is for one glass, and the straw comes with it.",
 "السعر لمج واحد، واللون حسب المتاح.": "The price is for one mug, and the colour depends on what is in stock.",
