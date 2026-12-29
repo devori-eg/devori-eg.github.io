@@ -4160,5 +4160,7 @@ window.DVI18N_SENT = {
 "طقم ٣ برطمانات كوفي وشوجر بورسلين بحامل خشب": "Set of three porcelain coffee and sugar jars on a wooden holder",
 "طقم ٣ برطمانات بورسلين بسعة ٥٠٠ مل تقريباً، بأغطية خشب ومقابض ذهبي، راكبين على حامل خشب. الطقم ٣ قطع، والسعر للطقم كله.": "A set of three porcelain jars, about 500 ml each, with wooden lids and gold knobs, sitting on a wooden holder. The set is three pieces, and the price is for the whole set.",
 "هون خشب طبيعي بمدق خشبي": "Natural wood mortar with a wooden pestle",
-"هون من الخشب الطبيعي بتصميم متين، ومعاه مدق خشبي للطحن. ينفع للمطبخ وكمان كقطعة ديكور.": "A natural wood mortar with a sturdy shape and a wooden pestle for grinding. For the kitchen, and it looks good out on a shelf too."
+"هون من الخشب الطبيعي بتصميم متين، ومعاه مدق خشبي للطحن. ينفع للمطبخ وكمان كقطعة ديكور.": "A natural wood mortar with a sturdy shape and a wooden pestle for grinding. For the kitchen, and it looks good out on a shelf too.",
+"بيشرب فيه الشاي والقهوة، وبيستخدم على سفرة الفطار وفي المكتب. متوفر بلونين: وردي وأحمر، واللون تختاره. السعر للمج مع الطبق.": "For tea and coffee, on the breakfast table or at the desk. It comes in two colours, pink and red, and you pick the colour. The price is for the cup with its saucer.",
+"سبورة من قطعتين لتنظيم الشهر والأسبوع: جدول شهري وجدول أسبوعي، ومعاها أقلام بألوان مختلفة وبشاورة للمسح وحامل مغناطيسي للأقلام. قابلة لإعادة الاستخدام، وتنفع للبيت والمكتب والدراسة.": "A two-piece planner board: a monthly sheet and a weekly sheet, with coloured pens, an eraser and a magnetic pen holder. Reusable, for home, office or study."
 };
