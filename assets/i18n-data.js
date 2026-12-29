@@ -4154,5 +4154,7 @@ window.DVI18N_SENT = {
 "بولة عجان ستانلس مزخرفة ٦ مقاسات": "Embossed stainless steel kneading bowl in six sizes",
 "بولة عجان استانلس ستيل بنقشة مزخرفة، خامة تقيلة وسهلة التنضيف، تنفع للعجن والخلط والتتبيل. متوفرة بـ٦ مقاسات: ٢٨ سم، ٣٠ سم، ٣٢ سم، ٣٦ سم، ٣٨ سم، و٤٠ سم. السعر لبولة واحدة، والمقاس تختاره.": "An embossed stainless steel kneading bowl, heavy and easy to clean, for kneading, mixing and seasoning. Available in six sizes: 28, 30, 32, 36, 38 and 40 cm. The price is for one bowl and you pick the size.",
 "طقم مصافي ستانلس ٣ قطع": "Set of three stainless steel colanders",
-"طقم ٣ مصافي استانلس ستيل بمقاسات مختلفة، خامة ضد الصدأ، لتصفية الخضروات. الطقم ٣ قطع، والسعر للطقم كله.": "A set of three stainless steel colanders in different sizes, rust-proof, for draining vegetables. The set is three pieces, and the price is for the whole set."
+"طقم ٣ مصافي استانلس ستيل بمقاسات مختلفة، خامة ضد الصدأ، لتصفية الخضروات. الطقم ٣ قطع، والسعر للطقم كله.": "A set of three stainless steel colanders in different sizes, rust-proof, for draining vegetables. The set is three pieces, and the price is for the whole set.",
+"صواني تقديم استانلس محفورة": "Engraved stainless steel serving tray in two sizes",
+"صواني تقديم استانلس ستيل بنقش محفور وحافة مشغولة، خامة تقيلة وسهلة التنظيف. متوفرة بمقاسين: ٤٥ سم و٥٠ سم. السعر لصينية واحدة، والمقاس تختاره.": "An engraved stainless steel serving tray with a beaded rim, heavy and easy to clean. Available in two sizes, 45 cm and 50 cm. The price is for one tray and you pick the size."
 };
