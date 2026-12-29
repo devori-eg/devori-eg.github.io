@@ -4156,5 +4156,7 @@ window.DVI18N_SENT = {
 "طقم مصافي ستانلس ٣ قطع": "Set of three stainless steel colanders",
 "طقم ٣ مصافي استانلس ستيل بمقاسات مختلفة، خامة ضد الصدأ، لتصفية الخضروات. الطقم ٣ قطع، والسعر للطقم كله.": "A set of three stainless steel colanders in different sizes, rust-proof, for draining vegetables. The set is three pieces, and the price is for the whole set.",
 "صواني تقديم استانلس محفورة": "Engraved stainless steel serving tray in two sizes",
-"صواني تقديم استانلس ستيل بنقش محفور وحافة مشغولة، خامة تقيلة وسهلة التنظيف. متوفرة بمقاسين: ٤٥ سم و٥٠ سم. السعر لصينية واحدة، والمقاس تختاره.": "An engraved stainless steel serving tray with a beaded rim, heavy and easy to clean. Available in two sizes, 45 cm and 50 cm. The price is for one tray and you pick the size."
+"صواني تقديم استانلس ستيل بنقش محفور وحافة مشغولة، خامة تقيلة وسهلة التنظيف. متوفرة بمقاسين: ٤٥ سم و٥٠ سم. السعر لصينية واحدة، والمقاس تختاره.": "An engraved stainless steel serving tray with a beaded rim, heavy and easy to clean. Available in two sizes, 45 cm and 50 cm. The price is for one tray and you pick the size.",
+"طقم ٣ برطمانات كوفي وشوجر بورسلين بحامل خشب": "Set of three porcelain coffee and sugar jars on a wooden holder",
+"طقم ٣ برطمانات بورسلين بسعة ٥٠٠ مل تقريباً، بأغطية خشب ومقابض ذهبي، راكبين على حامل خشب. الطقم ٣ قطع، والسعر للطقم كله.": "A set of three porcelain jars, about 500 ml each, with wooden lids and gold knobs, sitting on a wooden holder. The set is three pieces, and the price is for the whole set."
 };
