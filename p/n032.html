@@ -243,3 +243,36 @@
 <script defer src="../assets/i18n-ui.js?v=ac87f332"></script>
 <script defer src="../assets/i18n.js?v=e05dbd9d"></script>
 <script defer src="../assets/analytics.js?v=4f11bfa9"></script>
+<script>
+(function () {
+  var PID = document.body.getAttribute('data-pid') || '';
+  function apply(ch) {
+    var size = ch.getAttribute('data-size') || '';
+    var price = parseInt(ch.getAttribute('data-price'), 10) || 0;
+    var strike = parseInt(ch.getAttribute('data-strike'), 10) || 0;
+    var money = price + ' جنيه';
+    var old = strike + ' جنيه';
+    var html = strike > price ? '<s>' + old + '</s> ' + money : money;
+    var pp = document.querySelector('p.price'); if (pp) { pp.innerHTML = html; }
+    var bp = document.querySelector('.barprice'); if (bp) { bp.innerHTML = html; }
+    var ph = ch.getAttribute('data-photo') || '';
+    var btns = document.querySelectorAll('[data-add="' + PID + '"]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute('data-price', price);
+      btns[i].setAttribute('data-pricetext', money);
+      if (size) { btns[i].setAttribute('data-size', size); }
+      if (ph) { btns[i].setAttribute('data-photo', ph); }
+    }
+  }
+  window.DVApplySize = apply;
+  document.addEventListener('click', function (ev) {
+    var ch = ev.target.closest ? ev.target.closest('.sizepick .cchip') : null;
+    if (!ch) { return; }
+    ev.preventDefault();
+    var sibs = ch.parentNode.querySelectorAll('.cchip');
+    for (var j = 0; j < sibs.length; j++) { sibs[j].classList.remove('is-on'); }
+    ch.classList.add('is-on');
+    apply(ch);
+  }, true);
+})();
+</script>
