@@ -4274,5 +4274,7 @@ window.DVI18N_SENT = {
 "فرشة تنظيف سيليكون للزجاجات": "Silicone bottle brush",
 "فرشة سيليكون لتنظيف الزجاجات والترمسات من جوه.": "A silicone brush for cleaning bottles and flasks from the inside.",
 "أطباق تقديم PP5 بألوان": "PP5 serving plates in colours",
-"السعر لطبق واحد، واللون حسب المتاح.": "The price is for one plate, and the colour is subject to what is available."
+"السعر لطبق واحد، واللون حسب المتاح.": "The price is for one plate, and the colour is subject to what is available.",
+"طقم علب حفظ خضار للثلاجة قطعتين": "Two piece fridge vegetable keeper set",
+"قطعتين: علبة شفافة وسلة تصفية بتتشال منها، بتغسل الخضار وتتحفظ في نفس العلبة.": "Two pieces: a clear container and a lift-out drain basket, so vegetables are rinsed and stored in the same box."
 };
