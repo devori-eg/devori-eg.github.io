@@ -4264,5 +4264,9 @@ window.DVI18N_SENT = {
 "ملقط طعام سيليكون": "Silicone food tongs",
 "ملقط طعام سيليكون، بيقفل للشيل والتقديم، ومقبضه مريح في الإيد.": "Silicone food tongs that lock shut for serving, with a comfortable grip.",
 "كبة يدوي ٢ لتر بخافض بيض": "Manual 2 litre chopper with an egg whisk",
-"كبة يدوي ٢ لتر بخافض بيض، بتفرم وتخفق بالسحب من غير كهرباء.": "A 2 litre manual chopper with an egg whisk that minces and whisks with a pull, without electricity."
+"كبة يدوي ٢ لتر بخافض بيض، بتفرم وتخفق بالسحب من غير كهرباء.": "A 2 litre manual chopper with an egg whisk that minces and whisks with a pull, without electricity.",
+"طقم ٦ كاسات زجاج ٤٢٥ مل": "Set of 6 glass tumblers 425 ml",
+"طقم من ٦ كاسات زجاج سعة ٤٢٥ مل، بييجوا في علبة المصنع.": "A set of six 425 ml glass tumblers, supplied in the maker's own carton.",
+"قطاعة بيض مزدوجة ٢ في ١": "Two-in-one egg slicer",
+"قطاعة بيض مزدوجة ٢ في ١، ناحية بتقطع شرايح والناحية التانية بتقطع مربعات.": "A two-in-one egg slicer: one end cuts slices and the other cuts wedges."
 };
