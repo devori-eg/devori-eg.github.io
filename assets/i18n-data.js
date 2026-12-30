@@ -4260,5 +4260,9 @@ window.DVI18N_SENT = {
 "طقم بولات زجاج مربع بحرف جولد": "Square glass bowls with a gold rim",
 "بولات زجاج مربع مضلع بحرف جولد، بأحجام متفاوتة وتتخزن فوق بعض.": "Square ribbed glass bowls with a gold rim in different sizes that nest inside each other.",
 "قطاعة بيض ستانلس": "Stainless egg slicer",
-"قطاعة بيض ستانلس، بتقطع البيض شرايح بالسلك.": "A stainless steel egg slicer that cuts eggs into slices."
+"قطاعة بيض ستانلس، بتقطع البيض شرايح بالسلك.": "A stainless steel egg slicer that cuts eggs into slices.",
+"ملقط طعام سيليكون": "Silicone food tongs",
+"ملقط طعام سيليكون، بيقفل للشيل والتقديم، ومقبضه مريح في الإيد.": "Silicone food tongs that lock shut for serving, with a comfortable grip.",
+"كبة يدوي ٢ لتر بخافض بيض": "Manual 2 litre chopper with an egg whisk",
+"كبة يدوي ٢ لتر بخافض بيض، بتفرم وتخفق بالسحب من غير كهرباء.": "A 2 litre manual chopper with an egg whisk that minces and whisks with a pull, without electricity."
 };
