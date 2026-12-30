@@ -4282,5 +4282,13 @@ window.DVI18N_SENT = {
 "طقم عشاء ١٨ قطعة": "18 piece dinner set",
 "١٨ قطعة: ٦ بولات ٥.٥ بوصة، ٦ أطباق ٨.٥ بوصة، ٦ أطباق ١٠.٥ بوصة. التزيين اللي في الصور مش جزء من الطقم.": "18 pieces: six 5.5 inch bowls, six 8.5 inch plates and six 10.5 inch plates. The styling in the photos is not part of the set.",
 "كوب سنوبي بغطاء وشاليم": "Snoopy cup with lid and straw",
-"كوب بغطاء وشاليم، الغطاء عليه راس سنوبي والطبعة على جسم الكوب.": "A cup with a lid and straw; the lid carries the Snoopy figure and the print runs across the body."
+"كوب بغطاء وشاليم، الغطاء عليه راس سنوبي والطبعة على جسم الكوب.": "A cup with a lid and straw; the lid carries the Snoopy figure and the print runs across the body.",
+"طقم ١٢ برطمان توابل": "Set of 12 spice jars",
+"١٢ برطمان توابل بأغطية خشب على ستاند أكريليك.": "Twelve spice jars with wooden lids on an acrylic stand.",
+"طقم عزل حراري": "Heat insulation set",
+"طقم عزل حراري، واللون حسب المتاح.": "A heat insulation set, with the colour subject to what is available.",
+"طقم ٤ قطع بورسلين على ستاند بيد قلب": "Four piece porcelain set on a heart handle stand",
+"٤ بولات بورسلين على ستاندة خشب بيد على شكل قلب.": "Four porcelain bowls on a wooden stand with a heart shaped handle.",
+"طقم كاسات زجاج محبب بلمسات جولد": "Beaded glass tumblers with gold accents",
+"كاسات زجاج بملمس محبب ولمسات جولد، بتلمع بألوان مختلفة مع النور.": "Glass tumblers with a beaded texture and gold accents that catch the light."
 };
