@@ -4280,5 +4280,7 @@ window.DVI18N_SENT = {
 "طقم أدوات مطبخ سيليكون": "Silicone kitchen tool set",
 "طقم من قطعتين: سباتولا سيليكون بمقبض خشب وخفق بيض.": "A two piece set: a silicone spatula with a wooden handle and an egg whisk.",
 "طقم عشاء ١٨ قطعة": "18 piece dinner set",
-"١٨ قطعة: ٦ بولات ٥.٥ بوصة، ٦ أطباق ٨.٥ بوصة، ٦ أطباق ١٠.٥ بوصة. التزيين اللي في الصور مش جزء من الطقم.": "18 pieces: six 5.5 inch bowls, six 8.5 inch plates and six 10.5 inch plates. The styling in the photos is not part of the set."
+"١٨ قطعة: ٦ بولات ٥.٥ بوصة، ٦ أطباق ٨.٥ بوصة، ٦ أطباق ١٠.٥ بوصة. التزيين اللي في الصور مش جزء من الطقم.": "18 pieces: six 5.5 inch bowls, six 8.5 inch plates and six 10.5 inch plates. The styling in the photos is not part of the set.",
+"كوب سنوبي بغطاء وشاليم": "Snoopy cup with lid and straw",
+"كوب بغطاء وشاليم، الغطاء عليه راس سنوبي والطبعة على جسم الكوب.": "A cup with a lid and straw; the lid carries the Snoopy figure and the print runs across the body."
 };
