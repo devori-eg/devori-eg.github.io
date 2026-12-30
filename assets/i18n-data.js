@@ -4290,5 +4290,9 @@ window.DVI18N_SENT = {
 "طقم ٤ قطع بورسلين على ستاند بيد قلب": "Four piece porcelain set on a heart handle stand",
 "٤ بولات بورسلين على ستاندة خشب بيد على شكل قلب.": "Four porcelain bowls on a wooden stand with a heart shaped handle.",
 "طقم كاسات زجاج محبب بلمسات جولد": "Beaded glass tumblers with gold accents",
-"كاسات زجاج بملمس محبب ولمسات جولد، بتلمع بألوان مختلفة مع النور.": "Glass tumblers with a beaded texture and gold accents that catch the light."
+"كاسات زجاج بملمس محبب ولمسات جولد، بتلمع بألوان مختلفة مع النور.": "Glass tumblers with a beaded texture and gold accents that catch the light.",
+"واقي رشاش سيليكون للحوض": "Silicone sink splash guard",
+"واقي رشاش سيليكون بيتلزق على حرف الحوض ويمنع المية إنها تتنطر على الرخامة. السعر لواحد، واللون حسب المتاح.": "A silicone guard that sticks along the sink edge and keeps water off the counter. The price is for one, and the colour is subject to what is available.",
+"طقم ملاعق وشوك مدهب ٦ قطع": "Six piece gold cutlery set",
+"طقم ٦ قطع: شوك وملاعق وسكينة بلمسة مدهبة.": "A six piece set of forks, spoons and a knife with a gold finish."
 };
