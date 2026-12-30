@@ -270,7 +270,7 @@
   function offNow(){try{return totals().off}catch(e){return 0}}
   function okMsg(){
     var off=offNow(), amt=(window.DVPromo&&window.DVPromo.amount)||0;
-    return (off>=amt&&amt>0)?('مبروك، خصم '+money(amt)+' متطبّق على الطلب.'):'مبروك، الخصم اتطبّق على الطلب، وشوف الإجمالي تحت.';
+    return (off>=amt&&amt>0)?('مبروك، خصم '+arDigits(amt)+' جنيه متطبّق على الطلب.'):'مبروك، الخصم اتطبّق على الطلب، وشوف الإجمالي تحت.';
   }
   /* state: ok | used | wrong | nophone | offline | none */
   function checkCode(done){
