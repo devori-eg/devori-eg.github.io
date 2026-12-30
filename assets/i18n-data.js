@@ -4270,5 +4270,9 @@ window.DVI18N_SENT = {
 "قطاعة بيض مزدوجة ٢ في ١": "Two-in-one egg slicer",
 "قطاعة بيض مزدوجة ٢ في ١، ناحية بتقطع شرايح والناحية التانية بتقطع مربعات.": "A two-in-one egg slicer: one end cuts slices and the other cuts wedges.",
 "مناديل إزالة الدهون ٨٠ منديل": "Degreasing wipes, 80 wipes",
-"مناديل إزالة الدهون للمطبخ، ٨٠ منديل في الباكيت.": "Kitchen degreasing wipes, 80 wipes in the pack."
+"مناديل إزالة الدهون للمطبخ، ٨٠ منديل في الباكيت.": "Kitchen degreasing wipes, 80 wipes in the pack.",
+"فرشة تنظيف سيليكون للزجاجات": "Silicone bottle brush",
+"فرشة سيليكون لتنظيف الزجاجات والترمسات من جوه.": "A silicone brush for cleaning bottles and flasks from the inside.",
+"أطباق تقديم PP5 بألوان": "PP5 serving plates in colours",
+"السعر لطبق واحد، واللون حسب المتاح.": "The price is for one plate, and the colour is subject to what is available."
 };
