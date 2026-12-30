@@ -4244,5 +4244,11 @@ window.DVI18N_SENT = {
 "باكت ١٢ ميدالية رمضان ريزن": "Pack of twelve resin Ramadan keyrings",
 "باكت ١٢ ميدالية رمضان ريزن، بألوان وأشكال مختلفة، وكل واحدة على حلقة معدنية.": "Twelve resin Ramadan keyrings in mixed colours and designs, each on a metal ring.",
 "فاصل مصحف ريزن مقاس كبير": "Large resin Quran bookmark",
-"فاصل مصحف ريزن مقاس كبير بالخرز والجليز، والألوان حسب المتاح.": "A large resin bookmark with beads and glitter. Colours as available."
+"فاصل مصحف ريزن مقاس كبير بالخرز والجليز، والألوان حسب المتاح.": "A large resin bookmark with beads and glitter. Colours as available.",
+"ترولي معدن بترابيزة": "Metal trolley with a table top",
+"ترولي معدن بسطح بشكل خشب وشبكتين معدنيين وعجل. سطح الترابيزة ٤٣×٢٩٫٥ سم والارتفاع ٧٧ سم.": "A metal trolley with a wood-look top, two mesh baskets and castors. The top is 43 by 29.5 cm and the trolley is 77 cm high.",
+"طقم ٦ كابلز تركي": "Set of six Turkish couple glasses",
+"طقم ٦ كابلز تركي، كل كاس ١٦٠ مل، برسمة ولد وبنت. الصورة بتوضح اتنين من الستة.": "Six Turkish glasses, 160 ml each, with a boy and a girl print. The photo shows two of the six.",
+"طقم ٦ مج لاتيه زجاج مضلع": "Set of six ribbed glass latte mugs",
+"طقم ٦ مج لاتيه زجاج مضلع بقاعدة زجاج. الصورة بتوضح أربعة من الستة.": "Six ribbed glass latte mugs with a glass base. The photo shows four of the six."
 };
