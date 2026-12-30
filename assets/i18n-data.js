@@ -4268,5 +4268,7 @@ window.DVI18N_SENT = {
 "طقم ٦ كاسات زجاج ٤٢٥ مل": "Set of 6 glass tumblers 425 ml",
 "طقم من ٦ كاسات زجاج سعة ٤٢٥ مل، بييجوا في علبة المصنع.": "A set of six 425 ml glass tumblers, supplied in the maker's own carton.",
 "قطاعة بيض مزدوجة ٢ في ١": "Two-in-one egg slicer",
-"قطاعة بيض مزدوجة ٢ في ١، ناحية بتقطع شرايح والناحية التانية بتقطع مربعات.": "A two-in-one egg slicer: one end cuts slices and the other cuts wedges."
+"قطاعة بيض مزدوجة ٢ في ١، ناحية بتقطع شرايح والناحية التانية بتقطع مربعات.": "A two-in-one egg slicer: one end cuts slices and the other cuts wedges.",
+"مناديل إزالة الدهون ٨٠ منديل": "Degreasing wipes, 80 wipes",
+"مناديل إزالة الدهون للمطبخ، ٨٠ منديل في الباكيت.": "Kitchen degreasing wipes, 80 wipes in the pack."
 };
