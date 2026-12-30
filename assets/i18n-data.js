@@ -4276,5 +4276,9 @@ window.DVI18N_SENT = {
 "أطباق تقديم PP5 بألوان": "PP5 serving plates in colours",
 "السعر لطبق واحد، واللون حسب المتاح.": "The price is for one plate, and the colour is subject to what is available.",
 "طقم علب حفظ خضار للثلاجة قطعتين": "Two piece fridge vegetable keeper set",
-"قطعتين: علبة شفافة وسلة تصفية بتتشال منها، بتغسل الخضار وتتحفظ في نفس العلبة.": "Two pieces: a clear container and a lift-out drain basket, so vegetables are rinsed and stored in the same box."
+"قطعتين: علبة شفافة وسلة تصفية بتتشال منها، بتغسل الخضار وتتحفظ في نفس العلبة.": "Two pieces: a clear container and a lift-out drain basket, so vegetables are rinsed and stored in the same box.",
+"طقم أدوات مطبخ سيليكون": "Silicone kitchen tool set",
+"طقم من قطعتين: سباتولا سيليكون بمقبض خشب وخفق بيض.": "A two piece set: a silicone spatula with a wooden handle and an egg whisk.",
+"طقم عشاء ١٨ قطعة": "18 piece dinner set",
+"١٨ قطعة: ٦ بولات ٥.٥ بوصة، ٦ أطباق ٨.٥ بوصة، ٦ أطباق ١٠.٥ بوصة. التزيين اللي في الصور مش جزء من الطقم.": "18 pieces: six 5.5 inch bowls, six 8.5 inch plates and six 10.5 inch plates. The styling in the photos is not part of the set."
 };
