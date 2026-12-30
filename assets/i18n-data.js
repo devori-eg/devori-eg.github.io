@@ -4250,5 +4250,15 @@ window.DVI18N_SENT = {
 "طقم ٦ كابلز تركي": "Set of six Turkish couple glasses",
 "طقم ٦ كابلز تركي، كل كاس ١٦٠ مل، برسمة ولد وبنت. الصورة بتوضح اتنين من الستة.": "Six Turkish glasses, 160 ml each, with a boy and a girl print. The photo shows two of the six.",
 "طقم ٦ مج لاتيه زجاج مضلع": "Set of six ribbed glass latte mugs",
-"طقم ٦ مج لاتيه زجاج مضلع بقاعدة زجاج. الصورة بتوضح أربعة من الستة.": "Six ribbed glass latte mugs with a glass base. The photo shows four of the six."
+"طقم ٦ مج لاتيه زجاج مضلع بقاعدة زجاج. الصورة بتوضح أربعة من الستة.": "Six ribbed glass latte mugs with a glass base. The photo shows four of the six.",
+"طقم ٦ طبق جاتوه ١٦ سم": "Set of six glass cake plates 16 cm",
+"طقم ٦ أطباق جاتوه ١٦ سم زجاج بنقشة محفورة. الصورة بتوضح طبق واحد من الستة.": "Six 16 cm glass cake plates with an embossed pattern. The photo shows one of the six.",
+"مج آيس كوفي زجاج ٤٥٠ مل بغطاء خشب": "450 ml glass iced-coffee mug with a wooden lid",
+"مج آيس كوفي زجاج ٤٥٠ مل بغطاء خشب وشاليموة زجاج.": "A 450 ml glass iced-coffee mug with a wooden lid and a glass straw.",
+"فوطة قطيفة ٢ قطعة ٣٥×٦٠ سم": "Two-piece velvet towel 35 x 60 cm",
+"فوطة قطيفة ٢ قطعة ٣٥×٦٠ سم. الصورة بتوضح التلات ألوان، واللون حسب المتاح.": "Two velvet towels, 35 by 60 cm. The photo shows the three colourways; colour as available.",
+"طقم بولات زجاج مربع بحرف جولد": "Square glass bowls with a gold rim",
+"بولات زجاج مربع مضلع بحرف جولد، بأحجام متفاوتة وتتخزن فوق بعض.": "Square ribbed glass bowls with a gold rim in different sizes that nest inside each other.",
+"قطاعة بيض ستانلس": "Stainless egg slicer",
+"قطاعة بيض ستانلس، بتقطع البيض شرايح بالسلك.": "A stainless steel egg slicer that cuts eggs into slices."
 };
