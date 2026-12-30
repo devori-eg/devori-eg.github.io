@@ -3816,7 +3816,7 @@ window.DVI18N_SENT = {
 "طقم كاسات كريستال ٦ قطع": "Crystal glasses, six pieces",
 "طقم كاسات كريستال ٦ قطع، الصورة فيها كاسين من الستة.": "A six-piece crystal glass set; the photo shows two of the six.",
 "ستارة إضاءة هلال ونجوم": "Crescent and star light curtain",
-"ستارة إضاءة هلال ونجوم، بتشتغل بالكهرباء بفيشتين، وفيها وحدة تحكم تخلي الإضاءة ثابتة أو متحركة بطيئة أو سريعة. مكونة من ٢ هلال كبير و٣ نجوم كبيرة و٥ نجوم صغيرة.": "A crescent and star light curtain that runs on electricity with two plugs and a controller for still or moving light; two large crescents, three large stars and five small ones.",
+"ستارة إضاءة هلال ونجوم، بتشتغل بالكهرباء بفيشتين، وفيها وحدة تحكم تخلي الإضاءة ثابتة أو متحركة بطيئة أو سريعة. مكونة من ٢ هلال كبير و٣ نجوم كبيرة و٥ نجوم صغيرة. الصورة فيها تنسيق أكبر من محتوى الطقم، والتنسيق مش جزء من الطقم.": "A crescent and star light curtain that runs on electricity with two plugs and a controller for still or moving light; two large crescents, three large stars and five small ones. The photo shows more styling than the set contains; the styling is not part of the set.",
 "طقم رف ديكور طاير أسود ٣ قطع": "Floating decor shelf set, three pieces",
 "طقم رفوف ديكور طايرة ٣ قطع من خشب MDF بمقاسات ٦٠ و٥٠ و٤٠ سم وعرض ١٥ سم، ومعاه مسامير التركيب. الصورة فيها اللون الأسود، ومتوفر كمان بالأبيض والخشبي.": "A three-piece floating shelf set in MDF, 60, 50 and 40 cm wide and 15 cm deep, with the fixing screws; shown in black, also in white and wood.",
 "طقم أكواب زجاج ملونة ٦ قطع ٣٢٠ مل": "Coloured glass tumblers, six pieces, 320 ml",
