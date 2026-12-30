@@ -4294,5 +4294,6 @@ window.DVI18N_SENT = {
 "واقي رشاش سيليكون للحوض": "Silicone sink splash guard",
 "واقي رشاش سيليكون بيتلزق على حرف الحوض ويمنع المية إنها تتنطر على الرخامة. السعر لواحد، واللون حسب المتاح.": "A silicone guard that sticks along the sink edge and keeps water off the counter. The price is for one, and the colour is subject to what is available.",
 "طقم ملاعق وشوك مدهب ٦ قطع": "Six piece gold cutlery set",
-"طقم ٦ قطع: شوك وملاعق وسكينة بلمسة مدهبة.": "A six piece set of forks, spoons and a knife with a gold finish."
+"طقم ٦ قطع: شوك وملاعق وسكينة بلمسة مدهبة.": "A six piece set of forks, spoons and a knife with a gold finish.",
+"استيكر بوتجاز ٦٠×٩٠ سم بيتلزق على البوتجاز، والتصميم حسب المتاح.": "A 60 by 90 cm sticker for the cooker; the design is subject to what is available."
 };
