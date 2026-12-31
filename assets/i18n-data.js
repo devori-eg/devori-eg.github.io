@@ -4295,5 +4295,15 @@ window.DVI18N_SENT = {
 "واقي رشاش سيليكون بيتلزق على حرف الحوض ويمنع المية إنها تتنطر على الرخامة. السعر لواحد، واللون حسب المتاح.": "A silicone guard that sticks along the sink edge and keeps water off the counter. The price is for one, and the colour is subject to what is available.",
 "طقم ملاعق وشوك مدهب ٦ قطع": "Six piece gold cutlery set",
 "طقم ٦ قطع: شوك وملاعق وسكينة بلمسة مدهبة.": "A six piece set of forks, spoons and a knife with a gold finish.",
-"استيكر بوتجاز ٦٠×٩٠ سم بيتلزق على البوتجاز، والتصميم حسب المتاح.": "A 60 by 90 cm sticker for the cooker; the design is subject to what is available."
+"استيكر بوتجاز ٦٠×٩٠ سم بيتلزق على البوتجاز، والتصميم حسب المتاح.": "A 60 by 90 cm sticker for the cooker; the design is subject to what is available.",
+"طقم ٣ برطمانات توابل بورسلين بغطاء خشب على حامل": "Set of 3 porcelain spice jars with wooden lids on a stand",
+"طقم ٣ برطمانات توابل بورسلين بغطاء خشب بحلمة، مطبوع عليهم كرز أحمر، على حامل خشب بمقبضين.": "Three porcelain spice jars with wooden knob lids, printed with red cherries, on a wooden stand with two handles.",
+"طقم ٣ قطع بورسلين حراري أحمر بأغطية": "Set of 3 red porcelain casserole dishes",
+"طقم ٣ قطع بورسلين حراري بلون أحمر مطبوع بزهور بيضاء، سعة ٢٣٠٠ و١٨٠٠ و١٥٠٠ مل، وكل قطعة بمقبضين.": "Three red porcelain casserole dishes printed with white flowers, 2300, 1800 and 1500 ml, each with two handles.",
+"طقم ٦ مجات قهوة زجاج بوروسيليكات GOOD MORNING": "Set of 6 borosilicate glass mugs printed GOOD MORNING",
+"طقم ٦ مجات قهوة زجاج بوروسيليكات مقاوم للحرارة، مطبوع على كل مج GOOD MORNING، والمقابض بألوان مختلفة.": "Six heat-resistant borosilicate glass coffee mugs printed GOOD MORNING, with handles in different colours.",
+"برطمان زجاج ٥٥٠ مل بشكل كوب بغطاء خشب وشفاطة": "550 ml can-shaped glass jar with wooden lid and glass straw",
+"برطمان زجاج ٥٥٠ مل بشكل كوب، بغطاء خشب وشفاطة زجاج، وقابل للطباعة.": "550 ml can-shaped glass jar with a wooden lid and a glass straw, printable.",
+"ستاند مطبخ معدني قابل للطي بعجلات": "Foldable metal kitchen stand on castors",
+"ستاند مطبخ معدني قابل للطي بأرفف شبكية وعجلات، متوفر ٤ أدوار و٥ أدوار.": "Foldable metal kitchen stand with mesh shelves and castors, in a four-tier and a five-tier version."
 };
