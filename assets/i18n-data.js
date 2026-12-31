@@ -4307,7 +4307,7 @@ window.DVI18N_SENT = {
 "ستاند مطبخ معدني قابل للطي بعجلات": "Foldable metal kitchen stand on castors",
 "ستاند مطبخ معدني قابل للطي بأرفف شبكية وعجلات، متوفر ٤ أدوار و٥ أدوار.": "Foldable metal kitchen stand with mesh shelves and castors, in a four-tier and a five-tier version.",
 "طقم ملاية صالون ١٠ قطع": "10-piece salon linen set",
-"طقم ملاية صالون ١٠ قطع مطبوع، والصورة بتوضح الطقم متفرش على الكنبة.": "Printed 10-piece salon linen set; the photo shows the set laid out on a sofa.",
+"بياضات انتريه خامة دك – طقم رمضان عربي. خامة تقيلة أصلية. مكون من 10 قطع: كنبة ثلاثية، كنبة ثنائية، 2 كرسي، 6 مناديل. المقاسات: الكرسي 75 × 80، الكنبة الوسط 150 × 80، الكنبة الكبيرة 190 × 80، المناديل 30 × 30. خامة دك تقيلة، طقم مخصوص لرمضان، خامات أصلية مش تقليد، شكل شيك يغير شكل الإنتريه.": "Salon linen set in dak fabric – Arabic Ramadan set. Heavy original fabric. Made of 10 pieces: a three-seat sofa cover, a two-seat sofa cover, 2 chair covers, 6 napkins. Sizes: chair 75 × 80, middle sofa 150 × 80, large sofa 190 × 80, napkins 30 × 30. Heavy dak fabric, a set made for Ramadan, original materials not imitation, a chic look that changes the look of the salon.",
 "طقم وسادتين رمضان بطبعة فانوس وخط عربي": "Two-cushion Ramadan set",
-"طقم وسادتين رمضان، واحدة بطبعة فانوس أبيض والتانية بطبعة ميدالية وخط عربي.": "Two Ramadan cushions, one printed with a white lantern and one with a medallion and Arabic calligraphy."
+"كوشن رمضان. مقاس 45×45. 2 خداديه. لمسة رمضانية شيك للبيت.": "Ramadan cushion. Size 45×45. 2 cushions. A chic Ramadan touch for the home."
 };
