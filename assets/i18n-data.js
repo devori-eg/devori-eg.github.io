@@ -4311,5 +4311,7 @@ window.DVI18N_SENT = {
 "طقم وسادتين رمضان بطبعة فانوس وخط عربي": "Two-cushion Ramadan set",
 "كوشن رمضان. مقاس 45×45. 2 خداديه. لمسة رمضانية شيك للبيت.": "Ramadan cushion. Size 45×45. 2 cushions. A chic Ramadan touch for the home.",
 "معلقة حائط رمضان ماكرميه على قرص خشب": "Ramadan macrame wall hanging on a wooden disc",
-"معلقة حائط رمضان من الماكرميه على قرص خشب محفور، بستة أشكال مختلفة تختار منها. حبل قطن على خلفية خشب.": "Ramadan macrame wall hanging on an engraved wooden disc, in six different designs to choose from. Cotton rope on a wooden disc."
+"معلقة حائط رمضان من الماكرميه على قرص خشب محفور، بستة أشكال مختلفة تختار منها. حبل قطن على خلفية خشب.": "Ramadan macrame wall hanging on an engraved wooden disc, in six different designs to choose from. Cotton rope on a wooden disc.",
+"كوستر رمضان تطريز ذهبي": "Ramadan gold lace coaster",
+"كوستر رمضان بتطريز ذهبي على دانتيل، القطعة واحدة. متوفر مستطيل ودائري، والسعر للكوستر الواحد.": "Ramadan coaster in gold embroidery on lace, one piece. Available rectangular and round; the price is for one coaster."
 };
