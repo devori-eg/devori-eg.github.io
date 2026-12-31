@@ -4313,5 +4313,7 @@ window.DVI18N_SENT = {
 "معلقة حائط رمضان ماكرميه على قرص خشب": "Ramadan macrame wall hanging on a wooden disc",
 "معلقة حائط رمضان من الماكرميه على قرص خشب محفور، بستة أشكال مختلفة تختار منها. حبل قطن على خلفية خشب.": "Ramadan macrame wall hanging on an engraved wooden disc, in six different designs to choose from. Cotton rope on a wooden disc.",
 "كوستر رمضان تطريز ذهبي": "Ramadan gold lace coaster",
-"كوستر رمضان بتطريز ذهبي على دانتيل، القطعة واحدة. متوفر مستطيل ودائري، والسعر للكوستر الواحد.": "Ramadan coaster in gold embroidery on lace, one piece. Available rectangular and round; the price is for one coaster."
+"كوستر رمضان بتطريز ذهبي على دانتيل، القطعة واحدة. متوفر مستطيل ودائري، والسعر للكوستر الواحد.": "Ramadan coaster in gold embroidery on lace, one piece. Available rectangular and round; the price is for one coaster.",
+"مكبس برجر معدني بمسكة خشب": "Metal burger press with a wooden handle",
+"مكبس برجر معدني بمسكة خشب، وبييجي معاه الحلقة اللي بتشكّل بيها القرص. بتحطي اللحمة في الحلقة وتضغطي، وبتطلع أقراص متساوية وسماكة واحدة، وسهل تتنضف بعد الاستخدام.": "Metal burger press with a wooden handle, and the ring that shapes the patty comes with it. Put the mince in the ring and press; the patties come out even and the same thickness, and it cleans up easily."
 };
