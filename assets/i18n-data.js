@@ -4305,5 +4305,9 @@ window.DVI18N_SENT = {
 "برطمان زجاج ٥٥٠ مل بشكل كوب بغطاء خشب وشفاطة": "550 ml can-shaped glass jar with wooden lid and glass straw",
 "برطمان زجاج ٥٥٠ مل بشكل كوب، بغطاء خشب وشفاطة زجاج، وقابل للطباعة.": "550 ml can-shaped glass jar with a wooden lid and a glass straw, printable.",
 "ستاند مطبخ معدني قابل للطي بعجلات": "Foldable metal kitchen stand on castors",
-"ستاند مطبخ معدني قابل للطي بأرفف شبكية وعجلات، متوفر ٤ أدوار و٥ أدوار.": "Foldable metal kitchen stand with mesh shelves and castors, in a four-tier and a five-tier version."
+"ستاند مطبخ معدني قابل للطي بأرفف شبكية وعجلات، متوفر ٤ أدوار و٥ أدوار.": "Foldable metal kitchen stand with mesh shelves and castors, in a four-tier and a five-tier version.",
+"طقم ملاية صالون ١٠ قطع": "10-piece salon linen set",
+"طقم ملاية صالون ١٠ قطع مطبوع، والصورة بتوضح الطقم متفرش على الكنبة.": "Printed 10-piece salon linen set; the photo shows the set laid out on a sofa.",
+"طقم وسادتين رمضان بطبعة فانوس وخط عربي": "Two-cushion Ramadan set",
+"طقم وسادتين رمضان، واحدة بطبعة فانوس أبيض والتانية بطبعة ميدالية وخط عربي.": "Two Ramadan cushions, one printed with a white lantern and one with a medallion and Arabic calligraphy."
 };

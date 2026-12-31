@@ -6,7 +6,7 @@
   /* the Arabic names a customer types for a category and a subcategory */
   var CATLABEL = { ramadan: 'رمضان والفوانيس', cups: 'أكواب وزجاجات', serve: 'تقديم وسرفيس',
     storage: 'التخزين والتنظيم', clean: 'النظافة والغسيل', bath: 'الحمام والعناية',
-    kitchen: 'أدوات المطبخ', decor: 'البيت والديكور', other: 'متفرقات' };
+    kitchen: 'أدوات المطبخ', decor: 'البيت والديكور', other: 'متفرقات', furnish: 'مفروشات' };
   var TYPELABEL = { bottle: 'زجاجات وترمس', box: 'علب وبرطمانات', cook: 'حلل وصواني',
     glass: 'كاسات وأكواب عصير', mug: 'مج حراري', org: 'منظمات وشماعات',
     prep: 'بلانشات وتقطيع', set: 'أطقم', spice: 'توابل', tool: 'فرش وحوامل' };

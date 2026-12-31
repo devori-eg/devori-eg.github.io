@@ -7,6 +7,7 @@
 <url><loc>https://devori-eg.github.io/best.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
 <url><loc>https://devori-eg.github.io/new.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
 <url><loc>https://devori-eg.github.io/c/ramadan.html</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+<url><loc>https://devori-eg.github.io/c/furnish.html</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://devori-eg.github.io/c/cups.html</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://devori-eg.github.io/c/serve.html</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://devori-eg.github.io/c/storage.html</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
@@ -1352,4 +1353,6 @@
 <url><loc>https://devori-eg.github.io/p/n1396.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devori-eg.github.io/p/n1397.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devori-eg.github.io/p/n1398.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://devori-eg.github.io/p/n1399.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://devori-eg.github.io/p/n1400.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
