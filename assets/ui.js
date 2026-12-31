@@ -567,3 +567,32 @@
   }
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', page); } else { page(); }
 })();
+
+/* the gallery dots follow the strip: whatever slide is in view is the lit dot */
+(function () {
+  function init() {
+    var sl = document.getElementById('pslider');
+    if (!sl) { return; }
+    function upd() {
+      var box = document.querySelector('.pdots');
+      if (!box) { return; }
+      var dots = box.querySelectorAll('.pdot');
+      if (!dots.length) { return; }
+      var w = sl.clientWidth || 1;
+      var idx = Math.round(Math.abs(sl.scrollLeft) / w);
+      if (idx < 0) { idx = 0; }
+      if (idx > dots.length - 1) { idx = dots.length - 1; }
+      for (var i = 0; i < dots.length; i++) {
+        if (i === idx) { dots[i].classList.add('is-on'); } else { dots[i].classList.remove('is-on'); }
+      }
+    }
+    var t = null;
+    sl.addEventListener('scroll', function () {
+      if (t) { clearTimeout(t); }
+      t = setTimeout(upd, 60);
+    }, { passive: true });
+    window.addEventListener('resize', upd);
+    upd();
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
+})();
