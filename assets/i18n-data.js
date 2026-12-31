@@ -4309,5 +4309,7 @@ window.DVI18N_SENT = {
 "طقم ملاية صالون ١٠ قطع": "10-piece salon linen set",
 "بياضات انتريه خامة دك – طقم رمضان عربي. خامة تقيلة أصلية. مكون من ١٠ قطع: كنبة ثلاثية، كنبة ثنائية، ٢ كرسي، ٦ مناديل. المقاسات: الكرسي ٧٥ × ٨٠، الكنبة الوسط ١٥٠ × ٨٠، الكنبة الكبيرة ١٩٠ × ٨٠، المناديل ٣٠ × ٣٠. خامة دك تقيلة، طقم مخصوص لرمضان، خامات أصلية مش تقليد، شكل شيك يغير شكل الإنتريه.": "Salon linen set in dak fabric – Arabic Ramadan set. Heavy original fabric. Made of 10 pieces: a three-seat sofa cover, a two-seat sofa cover, 2 chair covers, 6 napkins. Sizes: chair 75 × 80, middle sofa 150 × 80, large sofa 190 × 80, napkins 30 × 30. Heavy dak fabric, a set made for Ramadan, original materials not imitation, a chic look that changes the look of the salon.",
 "طقم وسادتين رمضان بطبعة فانوس وخط عربي": "Two-cushion Ramadan set",
-"كوشن رمضان. مقاس 45×45. 2 خداديه. لمسة رمضانية شيك للبيت.": "Ramadan cushion. Size 45×45. 2 cushions. A chic Ramadan touch for the home."
+"كوشن رمضان. مقاس 45×45. 2 خداديه. لمسة رمضانية شيك للبيت.": "Ramadan cushion. Size 45×45. 2 cushions. A chic Ramadan touch for the home.",
+"معلقة حائط رمضان ماكرميه على قرص خشب": "Ramadan macrame wall hanging on a wooden disc",
+"معلقة حائط رمضان من الماكرميه على قرص خشب محفور، بستة أشكال مختلفة تختار منها. حبل قطن على خلفية خشب.": "Ramadan macrame wall hanging on an engraved wooden disc, in six different designs to choose from. Cotton rope on a wooden disc."
 };
