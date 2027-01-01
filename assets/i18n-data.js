@@ -4319,5 +4319,9 @@ window.DVI18N_SENT = {
 "صينية تقديم قاعدة رخام بحرف فضي": "Marble-base serving tray with a silver cut-out rim",
 "صينية تقديم بقاعدة رخام، والحرف الفضي حواليها مخرّم. متوفرة دائرية ٢٨ سم ومستطيلة ٣٠×٤٠ سم، والسعر بيتغير حسب المقاس. الصورة للشكل الدائري ٢٨ سم.": "Serving tray with a marble base and a silver cut-out rim. Available round 28 cm and rectangular 30x40 cm; the price changes with the size. The photo shows the round 28 cm.",
 "استاند ركن معدني أسود دورين للمطبخ": "Two tier black metal corner stand",
-"استاند ركن معدني أسود دورين، بيتحط في ركن المطبخ عشان تستغلي المساحة. الرفين شبكة معدن سودا، والتصميم بيخليه يقف في الركن.": "A two tier black metal corner stand for the kitchen, with a wire shelf on each level."
+"استاند ركن معدني أسود دورين، بيتحط في ركن المطبخ عشان تستغلي المساحة. الرفين شبكة معدن سودا، والتصميم بيخليه يقف في الركن.": "A two tier black metal corner stand for the kitchen, with a wire shelf on each level.",
+"طقم قواعد تحريك الأثاث بعجلات وفرامل": "Furniture mover set with metal bars, wheels and brakes",
+"قاعدتين معدن، كل واحدة فيها عجلة وفرامل، ووسادات مطاطية بتمسك تحت الأثاث من غير ما تجرحه. الطقم بيشيل لحد 300 كيلو ويلف 360 درجة، وبيخليكي تحركي الدولاب أو السرير لوحدك.": "Two metal bars, each with a wheel and a brake, and rubber pads that grip the furniture without marking it. The set holds up to 300 kg and turns through 360 degrees.",
+"براد جرانيت منقّط بيد خشبي وصفارة": "Speckled granite kettle with wooden handle and whistle",
+"براد جرانيت منقّط، بيد خشب ومقبض خشب على الغطا، وفيه صفارة بتبلّغك لما المية تغلي. متاح بحجمين: 2 لتر و3 لتر.": "A speckled granite kettle with a wooden handle and a wooden knob on the lid, and a whistle that sounds when the water boils. Available in 2 L and 3 L."
 };
