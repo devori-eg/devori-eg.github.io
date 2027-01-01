@@ -4330,5 +4330,7 @@ window.DVI18N_SENT = {
 "طقم 6 كاسات زجاج مضلع بقاعدة مدورة": "Six faceted glass tumblers with a fluted round base",
 "طقم 6 كاسات زجاج بجسم مضلع وقاعدة مدورة، ينفعوا للعصير والمياه وأي حاجة باردة. متاح بلونين: شفاف ووردي.": "A set of six glass tumblers with a faceted body and a rounded base, for juice, water and any cold drink. In two colours: clear and pink.",
 "طقم 3 قطع بأحجام مختلفة": "Set of 3 woven palm storage baskets, mixed sizes",
-"طقم 3 قطع مقاسات مختلفة": "Set of 3 WASHBAG toiletry bags, 21 cm, 25 cm and 30 cm"
+"طقم 3 قطع مقاسات مختلفة": "Set of 3 WASHBAG toiletry bags, 21 cm, 25 cm and 30 cm",
+"طقم بولات بونو بغطاء": "Bono bowl set with lids",
+"طقم بولات بغطاء، خامة آمنة على الأكل وسهلة التنظيف، ينفع للتخزين وللتقديم. متاح 3 قطع و4 قطع و5 قطع، والسعر للطقم.": "A lidded bowl set in food-safe material that is easy to clean, for storage and for serving. In sets of 3, 4 and 5 pieces; the price is for the set."
 };
