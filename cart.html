@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=f8f0e89a">
+<link rel="stylesheet" href="assets/style.css?v=dc66d99c">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script defer src="assets/live.js?v=7f195fc8"></script>
 <script defer src="assets/app.js?v=10deb297"></script>
@@ -207,10 +207,13 @@
       html += '<p class="note" id="shipnote">الشحن لمحافظة ' + gov + ': ' + money(ship) + '.</p>';
     }
     html += '<div class="totals grand"><span>الإجمالي النهائي</span><b>' + money(grand) + '</b></div>';
+    var pct = Math.max(0, Math.min(100, Math.round((total / FREE) * 100)));
     if (freeShip) {
-      html += '<p class="note free" id="shipbar">الشحن مجاني</p>';
+      html += '<div class="freeship done" id="shipbar"><p class="fsmsg">شحن مجاني ✓</p>'
+        + '<div class="fstrack" role="progressbar" aria-valuemin="0" aria-valuemax="' + FREE + '" aria-valuenow="' + Math.round(total) + '"><i style="width:100%"></i></div></div>';
     } else {
-      html += '<p class="note" id="shipbar">باقي ' + money(FREE - total) + ' وتوصلك مجاناً</p>';
+      html += '<div class="freeship" id="shipbar"><p class="fsmsg">باقي لك ' + money(FREE - total) + ' وتوصلك مجانًا</p>'
+        + '<div class="fstrack" role="progressbar" aria-valuemin="0" aria-valuemax="' + FREE + '" aria-valuenow="' + Math.round(total) + '"><i style="width:' + pct + '%"></i></div></div>';
     }
     html += '<form class="promo" id="cartpromo"><input name="code" type="text" autocomplete="off" placeholder="كود الهدية" aria-label="كود الهدية" value="' + (promoOn() ? 'DEVORI50' : '') + '"><input name="phone" type="tel" inputmode="tel" autocomplete="off" placeholder="رقم الموبايل" aria-label="رقم الموبايل" value="' + (window.DVPromo ? window.DVPromo.shown() : '') + '"><button type="submit">تطبيق</button></form>';
     if (promoOn()) { html += '<p class="note free">هدية ٥٠ جنيه على أول أوردر متطبقة على الرقم ' + (window.DVPromo ? window.DVPromo.shown() : '') + '.</p>'; }

@@ -668,3 +668,12 @@ body.has-picks main > .colourpick{margin:8px 0 10px}
 /* 1 Jan: the shipping floor and the arrival promise, one line at the price */
 .shipnote{margin:8px 0 0;font-size:12.5px;font-weight:600;color:var(--accent);display:flex;align-items:center;gap:6px}
 .shipnote svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+
+/* 1 Jan: the free-shipping bar in the cart, against the 999 threshold */
+.freeship{margin:10px 0 4px;padding:10px 12px;border:1px solid var(--hairline);border-radius:12px;background:#fff}
+.freeship .fsmsg{margin:0 0 8px;font-size:12.5px;font-weight:700;color:var(--ink)}
+.freeship .fstrack{height:8px;border-radius:99px;background:#efe7dc;overflow:hidden}
+.freeship .fstrack i{display:block;height:100%;border-radius:99px;background:var(--accent);transition:width .25s ease}
+.freeship.done{border-color:#cfe4cf;background:#f4fbf4}
+.freeship.done .fsmsg{color:#2f6b34}
+.freeship.done .fstrack i{background:#2f6b34}
