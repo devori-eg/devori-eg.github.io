@@ -409,8 +409,10 @@
       var next = s.slice(shown, shown + PAGE);
       if (!next.length) { return; }
       var frag = next.map(function (d) { return tileHTML(d.p); }).join('');
-      if (more && more.parentNode) { more.insertAdjacentHTML('beforebegin', frag); }
-      else { grid.insertAdjacentHTML('beforeend', frag); }
+      /* the cards belong inside the grid, not next to the button: the button sits
+         in main, and cards appended beside it stack as full-width blocks outside
+         the grid (that is what made the page 139,956 pixels tall) */
+      grid.insertAdjacentHTML('beforeend', frag);
       shown += next.length;
       if (more) { more.hidden = s.length <= shown; }
     }
