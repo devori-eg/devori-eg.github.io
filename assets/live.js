@@ -54,6 +54,13 @@
     if (isUrl(p)) { return p; }
     return BASE + 'assets/photos/' + p;
   }
+  /* a card draws a thumbnail: give it the small file at 480w and the full one at
+     1200w, so a phone downloads the thumb instead of the photograph. The product
+     page and the gallery keep the full size. */
+  function imgSet(p) {
+    if (!p || isUrl(p)) { return ''; }
+    return BASE + 'assets/photos/s/' + p + ' 480w, ' + imgSrc(p) + ' 1200w';
+  }
   function priceHTML(existing, price, r) {
     var p = parseInt(price, 10);
     if (isNaN(p)) { return existing; }
@@ -241,10 +248,15 @@
     }
     var img = card.querySelector('.thumb img');
     if (img && (r.photo || (r.photos && r.photos[0]))) {
-      var src = imgSrc(r.photo || r.photos[0]);
+      var ph0 = r.photo || r.photos[0];
+      var src = imgSrc(ph0);
       if (img.getAttribute('src') !== src) {
-        img.removeAttribute('srcset');
         img.setAttribute('src', src);
+        var set = imgSet(ph0);
+        if (set) {
+          img.setAttribute('srcset', set);
+          if (!img.getAttribute('sizes')) { img.setAttribute('sizes', '(max-width:520px) 46vw, 220px'); }
+        }
       }
     }
     var link = card.querySelector('a.tile');
@@ -304,14 +316,14 @@
     if (rangeOf(r.id)) {
       return '<li class="card" data-id="' + r.id + '" data-range="1" data-live-new="1">'
         + (r.is_new ? '<span class="newtag">جديد</span>' : '')
-        + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(altOf(r.id, r.name)) + '" loading="lazy" decoding="async"></span>'
+        + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" srcset="' + imgSet(r.photo || (r.photos && r.photos[0])) + '" sizes="(max-width:520px) 46vw, 220px" alt="' + esc(altOf(r.id, r.name)) + '" loading="lazy" decoding="async"></span>'
         + '<span class="name">' + esc(r.name) + '</span><span class="price">من ' + fromPrice(r) + ' جنيه</span></a>'
         + '<button class="fav" type="button" data-fav="' + r.id + '" aria-label="ضيف للمفضلة">♡</button></li>';
     }
     var old = '<s>' + struck(price, r) + ' جنيه</s> ';
     return '<li class="card" data-id="' + r.id + '" data-live-new="1">'
       + (r.is_new ? '<span class="newtag">جديد</span>' : '')
-      + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(altOf(r.id, r.name)) + '" loading="lazy" decoding="async"></span>'
+      + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" srcset="' + imgSet(r.photo || (r.photos && r.photos[0])) + '" sizes="(max-width:520px) 46vw, 220px" alt="' + esc(altOf(r.id, r.name)) + '" loading="lazy" decoding="async"></span>'
       + '<span class="name">' + esc(r.name) + '</span><span class="price">' + old + price + ' جنيه</span></a>'
       + '<button class="fav" type="button" data-fav="' + r.id + '" aria-label="ضيف للمفضلة">♡</button>'
       + '<button class="addbtn" type="button" data-add="' + r.id + '" data-name="' + esc(r.name) + '" data-price="' + price
