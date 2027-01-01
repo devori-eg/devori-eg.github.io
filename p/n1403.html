@@ -135,11 +135,17 @@
     return item;
   }
 
+  var TIER_BAR0 = null;
   function applyTier(t) {
     var q = parseInt(t.getAttribute('data-qty'), 10) || 1;
     var pr = parseInt(t.getAttribute('data-price'), 10) || 0;
     var qtyEl = document.getElementById('qtyv');
     if (qtyEl) { qtyEl.textContent = q; }
+    var bar = document.querySelector('b.barprice');
+    if (bar) {
+      if (TIER_BAR0 === null) { TIER_BAR0 = bar.innerHTML; }
+      bar.innerHTML = (q === 1) ? TIER_BAR0 : ((pr * q) + ' جنيه <small>×' + q + '</small>');
+    }
     var btns = document.querySelectorAll('[data-add="' + document.body.getAttribute('data-pid') + '"]');
     for (var i = 0; i < btns.length; i++) {
       btns[i].setAttribute('data-price', pr);
