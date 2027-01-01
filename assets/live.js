@@ -425,13 +425,17 @@
       if (document.title.indexOf(name) !== 0) { document.title = name + ' — ديفوري'; }
     }
     var pp = priceFor(r);
+    /* a page that runs packs (DVPack) owns the sticky bar and the add buttons:
+       it derives every pack price from the catalogue base, which we hand it here */
+    var packOwns = !!(window.DVPack && window.DVPack.sync);
+    if (pp != null) { document.body.setAttribute('data-base', pp); }
     var pr = document.querySelector('.price');
     if (pr && !hasSizes && pp != null) {
       var h = priceHTML(pr.innerHTML, pp, r);
       if (pr.innerHTML !== h) { pr.innerHTML = h; }
     }
     var bp = document.querySelector('.barprice');
-    if (bp && !hasSizes && pp != null) {
+    if (bp && !hasSizes && pp != null && !packOwns) {
       var hb = priceHTML(bp.innerHTML, pp, r);
       if (bp.innerHTML !== hb) { bp.innerHTML = hb; }
     }
@@ -446,11 +450,12 @@
     var adders = document.querySelectorAll('[data-add="' + pid + '"]');
     for (var i = 0; i < adders.length; i++) {
       if (name) { adders[i].setAttribute('data-name', name); }
-      if (pp != null && !hasSizes) {
+      if (pp != null && !hasSizes && !packOwns) {
         adders[i].setAttribute('data-price', pp);
         adders[i].setAttribute('data-pricetext', pp + ' جنيه');
       }
     }
+    if (packOwns) { try { window.DVPack.sync(); } catch (e) {} }
 
     if (r.cat) {
       var crumb = document.querySelector('.crumb a');
