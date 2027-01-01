@@ -4334,5 +4334,7 @@ window.DVI18N_SENT = {
 "طقم بولات بونو بغطاء": "Bono bowl set with lids",
 "طقم بولات بغطاء، خامة آمنة على الأكل وسهلة التنظيف، ينفع للتخزين وللتقديم. متاح 3 قطع و4 قطع و5 قطع، والسعر للطقم.": "A lidded bowl set in food-safe material that is easy to clean, for storage and for serving. In sets of 3, 4 and 5 pieces; the price is for the set.",
 "قطاعة خضار 14 شفرة بعلبة ثلاجة ومصفاة": "14-blade vegetable chopper with a fridge box and strainer",
-"قطاعة خضار بـ14 شفرة مختلفة للبشر والتقطيع، وبتتحول لعلبة ثلاجة بمصفاة في نفس الوقت. بتقطعي الطماطم والبطاطس والخضار شرايح أو شيبسي، والسعر للقطاعة كاملة.": "A vegetable chopper with 14 different blades for grating and slicing that doubles as a fridge box with a strainer. Slices tomatoes, potatoes and vegetables; the price is for the whole set."
+"قطاعة خضار بـ14 شفرة مختلفة للبشر والتقطيع، وبتتحول لعلبة ثلاجة بمصفاة في نفس الوقت. بتقطعي الطماطم والبطاطس والخضار شرايح أو شيبسي، والسعر للقطاعة كاملة.": "A vegetable chopper with 14 different blades for grating and slicing that doubles as a fridge box with a strainer. Slices tomatoes, potatoes and vegetables; the price is for the whole set.",
+"مج حراري ستانلس 304 سعة 450 مل": "304 stainless steel travel mug, 450 ml",
+"مج حراري ستانلس 304 بسعة 450 مل، بيحفظ السخن والساقع، بغطاء محكم وحزام لليد عشان تشيليه معاك. ينفع للشاي والقهوة والمية.": "A 304 stainless steel travel mug holding 450 ml, keeping hot drinks hot and cold drinks cold, with a tight lid and a wrist strap to carry it. For tea, coffee and water."
 };
