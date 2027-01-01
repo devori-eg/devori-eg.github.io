@@ -4327,5 +4327,9 @@ window.DVI18N_SENT = {
 "ترمس شاي زجاج حراري 1 لتر بيد خشب": "1 litre glass-lined thermal flask with a wooden handle",
 "ترمس شاي وقهوة، زجاج حراري من الداخل بيحفظ السخن والبارد، وبيد خشب. السعة 1 لتر.": "A tea and coffee flask with a glass lining that keeps drinks hot or cold, and a wooden handle. 1 litre.",
 "طقم صواني كيك كلبس 3 قطع دائري ومربع وقلب": "Three-piece springform cake pan set, round square and heart",
-"طقم 3 صواني كيك بكلبس بيفك بسهولة، بأشكال دائري ومربع وقلب، ومقاسات 24 و26 و28 سم. مناسبة للتشيز كيك والتارت، والجسم من جوه سيراميك.": "A set of three springform cake pans with an easy-release clip, in round, square and heart shapes, 24, 26 and 28 cm. For cheesecake and tarts, with a ceramic lining."
+"طقم 3 صواني كيك بكلبس بيفك بسهولة، بأشكال دائري ومربع وقلب، ومقاسات 24 و26 و28 سم. مناسبة للتشيز كيك والتارت، والجسم من جوه سيراميك.": "A set of three springform cake pans with an easy-release clip, in round, square and heart shapes, 24, 26 and 28 cm. For cheesecake and tarts, with a ceramic lining.",
+"شماعة ستاند مشروم للملابس والشنط 168 سم": "Mushroom coat and bag stand, 168 cm",
+"شماعة ستاند مشروم بمعدن قوي وثابت، فيها خطافات ملونة لتعليق الملابس والشنط والكابات. الارتفاع 168 سم على قاعدة 30 سم، ومناسبة للمدخل أو غرفة النوم أو أوضة الأطفال.": "A mushroom coat stand in strong, steady metal with coloured hooks for coats, bags and caps. 168 cm tall on a 30 cm base, for a hallway, bedroom or children's room.",
+"رول مفرش سيليكون للأدراج والدواليب 10 متر": "Ten metre silicone drawer and shelf liner roll",
+"رول مفرش سيليكون محبب بطول 10 متر، بيتفرش في الأدراج والدواليب والمطبخ ودرج التلاجة، وبيتشال ويتغسل بالماء. الأشكال بتختلف من رول للتاني.": "A ten metre roll of textured silicone liner for drawers, cupboards, the kitchen and the fridge drawer. It lifts out and washes with water, and the patterns vary from roll to roll."
 };
