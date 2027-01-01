@@ -349,9 +349,6 @@
        adding the missing products back would undo the filter just applied.
        The next unfiltered paint tops the grid up again. */
     if (window.__DVFilterState) { return; }
-    /* a chunked grid declares its own order and appends as she scrolls: topping
-       it back up here would paint the whole catalogue on the first screen */
-    if (window.DV_MORE) { return; }
     var cards = grid.querySelectorAll('.card[data-id]');
     var have = {};
     for (var i = 0; i < cards.length; i++) {
