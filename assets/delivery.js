@@ -55,11 +55,18 @@
     select.addEventListener('change',function(){try { if (select.value) localStorage.setItem(areaKey,select.value); else localStorage.removeItem(areaKey); } catch(e) {} paint(); });
     row.append(dates,select); strip.appendChild(row);
     var tray=document.createElement('ul'); tray.className='deliveryterms';
-    (en?['Cash on delivery','Final item price, no extra fees','Free shipping from 999 EGP']:['الدفع عند الاستلام','سعر المنتج نهائي، مفيش رسوم زيادة','شحن مجاني من ٩٩٩ جنيه']).forEach(function(t){var li=document.createElement('li');li.textContent=t;tray.appendChild(li)});
+    (en?['Cash on delivery','Final item price, no extra fees','Free shipping from 999 EGP']:['الدفع عند الاستلام','سعر المنتج نهائي، مفيش رسوم زيادة','شحن مجاني من 999 جنيه']).forEach(function(t){var li=document.createElement('li');li.textContent=t;tray.appendChild(li)});
     strip.appendChild(tray);
+    /* the shipping note is only true for a basket under 999: above that the
+       shipping is free, so printing it there tells the shopper about a charge
+       she will never see. Product pages read the price off the buy button,
+       which is the number the chip handler keeps current. */
     var note=document.createElement('a'); note.href=(/^\/p\//.test(location.pathname)?'../':'')+'shipping.html';
-    note.textContent=en?'Below 999 EGP, shipping is shown at checkout.':'الشحن لأقل من ٩٩٩ بيظهر قبل تأكيد الطلب.';
-    strip.appendChild(note); h1.after(strip);
+    note.textContent=en?'Shipping is added before you confirm the order.':'الشحن بيتحسب قبل تأكيد الطلب.';
+    var pid=document.body.getAttribute('data-pid'), buyBtn=pid?document.querySelector('[data-add="'+pid+'"]'):null;
+    var priceNow=buyBtn?parseInt(buyBtn.getAttribute('data-price'),10)||0:0;
+    if (priceNow && priceNow<999) { strip.appendChild(note); }
+    h1.after(strip);
     /* on pages with a size or colour picker the option row moves up under the title,
        so it is never the thing the sticky buy bar covers on a phone. */
     var pick = document.querySelector('.colourpick');

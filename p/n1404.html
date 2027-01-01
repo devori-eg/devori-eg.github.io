@@ -22,7 +22,7 @@
 <script defer src="../assets/ui.js?v=7afc8d32"></script>
 <link rel="stylesheet" href="../assets/product-share.css?v=d0f00362">
 <script defer src="../assets/product-share.js?v=86de488f"></script>
-<script defer src="../assets/delivery.js?v=bc621781"></script>
+<script defer src="../assets/delivery.js?v=007915d2"></script>
 </head>
 <body class="product" data-pid="n1404" data-base="349" data-pname="صينية تقديم قاعدة رخام بحرف فضي">
 <div class="annbar" role="region" aria-label="العروض"><div class="annbar-marquee"><div class="annbar-run"><span class="annbar-item first" data-until="2026-12-31T23:59:59+02:00">خصم 20% حتى نهاية العام</span><span class="annbar-item">شحن مجاني للطلبات من 999 جنيه</span><span class="annbar-item">هدية 50 جنيه على أول أوردر بكود DEVORI50</span></div></div></div>
@@ -132,7 +132,8 @@
     return item;
   }
   var PAGE_NAME = document.body.getAttribute('data-pname') || document.querySelector('h1').textContent.trim();
-  function applySize(ch) {
+  window.DVApplySize = applySize;
+    function applySize(ch) {
     var size = ch.getAttribute('data-size') || '';
     var price = parseInt(ch.getAttribute('data-price'), 10) || 0;
     var strike = parseInt(ch.getAttribute('data-strike'), 10) || 0;
