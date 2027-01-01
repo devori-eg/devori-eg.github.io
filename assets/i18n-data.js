@@ -4336,5 +4336,7 @@ window.DVI18N_SENT = {
 "قطاعة خضار 14 شفرة بعلبة ثلاجة ومصفاة": "14-blade vegetable chopper with a fridge box and strainer",
 "قطاعة خضار بـ14 شفرة مختلفة للبشر والتقطيع، وبتتحول لعلبة ثلاجة بمصفاة في نفس الوقت. بتقطعي الطماطم والبطاطس والخضار شرايح أو شيبسي، والسعر للقطاعة كاملة.": "A vegetable chopper with 14 different blades for grating and slicing that doubles as a fridge box with a strainer. Slices tomatoes, potatoes and vegetables; the price is for the whole set.",
 "مج حراري ستانلس 304 سعة 450 مل": "304 stainless steel travel mug, 450 ml",
-"مج حراري ستانلس 304 بسعة 450 مل، بيحفظ السخن والساقع، بغطاء محكم وحزام لليد عشان تشيليه معاك. ينفع للشاي والقهوة والمية.": "A 304 stainless steel travel mug holding 450 ml, keeping hot drinks hot and cold drinks cold, with a tight lid and a wrist strap to carry it. For tea, coffee and water."
+"مج حراري ستانلس 304 بسعة 450 مل، بيحفظ السخن والساقع، بغطاء محكم وحزام لليد عشان تشيليه معاك. ينفع للشاي والقهوة والمية.": "A 304 stainless steel travel mug holding 450 ml, keeping hot drinks hot and cold drinks cold, with a tight lid and a wrist strap to carry it. For tea, coffee and water.",
+"طقم عشاء مودرن 16 قطعة": "16-piece modern dinner set",
+"طقم عشاء مودرن 16 قطعة: 4 أطباق عشاء كبيرة، و4 أطباق وسط/جانبية، و4 بولات عميقة للشوربة والباستا، و4 مجات متناسقة. الطقم يكفي 4 أفراد، والسعر للطقم كله.": "A 16-piece modern dinner set: 4 large dinner plates, 4 side plates, 4 deep bowls for soup or pasta, and 4 matching mugs. The set serves four, and the price is for the whole set."
 };
