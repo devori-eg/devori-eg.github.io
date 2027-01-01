@@ -248,7 +248,9 @@
         cat = st.cat;
         chips.forEach(function (x) { x.classList.toggle('is-on', x.getAttribute('data-cat') === cat); });
       }
-      if (st.shown) { shown = Math.max(PAGE, st.shown); }
+      /* never restore a bigger window than one chunk: the grid appends as she
+         scrolls, and an old visit could have stored the whole catalogue */
+      if (st.shown) { shown = PAGE; }
       return true;
     }
     function scrollBack(y) {
