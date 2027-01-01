@@ -142,6 +142,17 @@
     var pmax = document.getElementById('pmax');
     var empty = document.getElementById('empty');
     var more = document.getElementById('more');
+    /* a grid page without its own more button still has to be able to grow: the
+       scroll trigger below is what appends the next chunk, so make one */
+    if (!more && grid) {
+      more = document.createElement('button');
+      more.className = 'more';
+      more.id = 'more';
+      more.type = 'button';
+      more.textContent = 'شاهد المزيد';
+      more.hidden = true;
+      grid.insertAdjacentElement('afterend', more);
+    }
     var chips = [].slice.call(document.querySelectorAll('.chip'));
     /* subcategory chips and price bands sit under the header on category pages */
     var tchips = [].slice.call(document.querySelectorAll('.tchip'));
