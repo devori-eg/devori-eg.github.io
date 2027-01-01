@@ -48,10 +48,10 @@
 <button class="fav big" type="button" data-fav="n1403" aria-label="ضيف للمفضلة">♡</button>
 </div>
 <p class="desc">مكبس برجر معدني بمسكة خشب، وبييجي معاه الحلقة اللي بتشكّل بيها القرص. بتحطي اللحمة في الحلقة وتضغطي، وبتطلع أقراص متساوية وسماكة واحدة، وسهل تتنضف بعد الاستخدام.</p>
-<p class="price"><s>156 جنيه</s> 125 جنيه</p><div class="tiers" role="group" aria-label="الكمية"><button type="button" class="tier is-on" data-qty="1">قطعة · ١٢٥ جنيه</button><button type="button" class="tier" data-qty="2">قطعتين · ٢٣٨ جنيه</button><button type="button" class="tier" data-qty="3">٣ قطع · ٣٣٩ جنيه</button></div><p class="shipnote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17.5" cy="17.5" r="1.6"/></svg><span>يوصلك خلال ١–٥ أيام عمل</span></p>
+<p class="price"><s>156 جنيه</s> 125 جنيه</p><div class="tiers" role="group" aria-label="الكمية"><button type="button" class="tier is-on" data-qty="1">قطعة · 125 جنيه</button><button type="button" class="tier" data-qty="2">قطعتين · 238 جنيه</button><button type="button" class="tier" data-qty="3">3 قطع · 339 جنيه</button></div><p class="shipnote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17.5" cy="17.5" r="1.6"/></svg><span>يوصلك خلال 1–5 أيام عمل</span></p>
 <p class="eta" id="eta" hidden></p>
 <p class="stock"><span class="dot"></span>متاح للطلب</p>
-<ul class="trustrow" aria-label="معلومات الشراء"><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6.5" width="19" height="11" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.01M18 12h.01"/></svg><span>الدفع عند الاستلام</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17.5" cy="17.5" r="1.6"/></svg><span>شحن مجاني فوق ٩٩٩ جنيه</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.2 12.2l2.6 2.6 5-5.4"/></svg><span>افحصي الطلب قبل ما تدفعي</span></li></ul><p class="cod shiplink"><a href="../shipping.html">الشحن والاسترجاع</a></p>
+<ul class="trustrow" aria-label="معلومات الشراء"><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6.5" width="19" height="11" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.01M18 12h.01"/></svg><span>الدفع عند الاستلام</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17.5" cy="17.5" r="1.6"/></svg><span>شحن مجاني فوق 999 جنيه</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.2 12.2l2.6 2.6 5-5.4"/></svg><span>افحصي الطلب قبل ما تدفعي</span></li></ul><p class="cod shiplink"><a href="../shipping.html">الشحن والاسترجاع</a></p>
 
 <section class="checkbefore"><h2>قبل الدفع</h2><p>افحص المنتج قبل ما تدفع للكابتن. لو فيه عيب أو مش زي الصور والوصف، متدفعش وارجعه معاه في نفس اللحظة. <a href="../returns.html">التفاصيل</a></p></section>
 
@@ -141,7 +141,7 @@
      block is the only writer of the sticky bar and of the add buttons' price. */
   var PACK_OFF = { 2: 0.95, 3: 0.90 };
   var ARD = '٠١٢٣٤٥٦٧٨٩';
-  function ar(n) { return String(n).replace(/[0-9]/g, function (c) { return ARD[+c]; }); }
+  function ar(n) { return String(n); }
   function packBase() { return parseInt(document.body.getAttribute('data-base'), 10) || 0; }
   function packUnit(q) {
     var base = packBase(), f = PACK_OFF[q];
@@ -155,7 +155,7 @@
     return ((x - fl) >= 0.75) ? fl + 1 : Math.round(x);
   }
   function packQty() { var e = document.getElementById('qtyv'); return e ? (parseInt(e.textContent, 10) || 1) : 1; }
-  function packLabel(q) { return q === 1 ? 'قطعة' : (q === 2 ? 'قطعتين' : (q === 3 ? '٣ قطع' : q + ' قطع')); }
+  function packLabel(q) { return q === 1 ? 'قطعة' : (q === 2 ? 'قطعتين' : (q + ' قطع')); }
   function syncPack(q) {
     q = q || packQty();
     var base = packBase(), unit = packUnit(q), qtyEl = document.getElementById('qtyv');

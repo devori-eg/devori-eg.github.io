@@ -153,7 +153,7 @@
     GOVLIST.forEach(function (g) { h += '<option value="' + g + '"' + (g === sel ? ' selected' : '') + '>' + g + '</option>'; });
     return h;
   }
-  function money(n) { return String(n).replace(/[0-9]/g, function(c){ return '٠١٢٣٤٥٦٧٨٩'[+c]; }) + ' جنيه'; }
+  function money(n) { return n + ' جنيه'; }
   /* product names are stored in Arabic with the cart item, so a row added before
      the visitor switched to English would keep its Arabic name. Translate at paint
      time; in Arabic the dictionary hands the string straight back. */
