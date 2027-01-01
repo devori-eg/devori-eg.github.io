@@ -36,7 +36,8 @@
     Object.keys(ranges).forEach(function (g,i) { select.add(new Option(en?ge[i]:g,g)); });
     try { var saved = localStorage.getItem(areaKey) || JSON.parse(localStorage.getItem('devori_form_v1') || '{}').gov; if (saved && ranges[saved]) select.value = saved; } catch (e) {}
     function dayMonth(d) {
-      var loc = en?'en-GB':'ar-EG';
+      /* Arabic locale with Latin numbering: the dates are Arabic words, the digits are 2 and 6, not ٢ and ٦ */
+      var loc = en?'en-GB':'ar-EG-u-nu-latn';
       return [new Intl.DateTimeFormat(loc,{day:'numeric',timeZone:'UTC'}).format(d),
               new Intl.DateTimeFormat(loc,{month:'long',timeZone:'UTC'}).format(d)];
     }

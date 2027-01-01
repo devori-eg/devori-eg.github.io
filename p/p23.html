@@ -22,7 +22,7 @@
 <script defer src="../assets/ui.js?v=2fbf09c1"></script>
 <link rel="stylesheet" href="../assets/product-share.css?v=d0f00362">
 <script defer src="../assets/product-share.js?v=86de488f"></script>
-<script defer src="../assets/delivery.js?v=007915d2"></script>
+<script defer src="../assets/delivery.js?v=ab6231dd"></script>
 </head>
 <body class="product" data-pid="p23" data-base="295">
 <div class="annbar" role="region" aria-label="العروض"><div class="annbar-marquee"><div class="annbar-run"><span class="annbar-item first" data-until="2026-12-31T23:59:59+02:00">خصم 20% حتى نهاية العام</span><span class="annbar-item">شحن مجاني للطلبات من 999 جنيه</span><span class="annbar-item">هدية 50 جنيه على أول أوردر بكود DEVORI50</span></div></div></div>
@@ -49,7 +49,7 @@
 </div>
 <button class="fav big" type="button" data-fav="p23" aria-label="ضيف للمفضلة">♡</button>
 </div>
-<p class="desc">بمقاس 18 سم و15 سم و24 سم. بتتحط في الحوض وقت التصفية.</p><ul class="facts"><li><b>المحتوى</b> ٣ قطع</li><li><b>الخامة</b> ستانلس</li></ul>
+<p class="desc">بمقاس 18 سم و15 سم و24 سم. بتتحط في الحوض وقت التصفية.</p><ul class="facts"><li><b>المحتوى</b> 3 قطع</li><li><b>الخامة</b> ستانلس</li></ul>
 <p class="price"><s>369 جنيه</s> 295 جنيه</p><div class="tiers" role="group" aria-label="الكمية"><button type="button" class="tier is-on" data-qty="1">قطعة · 295 جنيه</button><button type="button" class="tier" data-qty="2">قطعتين · 550 جنيه</button><button type="button" class="tier" data-qty="3">3 قطع · 780 جنيه</button></div><p class="eta" id="eta" hidden></p>
 <p class="colourline">اللون بيتأكد معاكي بالتليفون قبل الشحن</p>
 <p class="stock"><span class="dot"></span>متاح للطلب</p>
@@ -170,7 +170,7 @@
     setTimeout(function () { btn.textContent = label; }, 1300);
   });
     var PACK_SHARE = { 2: 0.20, 3: 0.35 };
-  var ARD = '٠١٢٣٤٥٦٧٨٩';
+  var ARD = '0123456789';
   function ar(n) { return String(n); }
   function packBase() { return parseInt(document.body.getAttribute('data-base'), 10) || 0; }
   /* the tier comes out of the margin, never out of the markup: a pair gives up
