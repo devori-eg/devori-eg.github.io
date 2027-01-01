@@ -677,3 +677,8 @@ body.has-picks main > .colourpick{margin:8px 0 10px}
 .freeship.done{border-color:#cfe4cf;background:#f4fbf4}
 .freeship.done .fsmsg{color:#2f6b34}
 .freeship.done .fstrack i{background:#2f6b34}
+
+/* 1 Jan: quantity tiers, one product first - the discount comes out of the extra margin */
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 0}
+.tier{border:1px solid var(--hairline);background:#fff;border-radius:12px;padding:9px 6px;font:inherit;font-size:12px;font-weight:600;color:var(--ink);cursor:pointer;line-height:1.45}
+.tier.is-on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset;color:var(--accent)}

@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=dc66d99c">
+<link rel="stylesheet" href="../assets/style.css?v=190b27fc">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <script defer src="../assets/live.js?v=7f195fc8"></script>
 <script defer src="../assets/app.js?v=10deb297"></script>
@@ -48,7 +48,7 @@
 <button class="fav big" type="button" data-fav="n1403" aria-label="ضيف للمفضلة">♡</button>
 </div>
 <p class="desc">مكبس برجر معدني بمسكة خشب، وبييجي معاه الحلقة اللي بتشكّل بيها القرص. بتحطي اللحمة في الحلقة وتضغطي، وبتطلع أقراص متساوية وسماكة واحدة، وسهل تتنضف بعد الاستخدام.</p>
-<p class="price"><s>156 جنيه</s> 125 جنيه</p><p class="shipnote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17.5" cy="17.5" r="1.6"/></svg><span>الشحن من ١٠٠ جنيه · يوصلك خلال ١–٥ أيام عمل</span></p>
+<p class="price"><s>156 جنيه</s> 125 جنيه</p><div class="tiers" role="group" aria-label="الكمية"><button type="button" class="tier is-on" data-qty="1" data-price="125">قطعة · ١٢٥ جنيه</button><button type="button" class="tier" data-qty="2" data-price="123">قطعتين · ٢٤٦ جنيه</button><button type="button" class="tier" data-qty="3" data-price="121">٣ قطع · ٣٦٣ جنيه</button></div><p class="shipnote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17.5" cy="17.5" r="1.6"/></svg><span>الشحن من ١٠٠ جنيه · يوصلك خلال ١–٥ أيام عمل</span></p>
 <p class="eta" id="eta" hidden></p>
 <p class="stock"><span class="dot"></span>متاح للطلب</p>
 <ul class="trustrow" aria-label="معلومات الشراء"><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6.5" width="19" height="11" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.01M18 12h.01"/></svg><span>الدفع عند الاستلام</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.5h17v11h-17z"/><path d="M3.5 8.5L12 3.5l8.5 5"/><path d="M12 8.5v11"/></svg><span>شحن مجاني من ٩٩٩ جنيه</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.2 7-11a7 7 0 10-14 0c0 5.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span>توصيل لكل محافظات مصر</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.2 12.2l2.6 2.6 5-5.4"/></svg><span>افحصي الطلب قبل ما تدفعي</span></li></ul><p class="cod shiplink"><a href="../shipping.html">الشحن والاسترجاع</a></p>
@@ -134,7 +134,29 @@
     item.k = item.id + (item.size ? '|' + item.size : '') + (item.colour ? '|' + item.colour : '');
     return item;
   }
+
+  function applyTier(t) {
+    var q = parseInt(t.getAttribute('data-qty'), 10) || 1;
+    var pr = parseInt(t.getAttribute('data-price'), 10) || 0;
+    var qtyEl = document.getElementById('qtyv');
+    if (qtyEl) { qtyEl.textContent = q; }
+    var btns = document.querySelectorAll('[data-add="' + document.body.getAttribute('data-pid') + '"]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute('data-price', pr);
+      btns[i].setAttribute('data-pricetext', pr + ' جنيه');
+      btns[i].setAttribute('data-tier', q);
+    }
+  }
   document.addEventListener('click', function (ev) {
+    var tr = ev.target.closest ? ev.target.closest('.tier') : null;
+    if (tr) {
+      ev.preventDefault();
+      var sibs = tr.parentNode.querySelectorAll('.tier');
+      for (var j = 0; j < sibs.length; j++) { sibs[j].classList.remove('is-on'); }
+      tr.classList.add('is-on');
+      applyTier(tr);
+      return;
+    }
     var ch = ev.target.closest ? ev.target.closest('.cchip') : null;
     if (ch) {
       ev.preventDefault();
