@@ -466,7 +466,7 @@ window.DVI18N_NAMES = {
 "زجاجة حرارية سميج": "Smeg thermal bottle",
 "مج دبدوب": "Teddy bear mug",
 "طقم هلال بورسلين قطعتين": "2-piece porcelain crescent set",
-"طبق تقديم بورسلين للياميش": "Porcelain serving plate for dried fruits and nuts",
+"طبق تقديم بورسلين للياميش 30 سم": "Porcelain serving plate for Eid treats, 30 cm",
 "طقم قهوة بورسلين": "Porcelain coffee set",
 "شنطة منظم مكياج": "Makeup organiser bag",
 "صابون ورق للرحلات": "Paper soap for travel",
