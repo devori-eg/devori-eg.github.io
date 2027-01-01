@@ -202,7 +202,7 @@
     if (!gov) {
       html += '<p class="note" id="shipnote">اختر محافظتك فوق عشان يظهر الشحن بالظبط.</p>';
     } else if (freeShip) {
-      html += '<p class="note free" id="shipnote">الشحن مجاني.</p>';
+      /* the bar below says free shipping already; a second note repeats it */
     } else {
       html += '<p class="note" id="shipnote">الشحن لمحافظة ' + gov + ': ' + money(ship) + '.</p>';
     }
