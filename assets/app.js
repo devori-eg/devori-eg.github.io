@@ -93,6 +93,11 @@
   function tileHTML(p) {
     var altName = (window.DV_ALT && window.DV_ALT[p.id]) || p.name;
     var src = /^https?:\/\//i.test(p.photo || '') ? p.photo : BASE + 'assets/photos/' + (p.photo || '');
+    /* the grid draws thumbnails, so the card carries the small file at 480w and
+       the photograph only as the 1200w candidate. A phone was downloading the
+       full photo for every card on the page. */
+    var set = /^https?:\/\//i.test(p.photo || '') ? '' : (BASE + 'assets/photos/s/' + p.photo + ' 480w, ' + src + ' 1200w');
+    var imgTag = '<img src="' + src + '"' + (set ? ' srcset="' + set + '" sizes="(max-width:520px) 46vw, 220px"' : '') + ' alt="';
     var on = isFav(p.id) ? ' on' : '';
     /* the discounts page badges every card with the discount it carries; the
        percentage sits in the card's corner, clear of the struck price */
@@ -103,13 +108,13 @@
     if (p.range) {
       return '<li class="card" data-id="' + p.id + '" data-type="' + (p.type || TYPEMAP[p.id] || '') + '" data-range="1">' + fresh +
         '<a class="tile" href="' + BASE + 'p/' + p.id + '.html">' +
-        '<span class="thumb"><img src="' + src + '" alt="' + altName.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
+        '<span class="thumb">' + imgTag + altName.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
         '<span class="name">' + p.name + '</span><span class="price">من ' + p.price + ' جنيه</span></a>' +
         '<button class="fav' + on + '" type="button" data-fav="' + p.id + '" aria-label="ضيف للمفضلة">' + (on ? '♥' : '♡') + '</button></li>';
     }
     return '<li class="card" data-id="' + p.id + '" data-type="' + (p.type || TYPEMAP[p.id] || '') + '">' + fresh +
       '<a class="tile" href="' + BASE + 'p/' + p.id + '.html">' +
-      '<span class="thumb"><img src="' + src + '" alt="' + altName.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
+      '<span class="thumb">' + imgTag + altName.replace(/"/g, '&quot;') + '" loading="lazy" decoding="async"></span>' +
       '<span class="name">' + p.name + '</span><span class="price">' + (window.dvOld ? '<s>' + dvOld(p.price) + ' جنيه</s> ' : '') + p.priceText + '</span></a>' +
       '<button class="fav' + on + '" type="button" data-fav="' + p.id + '" aria-label="ضيف للمفضلة">' + (on ? '♥' : '♡') + '</button>' +
       '<button class="addbtn" type="button" data-add="' + p.id + '" data-name="' + p.name.replace(/"/g, '&quot;') + '" data-price="' + p.price + '" data-pricetext="' + p.priceText + '" data-photo="' + src + '">أضف للسلة</button></li>';
