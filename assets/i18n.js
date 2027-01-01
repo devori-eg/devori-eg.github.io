@@ -106,6 +106,7 @@
     [/^رقم موبايل تاني$/, function () { return 'Second mobile number'; }],
     [/^([٠-٩0-9]+)\s*قطع(ة|ه)?$/, function (m) { return digits(m[1]) + ' pieces'; }],
     [/^([٠-٩0-9][٠-٩0-9,\.]*)\s*جنيه\s*للقطعة$/, function (m) { return money(m[1] + ' جنيه') + ' each'; }],
+    [/^من\s*([٠-٩0-9][٠-٩0-9,\.]*)\s*جنيه$/, function (m) { return 'From ' + money(m[1] + ' جنيه'); }],
     [/^([٠-٩0-9][٠-٩0-9,\.]*)\s*جنيه$/, function (m) { return money(m[0]); }],
     [/^هدية\s*([٠-٩0-9]+)\s*جنيه$/, function (m) { return digits(m[1]) + ' EGP gift'; }],
     [/^الشحن لمحافظة\s*(.+)$/, function (m) { return 'Shipping to ' + gov(m[1]); }],
