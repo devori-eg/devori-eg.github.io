@@ -198,7 +198,7 @@
     var grand = total - off + ship;
     html += '<form class="orderform cartgov" id="cartgovform"><label>محافظتك<select id="cartgov" name="gov">' + govOptions(gov) + '</select></label></form>';
     html += '<div class="totals"><span>إجمالي المنتجات</span><b>' + money(total) + '</b></div>';
-    if (off) { html += '<p class="note">هدية ٥٠ جنيه على أول أوردر: -' + money(off) + '</p>'; }
+    if (off) { html += '<p class="note">هدية 50 جنيه على أول أوردر: -' + money(off) + '</p>'; }
     if (!gov) {
       html += '<p class="note" id="shipnote">اختر محافظتك فوق عشان يظهر الشحن بالظبط.</p>';
     } else if (freeShip) {
@@ -217,8 +217,8 @@
         + '<div class="fstrack" role="progressbar" aria-valuemin="0" aria-valuemax="' + FREE + '" aria-valuenow="' + Math.round(goodsNet) + '"><i style="width:' + pct + '%"></i></div></div>';
     }
     html += '<form class="promo" id="cartpromo"><input name="code" type="text" autocomplete="off" placeholder="كود الهدية" aria-label="كود الهدية" value="' + (promoOn() ? 'DEVORI50' : '') + '"><input name="phone" type="tel" inputmode="tel" autocomplete="off" placeholder="رقم الموبايل" aria-label="رقم الموبايل" value="' + (window.DVPromo ? window.DVPromo.shown() : '') + '"><button type="submit">تطبيق</button></form>';
-    if (promoOn()) { html += '<p class="note free">هدية ٥٠ جنيه على أول أوردر متطبقة على الرقم ' + (window.DVPromo ? window.DVPromo.shown() : '') + '.</p>'; }
-    else { html += '<p class="note">لو ده أول أوردر ليكي، اكتب كود <b>' + 'DEVORI50' + '</b> ورقم موبايلك وهتاخدي <b>هدية ٥٠ جنيه</b> على أول أوردر.</p>'; }
+    if (promoOn()) { html += '<p class="note free">هدية 50 جنيه على أول أوردر متطبقة على الرقم ' + (window.DVPromo ? window.DVPromo.shown() : '') + '.</p>'; }
+    else { html += '<p class="note">لو ده أول أوردر ليكي، اكتب كود <b>' + 'DEVORI50' + '</b> ورقم موبايلك وهتاخدي <b>هدية 50 جنيه</b> على أول أوردر.</p>'; }
     html += '<p class="promoerr" id="promoerr" hidden></p>';
     if (ranges) {
       html += '<p class="note">في منتجات سعرها بيتحدد معاكي، فالإجمالي النهائي بنأكده قبل الشحن.</p>';

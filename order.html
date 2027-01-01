@@ -31,7 +31,7 @@
 <li><a href="c/decor.html"><span>البيت والديكور</span><b>70</b></a></li>
 <li><a href="c/other.html"><span>متفرقات</span><b>80</b></a></li>
 <li><a href="index.html"><span>كل المنتجات</span><b>1328</b></a></li></ul><div class="menufoot"><a href="sale.html">تخفيضات</a><a href="best.html">الأكثر مبيعًا</a><a href="new.html">وصل حديثًا</a><a href="favourites.html">المفضلة</a><a href="cart.html">السلة</a><a href="shipping.html">الشحن والاسترجاع</a><a href="find.html">ساعدينا نختار لك</a><a href="index.html#faq">أسئلة شائعة</a></div></nav></div>
-<main><div class="ostick" id="ostick" hidden><span>الإجمالي: <b id="osticktotal">0 جنيه</b></span><span class="ostick-n">الدفع عند الاستلام، والخصم ٥٪ على إنستا باي</span></div>
+<main><div class="ostick" id="ostick" hidden><span>الإجمالي: <b id="osticktotal">0 جنيه</b></span><span class="ostick-n">الدفع عند الاستلام، والخصم 5٪ على إنستا باي</span></div>
 <h1>إتمام الطلب</h1>
 <p class="desc">اكتب بياناتك وهنسجل الأوردر هنا. الدفع عند الاستلام، وهتاخدي خصم 5٪ لو دفعتِ بإنستا باي. وهنكلمك خلال ساعة نأكد العنوان.</p>
 <form id="orderform" class="orderform">
@@ -58,10 +58,10 @@
 <label class="payopt on"><input type="radio" name="pay" value="cod" checked>
 <span><b>الدفع عند الاستلام</b><small>تدفع للمندوب لما الأوردر يوصلك.</small></span></label>
 <label class="payopt"><input type="radio" name="pay" value="instapay">
-<span><b>انستا باي — خصم ٥٪</b><small>الخصم على سعر المنتجات لو دفعتِ بإنستا باي، وهنكلمك على واتساب بخطوات التحويل.</small></span></label>
+<span><b>انستا باي — خصم 5٪</b><small>الخصم على سعر المنتجات لو دفعتِ بإنستا باي، وهنكلمك على واتساب بخطوات التحويل.</small></span></label>
 </div>
 <div id="ordersummary" class="ordersum"></div>
-<ul class="trust"><li><span class="ti" aria-hidden="true">₪</span><b>الدفع عند الاستلام</b></li><li><span class="ti" aria-hidden="true">⟳</span><b>توصيل لكل مصر في ١–٥ أيام</b><span class="ts">الشحن من ١٠٠ جنيه حسب المحافظة</span></li><li><span class="ti" aria-hidden="true">✆</span><b>الدعم على واتساب بيرد في دقايق</b></li></ul>
+<ul class="trust"><li><span class="ti" aria-hidden="true">₪</span><b>الدفع عند الاستلام</b></li><li><span class="ti" aria-hidden="true">⟳</span><b>توصيل لكل مصر في 1–5 أيام</b><span class="ts">الشحن من 100 جنيه حسب المحافظة</span></li><li><span class="ti" aria-hidden="true">✆</span><b>الدعم على واتساب بيرد في دقايق</b></li></ul>
 <div class="askwhy">
 <p class="askhead">سؤالين اختياريين، تجاوبيهم لو حابة — مش شرط خالص</p>
 <label class="askf"><span>إيه اللي خلاك تشتري النهاردة؟</span>
@@ -71,7 +71,7 @@
 </div>
 <button class="order" type="submit" id="sendbtn">أكدي الطلب</button>
 <p class="orderrefuse"></p>
-<p class="note">الدفع عند الاستلام متاح، والخصم ٥٪ لو دفعتِ بإنستا باي.</p>
+<p class="note">الدفع عند الاستلام متاح، والخصم 5٪ لو دفعتِ بإنستا باي.</p>
 </form>
 <section id="done" hidden class="confirm">
 <h2 id="donetitle"></h2>
@@ -209,9 +209,9 @@
     });
     html+='</ul>';
     if(t.ship){html+='<div class="shipline"><span>الشحن لمحافظة '+t.gov+'</span><b>'+money(t.ship)+'</b></div>'}
-    if(t.payOff){html+='<div class="shipline"><span>خصم انستا باي ٥٪</span><b>-'+money(t.payOff)+'</b></div>'}
+    if(t.payOff){html+='<div class="shipline"><span>خصم انستا باي 5٪</span><b>-'+money(t.payOff)+'</b></div>'}
     html+='<div class="totals"><span>الإجمالي</span><b>'+money(t.total)+'</b></div>';
-    if(t.off){html+='<p class="note">هدية ٥٠ جنيه على أول أوردر: -'+money(t.off)+'</p>'}
+    if(t.off){html+='<p class="note">هدية 50 جنيه على أول أوردر: -'+money(t.off)+'</p>'}
     if(t.sub>=FREE){html+='<p class="note free">الشحن مجاني لأن طلبك فوق '+money(FREE)+'، والهدية بتنزل لوحدها.</p>'}
     return html;
   }
@@ -243,7 +243,7 @@
     if(!el){return}
     var t=totals();
     el.hidden=false;
-    if(!t.gov){el.textContent='الشحن من ١٠٠ جنيه حسب المحافظة — بيتحدد لما تختار محافظتك.'; return}
+    if(!t.gov){el.textContent='الشحن من 100 جنيه حسب المحافظة — بيتحدد لما تختار محافظتك.'; return}
     el.textContent = (t.sub>=FREE ? 'الشحن مجاني لأن طلبك فوق '+money(FREE)+'.'
                                   : 'الشحن لمحافظة '+t.gov+': '+money(feeFor(t.gov)||0)+'.')
                      + ' التوصيل '+daysText(t.gov)+'.';
