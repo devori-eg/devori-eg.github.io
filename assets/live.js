@@ -254,11 +254,16 @@
       var ph0 = r.photo || r.photos[0];
       var src = imgSrc(ph0);
       if (img.getAttribute('src') !== src) {
-        img.setAttribute('src', src);
+        /* srcset first, then a src that is the small file too: setting the full
+           photo first starts a download the browser then throws away, which cost
+           a second copy of every card image on a cold visit */
         var set = imgSet(ph0);
         if (set) {
           img.setAttribute('srcset', set);
           if (!img.getAttribute('sizes')) { img.setAttribute('sizes', '(max-width:520px) 46vw, 220px'); }
+          img.setAttribute('src', BASE + 'assets/photos/s/' + thumbOf(ph0));
+        } else {
+          img.setAttribute('src', src);
         }
       }
     }
