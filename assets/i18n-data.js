@@ -4332,5 +4332,7 @@ window.DVI18N_SENT = {
 "طقم 3 قطع بأحجام مختلفة": "Set of 3 woven palm storage baskets, mixed sizes",
 "طقم 3 قطع مقاسات مختلفة": "Set of 3 WASHBAG toiletry bags, 21 cm, 25 cm and 30 cm",
 "طقم بولات بونو بغطاء": "Bono bowl set with lids",
-"طقم بولات بغطاء، خامة آمنة على الأكل وسهلة التنظيف، ينفع للتخزين وللتقديم. متاح 3 قطع و4 قطع و5 قطع، والسعر للطقم.": "A lidded bowl set in food-safe material that is easy to clean, for storage and for serving. In sets of 3, 4 and 5 pieces; the price is for the set."
+"طقم بولات بغطاء، خامة آمنة على الأكل وسهلة التنظيف، ينفع للتخزين وللتقديم. متاح 3 قطع و4 قطع و5 قطع، والسعر للطقم.": "A lidded bowl set in food-safe material that is easy to clean, for storage and for serving. In sets of 3, 4 and 5 pieces; the price is for the set.",
+"قطاعة خضار 14 شفرة بعلبة ثلاجة ومصفاة": "14-blade vegetable chopper with a fridge box and strainer",
+"قطاعة خضار بـ14 شفرة مختلفة للبشر والتقطيع، وبتتحول لعلبة ثلاجة بمصفاة في نفس الوقت. بتقطعي الطماطم والبطاطس والخضار شرايح أو شيبسي، والسعر للقطاعة كاملة.": "A vegetable chopper with 14 different blades for grating and slicing that doubles as a fridge box with a strainer. Slices tomatoes, potatoes and vegetables; the price is for the whole set."
 };
