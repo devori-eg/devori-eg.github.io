@@ -215,6 +215,19 @@
     }
   }
   window.DVPack = { sync: syncPack, active: function () { return packQty() > 1; } };
+
+  /* the pack chips and the quantity stepper both end here: whatever the customer
+     picks, the bar and the add button carry the price she will actually pay */
+  document.addEventListener('click', function (ev) {
+    var t = ev.target.closest ? ev.target.closest('.tier') : null;
+    if (t) {
+      ev.preventDefault();
+      syncPack(parseInt(t.getAttribute('data-qty'), 10) || 1);
+      return;
+    }
+    var st = ev.target.closest ? ev.target.closest('[data-step]') : null;
+    if (st && document.getElementById('qtyv')) { syncPack(); }
+  });
   document.addEventListener('DOMContentLoaded', paint);
   paint();
 })();
