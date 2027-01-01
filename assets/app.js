@@ -165,7 +165,10 @@
         });
       }
     }
-    var PAGE = (PAGECAT || PAGESCOPE) ? 100000 : 24, shown = PAGE, cat = PAGECAT || 'all', order = PAGESCOPE ? 'keep' : 'new';
+    /* every grid paints a screenful and appends the rest as she scrolls: the file
+       carries the first chunk, the ids of the rest travel in window.DV_MORE, and
+       nothing above her moves because cards are only ever added below */
+    var PAGE = 24, shown = PAGE, cat = PAGECAT || 'all', order = PAGESCOPE ? 'keep' : 'new';
     if (resultsPage && sort) {
       var savedOrder = new URLSearchParams(location.search).get('sort');
       if (savedOrder === 'asc' || savedOrder === 'desc') { order = sort.value = savedOrder; }
@@ -203,7 +206,8 @@
       }).sort(newestFirst);
     }
     if (PAGESCOPE === 'static' && grid) {
-      var keepIds = [].map.call(grid.querySelectorAll('.card[data-id]'), function (c) { return c.getAttribute('data-id'); });
+      var keepIds = [].map.call(grid.querySelectorAll('.card[data-id]'), function (c) { return c.getAttribute('data-id'); })
+        .concat(window.DV_MORE || []);
       var byId0 = {};
       all.forEach(function (d) { byId0[d.p.id] = d; });
       all = keepIds.map(function (id) { return byId0[id]; }).filter(Boolean);
@@ -244,7 +248,9 @@
         cat = st.cat;
         chips.forEach(function (x) { x.classList.toggle('is-on', x.getAttribute('data-cat') === cat); });
       }
-      if (st.shown) { shown = Math.max(PAGE, st.shown); }
+      /* never restore a bigger window than one chunk: the grid appends as she
+         scrolls, and an old visit could have stored the whole catalogue */
+      if (st.shown) { shown = PAGE; }
       return true;
     }
     function scrollBack(y) {
@@ -394,7 +400,28 @@
         saveState();
       });
     });
-    if (more) { more.addEventListener('click', function () { shown += PAGE; paint(); }); }
+    /* append the next chunk in place: the cards already on screen are never
+       rebuilt, so nothing she is looking at can move */
+    function appendMore() {
+      var m = matches();
+      var s = sortList(m.strict.slice());
+      if (shown >= s.length) { return; }
+      var next = s.slice(shown, shown + PAGE);
+      if (!next.length) { return; }
+      var frag = next.map(function (d) { return tileHTML(d.p); }).join('');
+      if (more && more.parentNode) { more.insertAdjacentHTML('beforebegin', frag); }
+      else { grid.insertAdjacentHTML('beforeend', frag); }
+      shown += next.length;
+      if (more) { more.hidden = s.length <= shown; }
+    }
+    if (more) { more.addEventListener('click', function () { appendMore(); }); }
+    if (more) {
+      window.addEventListener('scroll', function () {
+        if (more.hidden) { return; }
+        var r = more.getBoundingClientRect();
+        if (r.top < (window.innerHeight || 800) + 600) { appendMore(); }
+      }, { passive: true });
+    }
     var q2 = document.getElementById('q2');
     if (q2 && q) {
       q2.addEventListener('input', function () { q.value = q2.value; shown = PAGE; paint(); });
