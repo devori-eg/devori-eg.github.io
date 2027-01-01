@@ -96,7 +96,8 @@
     /* the grid draws thumbnails, so the card carries the small file at 480w and
        the photograph only as the 1200w candidate. A phone was downloading the
        full photo for every card on the page. */
-    var set = /^https?:\/\//i.test(p.photo || '') ? '' : (BASE + 'assets/photos/s/' + p.photo + ' 480w, ' + src + ' 1200w');
+    var thumb = (p.photo || '').replace(/\.jpe?g$/i, '.webp');
+    var set = /^https?:\/\//i.test(p.photo || '') ? '' : (BASE + 'assets/photos/s/' + thumb + ' 480w, ' + src + ' 1200w');
     var imgTag = '<img src="' + src + '"' + (set ? ' srcset="' + set + '" sizes="(max-width:520px) 46vw, 220px"' : '') + ' alt="';
     var on = isFav(p.id) ? ' on' : '';
     /* the discounts page badges every card with the discount it carries; the

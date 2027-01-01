@@ -57,9 +57,12 @@
   /* a card draws a thumbnail: give it the small file at 480w and the full one at
      1200w, so a phone downloads the thumb instead of the photograph. The product
      page and the gallery keep the full size. */
+  function thumbOf(p) {
+    return p.replace(/\.jpe?g$/i, '.webp');
+  }
   function imgSet(p) {
     if (!p || isUrl(p)) { return ''; }
-    return BASE + 'assets/photos/s/' + p + ' 480w, ' + imgSrc(p) + ' 1200w';
+    return BASE + 'assets/photos/s/' + thumbOf(p) + ' 480w, ' + imgSrc(p) + ' 1200w';
   }
   function priceHTML(existing, price, r) {
     var p = parseInt(price, 10);
