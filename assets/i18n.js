@@ -132,7 +132,13 @@
    Arabic-Indic digits while the pages now print Latin ones. Try the key as-is,
    then again with its digits in the other script, so an English reader gets
    English instead of falling through to Arabic. */
-  function arDigits(s) { return s.replace(/[0-9]/g, function (c) { return AR_DIGITS.charAt(+c); }).replace(/%/g, '\u066a'); }
+  function arDigits(s) {
+    var D = '\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669';
+    return s.replace(/[0-9]/g, function (c) { return D.charAt(+c); }).replace(/%/g, '\u066a');
+  }
+  function latDigits(s) {
+    return s.replace(/[\u0660-\u0669]/g, function (c) { return String(c.charCodeAt(0) - 0x0660); }).replace(/\u066a/g, '%');
+  }
   function lookup(s) {
     if (UI[s] != null) return UI[s];
     if (NAMES[s] != null) return NAMES[s];
@@ -150,6 +156,8 @@
     if (r != null) { return r; }
     var alt = arDigits(s);
     if (alt !== s) { r = lookup(alt); if (r != null) { return r; } }
+    var alt2 = latDigits(s);
+    if (alt2 !== s) { r = lookup(alt2); if (r != null) { return r; } }
     return null;
   }
   function hasAr(s) { return /[\u0621-\u064A]/.test(s); }
