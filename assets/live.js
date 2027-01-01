@@ -43,11 +43,6 @@
   }
 
   /* ---------- helpers ---------- */
-  /* money on the page reads in Arabic-Indic digits, like the copy around it and
-     like the cart. The catalogue and the data- attributes stay in plain digits. */
-  function arNum(n) {
-    return String(n).replace(/[0-9]/g, function (c) { return '٠١٢٣٤٥٦٧٨٩'[+c]; });
-  }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
       return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c];
@@ -62,11 +57,11 @@
   function priceHTML(existing, price, r) {
     var p = parseInt(price, 10);
     if (isNaN(p)) { return existing; }
-    var txt = arNum(p) + ' جنيه';
+    var txt = p + ' جنيه';
     if (!existing) { return txt; }
     /* keep showing a struck price wherever the page shows one, on the site's rule */
     var m = /<s>([^<]*)<\/s>/.exec(existing);
-    if (m) { return '<s>' + arNum(struck(p, r)) + ' جنيه</s> ' + txt; }
+    if (m) { return '<s>' + struck(p, r) + ' جنيه</s> ' + txt; }
     return txt;
   }
   function index() {
@@ -233,7 +228,7 @@
     if (rangeOf(id)) {
       var prr = card.querySelector('.price');
       var rp = priceFor(r);
-      if (prr && rp != null) { prr.textContent = 'من ' + arNum(fromPrice(r)) + ' جنيه'; }
+      if (prr && rp != null) { prr.textContent = 'من ' + fromPrice(r) + ' جنيه'; }
       var ab = card.querySelector('[data-add]');
       if (ab && ab.parentNode) { ab.parentNode.removeChild(ab); }
       return;
@@ -310,14 +305,14 @@
       return '<li class="card" data-id="' + r.id + '" data-range="1" data-live-new="1">'
         + (r.is_new ? '<span class="newtag">جديد</span>' : '')
         + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(altOf(r.id, r.name)) + '" loading="lazy" decoding="async"></span>'
-        + '<span class="name">' + esc(r.name) + '</span><span class="price">من ' + arNum(fromPrice(r)) + ' جنيه</span></a>'
+        + '<span class="name">' + esc(r.name) + '</span><span class="price">من ' + fromPrice(r) + ' جنيه</span></a>'
         + '<button class="fav" type="button" data-fav="' + r.id + '" aria-label="ضيف للمفضلة">♡</button></li>';
     }
-    var old = '<s>' + arNum(struck(price, r)) + ' جنيه</s> ';
+    var old = '<s>' + struck(price, r) + ' جنيه</s> ';
     return '<li class="card" data-id="' + r.id + '" data-live-new="1">'
       + (r.is_new ? '<span class="newtag">جديد</span>' : '')
       + '<a class="tile" href="' + href + '"><span class="thumb"><img src="' + ph + '" alt="' + esc(altOf(r.id, r.name)) + '" loading="lazy" decoding="async"></span>'
-      + '<span class="name">' + esc(r.name) + '</span><span class="price">' + old + arNum(price) + ' جنيه</span></a>'
+      + '<span class="name">' + esc(r.name) + '</span><span class="price">' + old + price + ' جنيه</span></a>'
       + '<button class="fav" type="button" data-fav="' + r.id + '" aria-label="ضيف للمفضلة">♡</button>'
       + '<button class="addbtn" type="button" data-add="' + r.id + '" data-name="' + esc(r.name) + '" data-price="' + price
       + '" data-pricetext="' + price + ' جنيه" data-photo="' + ph + '">أضف للسلة</button></li>';
