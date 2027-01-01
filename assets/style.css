@@ -658,3 +658,9 @@ body.has-picks main > .colourpick{margin:8px 0 10px}
 .trustrow li{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;font-size:10.5px;line-height:1.35;color:var(--ink)}
 .trustrow svg{width:20px;height:20px;stroke:var(--accent);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .cod.shiplink{margin-top:8px;font-size:12px}
+
+/* 1 Jan: stated-fact bullets above the buy area - only what the product's own copy says */
+.facts{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:5px}
+.facts li{position:relative;padding-inline-start:16px;font-size:12.5px;line-height:1.6;color:var(--ink)}
+.facts li::before{content:'';position:absolute;inset-inline-start:3px;top:8px;width:6px;height:6px;border-radius:50%;background:var(--accent);opacity:.65}
+.facts b{font-weight:700;color:var(--ink2,#6b6259);margin-inline-end:6px}
