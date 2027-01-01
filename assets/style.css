@@ -652,3 +652,9 @@ html[dir=ltr] body{text-align:left}
 
 /* variant pages: the option row sits under the title, clear of the sticky buy bar */
 body.has-picks main > .colourpick{margin:8px 0 10px}
+
+/* 1 Jan: trust row under the buy area - four icons, short labels, no claim the shop cannot keep */
+.trustrow{list-style:none;margin:12px 0 0;padding:10px 8px;display:grid;grid-template-columns:repeat(4,1fr);gap:9px 6px;border:1px solid var(--hairline);border-radius:14px;background:#fff}
+.trustrow li{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;font-size:10.5px;line-height:1.35;color:var(--ink)}
+.trustrow svg{width:20px;height:20px;stroke:var(--accent);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cod.shiplink{margin-top:8px;font-size:12px}
