@@ -4323,5 +4323,7 @@ window.DVI18N_SENT = {
 "طقم قواعد تحريك الأثاث بعجلات وفرامل": "Furniture mover set with metal bars, wheels and brakes",
 "قاعدتين معدن، كل واحدة فيها عجلة وفرامل، ووسادات مطاطية بتمسك تحت الأثاث من غير ما تجرحه. الطقم بيشيل لحد 300 كيلو ويلف 360 درجة، وبيخليكي تحركي الدولاب أو السرير لوحدك.": "Two metal bars, each with a wheel and a brake, and rubber pads that grip the furniture without marking it. The set holds up to 300 kg and turns through 360 degrees.",
 "براد جرانيت منقّط بيد خشبي وصفارة": "Speckled granite kettle with wooden handle and whistle",
-"براد جرانيت منقّط، بيد خشب ومقبض خشب على الغطا، وفيه صفارة بتبلّغك لما المية تغلي. متاح بحجمين: 2 لتر و3 لتر.": "A speckled granite kettle with a wooden handle and a wooden knob on the lid, and a whistle that sounds when the water boils. Available in 2 L and 3 L."
+"براد جرانيت منقّط، بيد خشب ومقبض خشب على الغطا، وفيه صفارة بتبلّغك لما المية تغلي. متاح بحجمين: 2 لتر و3 لتر.": "A speckled granite kettle with a wooden handle and a wooden knob on the lid, and a whistle that sounds when the water boils. Available in 2 L and 3 L.",
+"ترمس شاي زجاج حراري 1 لتر بيد خشب": "1 litre glass-lined thermal flask with a wooden handle",
+"ترمس شاي وقهوة، زجاج حراري من الداخل بيحفظ السخن والبارد، وبيد خشب. السعة 1 لتر.": "A tea and coffee flask with a glass lining that keeps drinks hot or cold, and a wooden handle. 1 litre."
 };
