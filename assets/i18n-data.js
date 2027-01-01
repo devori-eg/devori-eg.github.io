@@ -4331,5 +4331,7 @@ window.DVI18N_SENT = {
 "شماعة ستاند مشروم للملابس والشنط 168 سم": "Mushroom coat and bag stand, 168 cm",
 "شماعة ستاند مشروم بمعدن قوي وثابت، فيها خطافات ملونة لتعليق الملابس والشنط والكابات. الارتفاع 168 سم على قاعدة 30 سم، ومناسبة للمدخل أو غرفة النوم أو أوضة الأطفال.": "A mushroom coat stand in strong, steady metal with coloured hooks for coats, bags and caps. 168 cm tall on a 30 cm base, for a hallway, bedroom or children's room.",
 "رول مفرش سيليكون للأدراج والدواليب 10 متر": "Ten metre silicone drawer and shelf liner roll",
-"رول مفرش سيليكون محبب بطول 10 متر، بيتفرش في الأدراج والدواليب والمطبخ ودرج التلاجة، وبيتشال ويتغسل بالماء. الأشكال بتختلف من رول للتاني.": "A ten metre roll of textured silicone liner for drawers, cupboards, the kitchen and the fridge drawer. It lifts out and washes with water, and the patterns vary from roll to roll."
+"رول مفرش سيليكون محبب بطول 10 متر، بيتفرش في الأدراج والدواليب والمطبخ ودرج التلاجة، وبيتشال ويتغسل بالماء. الأشكال بتختلف من رول للتاني.": "A ten metre roll of textured silicone liner for drawers, cupboards, the kitchen and the fridge drawer. It lifts out and washes with water, and the patterns vary from roll to roll.",
+"طقم 6 كاسات زجاج مضلع بقاعدة مدورة": "Six faceted glass tumblers with a fluted round base",
+"طقم 6 كاسات زجاج بجسم مضلع وقاعدة مدورة، ينفعوا للعصير والمياه وأي حاجة باردة. متاح بلونين: شفاف ووردي.": "A set of six glass tumblers with a faceted body and a rounded base, for juice, water and any cold drink. In two colours: clear and pink."
 };
