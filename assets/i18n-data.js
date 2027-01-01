@@ -4317,5 +4317,7 @@ window.DVI18N_SENT = {
 "مكبس برجر معدني بمسكة خشب": "Metal burger press with a wooden handle",
 "مكبس برجر معدني بمسكة خشب، وبييجي معاه الحلقة اللي بتشكّل بيها القرص. بتحطي اللحمة في الحلقة وتضغطي، وبتطلع أقراص متساوية وسماكة واحدة، وسهل تتنضف بعد الاستخدام.": "Metal burger press with a wooden handle, and the ring that shapes the patty comes with it. Put the mince in the ring and press; the patties come out even and the same thickness, and it cleans up easily.",
 "صينية تقديم قاعدة رخام بحرف فضي": "Marble-base serving tray with a silver cut-out rim",
-"صينية تقديم بقاعدة رخام، والحرف الفضي حواليها مخرّم. متوفرة دائرية ٢٨ سم ومستطيلة ٣٠×٤٠ سم، والسعر بيتغير حسب المقاس. الصورة للشكل الدائري ٢٨ سم.": "Serving tray with a marble base and a silver cut-out rim. Available round 28 cm and rectangular 30x40 cm; the price changes with the size. The photo shows the round 28 cm."
+"صينية تقديم بقاعدة رخام، والحرف الفضي حواليها مخرّم. متوفرة دائرية ٢٨ سم ومستطيلة ٣٠×٤٠ سم، والسعر بيتغير حسب المقاس. الصورة للشكل الدائري ٢٨ سم.": "Serving tray with a marble base and a silver cut-out rim. Available round 28 cm and rectangular 30x40 cm; the price changes with the size. The photo shows the round 28 cm.",
+"استاند ركن معدني أسود دورين للمطبخ": "Two tier black metal corner stand",
+"استاند ركن معدني أسود دورين، بيتحط في ركن المطبخ عشان تستغلي المساحة. الرفين شبكة معدن سودا، والتصميم بيخليه يقف في الركن.": "A two tier black metal corner stand for the kitchen, with a wire shelf on each level."
 };
