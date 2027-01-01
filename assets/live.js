@@ -451,7 +451,13 @@
     /* a page that runs packs (DVPack) owns the sticky bar and the add buttons:
        it derives every pack price from the catalogue base, which we hand it here */
     var packOwns = !!(window.DVPack && window.DVPack.sync);
-    if (pp != null) { document.body.setAttribute('data-base', pp); }
+    /* when a size or colour chip is chosen, that chip's price is the base: the
+       catalogue figure is the cheapest variant, and writing it back here made
+       the pack sync reset the sticky bar to the first chip a moment after the
+       shopper picked a dearer one */
+    var onChip = document.querySelector('.cchip.is-on');
+    var chipPrice = onChip ? (parseInt(onChip.getAttribute('data-price'), 10) || 0) : 0;
+    if (pp != null) { document.body.setAttribute('data-base', chipPrice || pp); }
     var pr = document.querySelector('.price');
     if (pr && !hasSizes && pp != null) {
       var h = priceHTML(pr.innerHTML, pp, r);
