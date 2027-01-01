@@ -1459,6 +1459,8 @@ window.DVI18N_NAMES = {
 "طقم ملاية صالون 10 قطع": "10-piece living room upholstery set"
 };
 window.DVI18N_SENT = {
+"أطباق خشب فلات، بمقاس 10 سم و15 سم و20 سم و25 سم.": "Flat wooden plates, in 10 cm, 15 cm, 20 cm and 25 cm sizes.",
+"أطباق خشب بومبية، بمقاس 10 سم و15 سم و20 سم و25 سم.": "Bombay wooden plates, in 10 cm, 15 cm, 20 cm and 25 cm sizes.",
 "والسعر للطقم كله.": "The price is for the whole set.",
 "السعر لفرشة واحدة، واللون حسب المتاح.": "The price is for one brush, and the colour depends on what is in stock.",
 "السعر لطبق واحد.": "The price is for one plate.",
