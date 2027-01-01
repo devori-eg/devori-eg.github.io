@@ -4357,7 +4357,7 @@ window.DVI18N_SENT = {
 "طبق غويط بورسلين 22 سم": "Deep porcelain plate, 22 cm",
 "بولة تقديم بورسلين 25 سم بمقبضين": "Porcelain serving bowl, 25 cm, with two handles",
 "طقم 6 مجات قهوة بورسلين": "Set of 6 porcelain coffee mugs",
-"طاسة بورسلين 18 سم": "Porcelain serving pan, 18 cm",
+"طاسة بورسلين 18 سم": "Porcelain serving dish, 18 cm",
 "مفرش أرفف وثلاجة 4 قطع": "Set of 4 shelf and fridge liners",
 "قطاعة و مجفف خضار متعدد الاستخدامات 5 شفرات": "5-blade vegetable chopper and dryer",
 "فانوس مئذنة كريمي مضيء 60 سم": "Illuminated cream minaret lantern, 60 cm",
