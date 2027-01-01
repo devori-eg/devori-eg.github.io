@@ -150,6 +150,13 @@
       btns[i].setAttribute('data-pricetext', money);
       btns[i].setAttribute('data-size', size);
     }
+    /* a page that also carries pack tiers keeps its base on the body: without
+       this the tier sync rewrites the bar back to the first chip's price a
+       moment after the chip is chosen */
+    if (document.body.hasAttribute('data-base')) {
+      document.body.setAttribute('data-base', price);
+      if (window.DVPack && window.DVPack.sync) { window.DVPack.sync(1); }
+    }
   }
     document.addEventListener('click', function (ev) {
     var ch = ev.target.closest ? ev.target.closest('.cchip') : null;
