@@ -128,7 +128,12 @@
     return s;
   }
 
-  function dict(s) {
+  /* the dictionary keys are the Arabic page text as it was written, and many carry
+   Arabic-Indic digits while the pages now print Latin ones. Try the key as-is,
+   then again with its digits in the other script, so an English reader gets
+   English instead of falling through to Arabic. */
+  function arDigits(s) { return s.replace(/[0-9]/g, function (c) { return AR_DIGITS.charAt(+c); }).replace(/%/g, '\u066a'); }
+  function lookup(s) {
     if (UI[s] != null) return UI[s];
     if (NAMES[s] != null) return NAMES[s];
     if (SENT[s] != null) return SENT[s];
@@ -138,6 +143,13 @@
       if (NAMES[t2] != null) return NAMES[t2];
       if (SENT[t2] != null) return SENT[t2];
     }
+    return null;
+  }
+  function dict(s) {
+    var r = lookup(s);
+    if (r != null) { return r; }
+    var alt = arDigits(s);
+    if (alt !== s) { r = lookup(alt); if (r != null) { return r; } }
     return null;
   }
   function hasAr(s) { return /[\u0621-\u064A]/.test(s); }
