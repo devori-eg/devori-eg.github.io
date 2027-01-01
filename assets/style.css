@@ -682,3 +682,12 @@ body.has-picks main > .colourpick{margin:8px 0 10px}
 .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 0}
 .tier{border:1px solid var(--hairline);background:#fff;border-radius:12px;padding:9px 6px;font:inherit;font-size:12px;font-weight:600;color:var(--ink);cursor:pointer;line-height:1.45}
 .tier.is-on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset;color:var(--accent)}
+
+/* two optional questions at the end of the order form (1 Jan) */
+.askwhy{border:1px solid var(--hairline);border-radius:14px;padding:12px 14px;margin:14px 0 6px;background:#fff}
+.askhead{margin:0 0 10px;font-size:13px;color:var(--muted);line-height:1.5}
+.askf{display:block;margin:0 0 10px}
+.askf:last-child{margin-bottom:0}
+.askf span{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+.askf textarea{width:100%;box-sizing:border-box;border:1px solid var(--hairline);border-radius:10px;padding:9px 11px;font:inherit;font-size:13px;resize:vertical;background:#fff;color:var(--ink)}
+.askf textarea:focus{outline:none;border-color:var(--accent)}

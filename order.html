@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=190b27fc">
+<link rel="stylesheet" href="assets/style.css?v=735388f2">
 <script defer src="assets/live.js?v=a1fe8106"></script>
 <script defer src="assets/app.js?v=5c79a5be"></script>
 <script defer src="assets/ui.js?v=7afc8d32"></script>
@@ -62,6 +62,13 @@
 </div>
 <div id="ordersummary" class="ordersum"></div>
 <ul class="trust"><li><span class="ti" aria-hidden="true">₪</span><b>الدفع عند الاستلام</b></li><li><span class="ti" aria-hidden="true">⟳</span><b>توصيل لكل مصر في ١–٥ أيام</b><span class="ts">الشحن من ١٠٠ جنيه حسب المحافظة</span></li><li><span class="ti" aria-hidden="true">✆</span><b>الدعم على واتساب بيرد في دقايق</b></li></ul>
+<div class="askwhy">
+<p class="askhead">سؤالين اختياريين، تجاوبيهم لو حابة — مش شرط خالص</p>
+<label class="askf"><span>إيه اللي خلاك تشتري النهاردة؟</span>
+<textarea name="why_buy" rows="2" maxlength="400" placeholder="اختياري"></textarea></label>
+<label class="askf"><span>إيه اللي كان ممكن يخليك ما تشتريش؟</span>
+<textarea name="why_not_buy" rows="2" maxlength="400" placeholder="اختياري"></textarea></label>
+</div>
 <button class="order" type="submit" id="sendbtn">أكدي الطلب</button>
 <p class="orderrefuse"></p>
 <p class="note">الدفع عند الاستلام متاح، والخصم ٥٪ لو دفعتِ بإنستا باي.</p>
@@ -349,7 +356,10 @@
   function payload(t,d){
     return {
       items:t.v.map(function(it){return {code:it.id,name:it.name,price:it.price,qty:it.qty,size:it.size||'',colour:it.colour||''}}),
-      customer:{name:d.get('name'),phone:(window.DVPromo?window.DVPromo.digits(d.get('phone')):d.get('phone')),gov:d.get('gov'),address:(d.get('addr')||'').trim(),landmark:(d.get('landmark')||'').trim(),phone2:(d.get('phone2')||'').trim(),note:d.get('note')||'',shipping_fee:(t.ship||0)},
+      customer:{name:d.get('name'),phone:(window.DVPromo?window.DVPromo.digits(d.get('phone')):d.get('phone')),gov:d.get('gov'),address:(d.get('addr')||'').trim(),landmark:(d.get('landmark')||'').trim(),phone2:(d.get('phone2')||'').trim(),note:d.get('note')||'',shipping_fee:(t.ship||0),
+        /* two optional answers, stored on the order row inside the customer block:
+           the function writes that block as it receives it */
+        why_buy:(d.get('why_buy')||'').trim().slice(0,400),why_not_buy:(d.get('why_not_buy')||'').trim().slice(0,400)},
       promo:promoOn()?{code:CODE,phone:window.DVPromo.phone()}:null,
       payment:{method:t.pay,discount:t.payOff},
       totals:{subtotal:t.sub,discount:t.off,total:t.total},
