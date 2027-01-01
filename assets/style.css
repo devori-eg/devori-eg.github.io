@@ -664,3 +664,7 @@ body.has-picks main > .colourpick{margin:8px 0 10px}
 .facts li{position:relative;padding-inline-start:16px;font-size:12.5px;line-height:1.6;color:var(--ink)}
 .facts li::before{content:'';position:absolute;inset-inline-start:3px;top:8px;width:6px;height:6px;border-radius:50%;background:var(--accent);opacity:.65}
 .facts b{font-weight:700;color:var(--ink2,#6b6259);margin-inline-end:6px}
+
+/* 1 Jan: the shipping floor and the arrival promise, one line at the price */
+.shipnote{margin:8px 0 0;font-size:12.5px;font-weight:600;color:var(--accent);display:flex;align-items:center;gap:6px}
+.shipnote svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
