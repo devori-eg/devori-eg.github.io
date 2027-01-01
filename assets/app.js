@@ -103,7 +103,7 @@
     /* the discounts page badges every card with the discount it carries; the
        percentage sits in the card's corner, clear of the struck price */
     var fresh = (PAGESCOPE === 'sale')
-      ? '<span class="newtag offtag">٢٠٪</span>'
+      ? '<span class="newtag offtag">20٪</span>'
       : (p.new ? '<span class="newtag">جديد</span>' : '');
     if (p.best) { fresh += '<span class="newtag besttag">الأكثر مبيعًا</span>'; }
     if (p.range) {

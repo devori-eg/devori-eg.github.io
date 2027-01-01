@@ -285,14 +285,14 @@
       + '<input name="code" type="text" autocomplete="off" placeholder="كود الهدية" aria-label="كود الهدية" value="' + (promoOn() ? CODE : '') + '">'
       + '<input name="phone" type="tel" inputmode="tel" autocomplete="off" placeholder="رقم الموبايل" aria-label="رقم الموبايل" value="' + (window.DVPromo ? esc(window.DVPromo.shown()) : '') + '">'
       + '<button type="submit">تطبيق</button></form>';
-    if (promoOn()) { html += '<p class="note free">هدية ٥٠ جنيه على أول أوردر: -' + money(t.off) + '</p>'; }
+    if (promoOn()) { html += '<p class="note free">هدية 50 جنيه على أول أوردر: -' + money(t.off) + '</p>'; }
     html += '<p class="promoerr" id="promoerr" hidden></p>';
 
     html += '<div class="totals"><span>الإجمالي</span><b>' + money(t.total) + '</b></div>';
     if (t.off) { html += '<p class="note">قبل الهدية: ' + money(t.sub) + '</p>'; }
     html += '<p class="note">' + (t.total >= FREE
       ? 'الشحن مجاني لأن طلبك فوق ' + money(FREE) + '.'
-      : 'الشحن من ١٠٠ جنيه حسب المحافظة، ومجاني فوق ' + money(FREE) + '.') + '</p>';
+      : 'الشحن من 100 جنيه حسب المحافظة، ومجاني فوق ' + money(FREE) + '.') + '</p>';
     html += '<div id="setrow"></div>';
     html += '<a class="order" href="' + BASE + 'order.html">كمّلي الطلب — ' + money(t.total) + '</a>';
     html += '<p class="note"><a href="' + BASE + 'cart.html">شوف السلة كاملة</a></p>';
