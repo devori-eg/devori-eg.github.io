@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=dc66d99c">
+<link rel="stylesheet" href="assets/style.css?v=190b27fc">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script defer src="assets/live.js?v=7f195fc8"></script>
 <script defer src="assets/app.js?v=10deb297"></script>
@@ -153,7 +153,7 @@
     GOVLIST.forEach(function (g) { h += '<option value="' + g + '"' + (g === sel ? ' selected' : '') + '>' + g + '</option>'; });
     return h;
   }
-  function money(n) { return n + ' جنيه'; }
+  function money(n) { return String(n).replace(/[0-9]/g, function(c){ return '٠١٢٣٤٥٦٧٨٩'[+c]; }) + ' جنيه'; }
   /* product names are stored in Arabic with the cart item, so a row added before
      the visitor switched to English would keep its Arabic name. Translate at paint
      time; in Arabic the dictionary hands the string straight back. */
@@ -207,13 +207,14 @@
       html += '<p class="note" id="shipnote">الشحن لمحافظة ' + gov + ': ' + money(ship) + '.</p>';
     }
     html += '<div class="totals grand"><span>الإجمالي النهائي</span><b>' + money(grand) + '</b></div>';
-    var pct = Math.max(0, Math.min(100, Math.round((total / FREE) * 100)));
+    var goodsNet = Math.max(0, total - off);
+    var pct = Math.max(0, Math.min(100, Math.round((goodsNet / FREE) * 100)));
     if (freeShip) {
       html += '<div class="freeship done" id="shipbar"><p class="fsmsg">شحن مجاني ✓</p>'
         + '<div class="fstrack" role="progressbar" aria-valuemin="0" aria-valuemax="' + FREE + '" aria-valuenow="' + Math.round(total) + '"><i style="width:100%"></i></div></div>';
     } else {
-      html += '<div class="freeship" id="shipbar"><p class="fsmsg">باقي لك ' + money(FREE - total) + ' وتوصلك مجانًا</p>'
-        + '<div class="fstrack" role="progressbar" aria-valuemin="0" aria-valuemax="' + FREE + '" aria-valuenow="' + Math.round(total) + '"><i style="width:' + pct + '%"></i></div></div>';
+      html += '<div class="freeship" id="shipbar"><p class="fsmsg">باقي لك ' + money(FREE - goodsNet) + ' وتوصلك مجانًا</p>'
+        + '<div class="fstrack" role="progressbar" aria-valuemin="0" aria-valuemax="' + FREE + '" aria-valuenow="' + Math.round(goodsNet) + '"><i style="width:' + pct + '%"></i></div></div>';
     }
     html += '<form class="promo" id="cartpromo"><input name="code" type="text" autocomplete="off" placeholder="كود الهدية" aria-label="كود الهدية" value="' + (promoOn() ? 'DEVORI50' : '') + '"><input name="phone" type="tel" inputmode="tel" autocomplete="off" placeholder="رقم الموبايل" aria-label="رقم الموبايل" value="' + (window.DVPromo ? window.DVPromo.shown() : '') + '"><button type="submit">تطبيق</button></form>';
     if (promoOn()) { html += '<p class="note free">هدية ٥٠ جنيه على أول أوردر متطبقة على الرقم ' + (window.DVPromo ? window.DVPromo.shown() : '') + '.</p>'; }
