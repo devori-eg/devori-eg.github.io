@@ -4934,5 +4934,7 @@ window.DVI18N_SENT = {
 "طقم 6 مجات قهوة زجاج بوروسيليكات GOOD MORNING": "Set of 6 borosilicate glass coffee mugs, GOOD MORNING",
 "برطمان زجاج 550 مل بشكل كوب بغطاء خشب وشفاطة": "550 ml glass cup-shaped jar with a wooden lid and glass straw",
 "طقم ملاية صالون 10 قطع": "10-piece living room upholstery set",
-"ترمس قهوة حراري 230 مل": "230 ml vacuum coffee flask"
+"ترمس قهوة حراري 230 مل": "230 ml vacuum coffee flask",
+"طقم 3 قطع بأحجام مختلفة": "Set of 3 woven palm storage baskets, mixed sizes",
+"طقم 3 قطع مقاسات مختلفة": "Set of 3 WASHBAG toiletry bags, 21 cm, 25 cm and 30 cm"
 };
