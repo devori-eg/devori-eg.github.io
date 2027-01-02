@@ -4571,5 +4571,7 @@ window.DVI18N_SENT = {
 "مج زجاج 400 مل بغطاء محكم وشاليمو": "400 ml glass mug with a sealed lid and straw",
 "مج زجاج 400 مل بغطاء محكم وشاليمو، متوفر بألوان مختلفة.": "A 400 ml glass mug with a sealed lid and a straw. Available in different colours.",
 "ترابيزة لابتوب خشب قابلة للطي بطبعة كرتون 60x40x28": "Wooden folding laptop table with a 3D printed design, 60x40x28 cm",
-"ترابيزة لابتوب خشب قابلة للطي، مقاس 60×40×28 سم. الرسمة مطبوعة 3D مش استيكر.": "A wooden folding laptop table, 60x40x28 cm. The design is 3D printed, not a sticker."
+"ترابيزة لابتوب خشب قابلة للطي، مقاس 60×40×28 سم. الرسمة مطبوعة 3D مش استيكر.": "A wooden folding laptop table, 60x40x28 cm. The design is 3D printed, not a sticker.",
+"دورق عصير كريستال بغطاء زجاج وصنبور معدن 3 و5 لتر": "Crystal juice dispenser with a glass lid and a metal tap, 3 and 5 litres",
+"دورق عصير كريستال بغطاء زجاجي وصنبور معدن، متوفر 3 لتر و5 لتر. بيتحط على السفرة أو في التلاجة.": "A crystal juice dispenser with a glass lid and a metal tap, in 3 litres and 5 litres. For the table or the fridge."
 };
