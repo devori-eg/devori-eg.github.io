@@ -343,7 +343,7 @@ window.DVI18N_UI = {
 "من": "From",
 "لـ": "to",
 "سم": "cm",
-"قطعة": "piece",
+"قطعة": "1 piece",
 "قطع": "pieces",
 "اللون": "Colour",
 "اللون:": "Colour:",
