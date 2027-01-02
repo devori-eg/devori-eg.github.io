@@ -1707,7 +1707,7 @@ window.DVI18N_SENT = {
 "السعر بيتغير حسب عدد الأدوار.": "The price changes with the number of tiers.",
 "الشكل بيتأكد معاكي بالتليفون قبل الشحن": "The design is confirmed with you by phone before shipping.",
 "3 لتر، 5 لتر": "3 and 5 litres",
-"بمقاس 47×30×20 سم، وخامته كتان. بيستخدم لترتيب الهدوم.": "Measures 47×30×20 cm, in linen, for sorting clothes.",
+"بمقاس 47×30×20 سم، وخامته كتان رمادي، وله إيدين للشيل والغطا بيتشال. بيستخدم لترتيب الهدوم.": "Measures 47×30×20 cm, in grey linen, with two carry handles and a lid that lifts off. For sorting clothes.",
 "2.3 لتر مع 6 أكواب في حامل، والصب بضغطة واحدة، بألوان أبيض وكريمي وأحمر.": "2.3 litres with 6 cups in a holder, pours with one press, in white, cream and red.",
 "بمقاس 10 سم و15 سم و20 سم و25 سم.": "In 10 cm, 15 cm, 20 cm and 25 cm sizes.",
 "والسعر للطقم كله.": "The price is for the whole set.",
