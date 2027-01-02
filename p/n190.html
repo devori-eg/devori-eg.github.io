@@ -90,6 +90,7 @@
     for(var j=0;j<sibs.length;j++){sibs[j].classList.remove('is-on');}
     ch.classList.add('is-on');
     applySize(ch);
+    setTimeout(function(){ applySize(ch); }, 80);
   });
 })();
 </script>
