@@ -209,7 +209,7 @@
     for (i = 0; i < chips.length; i++) {
       var cq = parseInt(chips[i].getAttribute('data-qty'), 10) || 1;
       if (cq === q) { chips[i].classList.add('is-on'); } else { chips[i].classList.remove('is-on'); }
-      if (base) { chips[i].textContent = packLabel(cq) + ' · ' + ar(packUnit(cq) * cq) + ' جنيه'; }
+      if (base) { chips[i].textContent = packLabel(cq) + ' · ' + ar(packUnit(cq) * cq); }
     }
     var btns = document.querySelectorAll('[data-add="' + (document.body.getAttribute('data-pid') || '') + '"]');
     for (i = 0; i < btns.length; i++) {
