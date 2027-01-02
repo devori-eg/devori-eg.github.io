@@ -1456,7 +1456,8 @@ window.DVI18N_NAMES = {
 "طقم 3 قطع بورسلين حراري أحمر بأغطية": "3-piece red heat-proof porcelain set with lids, 2,300, 1,800 and 1,500 ml",
 "طقم 6 مجات قهوة زجاج بوروسيليكات GOOD MORNING": "Set of 6 borosilicate glass coffee mugs, GOOD MORNING",
 "برطمان زجاج 550 مل بشكل كوب بغطاء خشب وشفاطة": "550 ml glass cup-shaped jar with a wooden lid and glass straw",
-"طقم ملاية صالون 10 قطع": "10-piece living room upholstery set"
+"طقم ملاية صالون 10 قطع": "10-piece living room upholstery set",
+"طقم بلانشات تقطيع 4 قطع بحامل": "Cutting board set, 4 pieces with a holder"
 };
 window.DVI18N_SENT = {
 "بمقاس 10 سم و15 سم و20 سم و25 سم.": "In 10 cm, 15 cm, 20 cm and 25 cm sizes.",
