@@ -85,7 +85,7 @@
   var RULES = [
     [/^خصم\s*([٠-٩0-9]+)\s*٪$/, function (m) { return digits(m[1]) + '% off'; }],
     [/^([٠-٩0-9]+)\s*منتج$/, function (m) { return digits(m[1]) + ' products'; }],
-    [/^باقي\s*(.+?)\s*وتوصلك\s*مجان\S*$/, function (m) { return money(m[1]) + ' more for free delivery'; }],
+    [/^باقي\s*(?:لك\s*)?(.+?)\s*وتوصلك\s*مجان\S*$/, function (m) { return money(m[1]) + ' more for free delivery'; }],
     [/^للشحن المجاني$/, function () { return 'for free delivery'; }],
     [/^الشحن لمحافظة\s*(.+?):\s*(.+)$/, function (m) { return 'Shipping to ' + gov(m[1]) + ': ' + money(m[2]); }],
     [/^اطلب دلوقتي واستلم قبل\s*(.+)$/, function (m) { return 'Order now, receive before ' + date(m[1]); }],
