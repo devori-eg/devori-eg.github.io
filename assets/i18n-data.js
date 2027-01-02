@@ -1462,6 +1462,15 @@ window.DVI18N_NAMES = {
 "طقم بلانشات تقطيع 4 قطع بحامل": "Cutting board set, 4 pieces with a holder"
 };
 window.DVI18N_SENT = {
+"فوانيس وأطقم ضيافة": "Lanterns and serving sets",
+"ستانلس وزجاج وحراريات": "Stainless, glass and ovenware",
+"صواني وأطقم تقديم وخشاف": "Trays, serving sets and compotes",
+"منظمات وعلب وشماعات": "Organisers, boxes and hangers",
+"فرش ومساحات وجرادل": "Brushes, squeegees and buckets",
+"أطقم حمام ودسبنسر وموازين": "Bath sets, dispensers and scales",
+"بلانشات وصفايات وحلل": "Boards, strainers and pots",
+"براويز وكوسترات ولمسات": "Frames, coasters and finishing touches",
+"أجهزة صغيرة وأدوات متنوعة": "Small appliances and assorted tools",
 "توصيل لأي مكان في مصر في 1–5 أيام": "Delivery anywhere in Egypt in 1–5 days",
 "ملايات وأطقم كوشة ووسائد": "Sheets, boudoir sets and pillows",
 "مكبس برجر ستانلس ستيل 12 سم، مكبس برجر ستانلس ستيل 12 سم بمسكة بني غامق، والقاعدة مضلعة. الصورة على خلفية بيضا ومن غير أي إضافات.": "A 12 cm stainless steel burger press with a dark brown handle and a ribbed base. The photo is on a plain white background with nothing added.",
