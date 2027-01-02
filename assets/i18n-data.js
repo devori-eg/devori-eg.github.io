@@ -1462,6 +1462,7 @@ window.DVI18N_NAMES = {
 "طقم بلانشات تقطيع 4 قطع بحامل": "Cutting board set, 4 pieces with a holder"
 };
 window.DVI18N_SENT = {
+"صينية تقديم دائرية بقاعدة رخام سوداء وحافة معدنية فضية مفرغة، مقاس 28 سم.": "A round serving tray on a black marble base with an openwork silver metal rim, 28 cm.",
 "40×50 سم": "40×50 cm",
 "المقاس": "Size",
 "طقم": "Set",
