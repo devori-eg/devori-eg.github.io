@@ -1462,6 +1462,8 @@ window.DVI18N_NAMES = {
 "طقم بلانشات تقطيع 4 قطع بحامل": "Cutting board set, 4 pieces with a holder"
 };
 window.DVI18N_SENT = {
+"توصيل لأي مكان في مصر في 1–5 أيام": "Delivery anywhere in Egypt in 1–5 days",
+"ملايات وأطقم كوشة ووسائد": "Sheets, boudoir sets and pillows",
 "مكبس برجر ستانلس ستيل 12 سم، مكبس برجر ستانلس ستيل 12 سم بمسكة بني غامق، والقاعدة مضلعة. الصورة على خلفية بيضا ومن غير أي إضافات.": "A 12 cm stainless steel burger press with a dark brown handle and a ribbed base. The photo is on a plain white background with nothing added.",
 "ملاعق كبيرة، ملاعق صغيرة، شوك كبير، شوك صغيرة، سكينة": "Large spoons, small spoons, large forks, small forks, knife",
 "ملايات وأطقم كوفيرتات ووسائد للمرة والكوشة.": "Sheets, duvet sets and pillows for the bedroom and the boudoir.",
