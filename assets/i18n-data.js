@@ -4561,5 +4561,7 @@ window.DVI18N_SENT = {
 "3 قطع": "3 pieces",
 "أبيض": "White",
 "سكرية زجاج فروست بغطاء ومقبض ذهبي بفروع وردة": "Frosted glass sugar bowl with a gold lid and knob",
-"سكرية زجاج فروست بغطاء ومقبض ذهبي، وعليها فروع وردة. بتتحط على السفرة أو على رف المطبخ.": "A frosted glass sugar bowl with a gold lid and knob, finished with gold rose branches. For the table or a kitchen shelf."
+"سكرية زجاج فروست بغطاء ومقبض ذهبي، وعليها فروع وردة. بتتحط على السفرة أو على رف المطبخ.": "A frosted glass sugar bowl with a gold lid and knob, finished with gold rose branches. For the table or a kitchen shelf.",
+"طقم شاي 18 قطعة زجاج فروست بفروع وردة ذهبي": "18-piece frosted tea set with gold rose branches",
+"طقم شاي 18 قطعة: 6 كوبايات زجاج فروست بفروع وردة دهبي، و6 صحون بحرف دهبي، و6 معالق دهبي. السعر للطقم كله.": "An 18-piece tea set: 6 frosted glasses with gold rose branches, 6 gold-rimmed saucers and 6 gold spoons. The price is for the whole set."
 };
