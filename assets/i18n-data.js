@@ -444,6 +444,7 @@ window.DVI18N_NAMES = {
 "علبة مناديل": "Tissue box",
 "منظم دريسينج بوكس": "Dressing box organiser",
 "منظم ملابس للدريسينج بوكس": "Clothes organiser for the dressing box",
+"منظم ملابس للدريسينج بوكس 47×30×20 سم": "Clothes organiser for the dressing box, 47×30×20 cm",
 "طقم عبوات سيليكون للسفر": "Silicone travel bottle set",
 "برواز خشب حائط": "Wooden wall frame",
 "حامل شمع معدني ذهبي": "Gold metal candle holder",
@@ -1461,6 +1462,7 @@ window.DVI18N_NAMES = {
 "طقم بلانشات تقطيع 4 قطع بحامل": "Cutting board set, 4 pieces with a holder"
 };
 window.DVI18N_SENT = {
+"بمقاس 47×30×20 سم، وخامته كتان. بيستخدم لترتيب الهدوم.": "Measures 47×30×20 cm, in linen, for sorting clothes.",
 "2.3 لتر مع 6 أكواب في حامل، والصب بضغطة واحدة، بألوان أبيض وكريمي وأحمر.": "2.3 litres with 6 cups in a holder, pours with one press, in white, cream and red.",
 "بمقاس 10 سم و15 سم و20 سم و25 سم.": "In 10 cm, 15 cm, 20 cm and 25 cm sizes.",
 "والسعر للطقم كله.": "The price is for the whole set.",
