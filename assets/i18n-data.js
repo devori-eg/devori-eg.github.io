@@ -1462,6 +1462,20 @@ window.DVI18N_NAMES = {
 "طقم بلانشات تقطيع 4 قطع بحامل": "Cutting board set, 4 pieces with a holder"
 };
 window.DVI18N_SENT = {
+"قهوة 90 مل": "Coffee, 90 ml",
+"قهوة 90 مل، شاي": "Coffee 90 ml, tea",
+"كبير أزرق": "Large, blue",
+"كوستر خوص بشراشيب": "Palm-leaf coaster with tassels",
+"لتر": "1 litre",
+"مج شوربة بورسلين": "Porcelain soup mug",
+"مدالية بزخرفة متشابكة": "Medallion with an interlocking pattern",
+"مستطيل 30×40 سم": "Rectangular, 30×40 cm",
+"مطبقية ألومنيوم بصفاية معالق": "Aluminium tiered dish with a cutlery drainer",
+"ملاعق صغيرة": "Small spoons",
+"ملاعق كبيرة": "Large spoons",
+"نحاسي": "Brass",
+"هالو كيتي": "Hello Kitty",
+"هلال بخط رمضان كريم متداخل": "Crescent with interlocking Ramadan Kareem script",
 "علبة بيض أكريليك بغطاء 12 بيضة، علبة بيض أكريليك شفافة بتاخد 12 بيضة، بغطا مضلع. البيض مش مع العلبة.": "A clear acrylic egg box holding 12 eggs, with a ribbed lid. The eggs are not included.",
 "علبة تسالي شفافة 4 أقسام 30 سم بمقبض دبدوب — عرضها 30 سم، ومقبض الغطا على شكل دبدوب ذهبي. شفافة بس. التسالي اللي في الصور مش جزء من العلبة. توصيل لكل المحافظات، والدفع عند الاستلام.": "A clear 4-section snack box, 30 cm wide, with a teddy-shaped gold handle on the lid. Clear only. The snacks in the photos are not part of the box. Delivered to every governorate, with cash on delivery.",
 "علبة مناديل أكريليك بابلز بغطاء، علبة مناديل أكريليك بلون أوف وايت على شكل سحابة، بغطا وسوستة جوه بتطلّع المناديل. المناديل مش مع العلبة.": "An off-white acrylic tissue box shaped like a cloud, with a lid and a zip inside that feeds the tissues out. The tissues are not included.",
