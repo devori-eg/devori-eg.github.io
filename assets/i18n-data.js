@@ -1462,6 +1462,8 @@ window.DVI18N_NAMES = {
 "طقم بلانشات تقطيع 4 قطع بحامل": "Cutting board set, 4 pieces with a holder"
 };
 window.DVI18N_SENT = {
+"40×50 سم": "40×50 cm",
+"المقاس": "Size",
 "طقم": "Set",
 "توصيل لأي مكان في مصر في 1–5 أيام": "Delivery anywhere in Egypt in 1–5 days",
 "ملايات وأطقم كوشة ووسائد": "Sheets, boudoir sets and pillows",
