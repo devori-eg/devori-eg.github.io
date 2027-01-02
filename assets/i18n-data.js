@@ -1462,6 +1462,11 @@ window.DVI18N_NAMES = {
 "طقم بلانشات تقطيع 4 قطع بحامل": "Cutting board set, 4 pieces with a holder"
 };
 window.DVI18N_SENT = {
+"طاجن بوركام Borcam زجاج حراري مستطيل 2750 مل بغطاء": "Rectangular heat-proof glass casserole with lid, Borcam, 2,750 ml",
+"سلة قمامة Dely من أكسا بلاستيك 10 لتر": "10 litre plastic waste bin, Dely by AKSA",
+"تربو سمايل أكسا متعدد الاستخدام": "Smile multi-purpose trolley, AKSA",
+"طقم طواجن بيركس Diamonds 3 قطع": "Set of 3 Pyrex Diamonds casserole dishes",
+"علبة حفظ باكتات الشاي والأعشاب SEMO أكريليك": "Acrylic tea-bag storage box, SEMO",
 "سلة قمامة بلاستيك Dely by AKSA Plastik 10 لتر": "10 litre plastic waste bin, Dely by AKSA Plastik",
 "تربو سمايل متعدد الاستخدام بلاستيك AKSA": "Smile multi-purpose plastic trolley, AKSA",
 "طقم 3 طواجن زجاج حراري Pyrex Diamonds بيضاوي": "Set of 3 oval heat-proof glass casserole dishes, Pyrex Diamonds",
