@@ -40,9 +40,15 @@
     var picked=d.products.filter(function(p){return ids.indexOf(p.id)!==-1});
     if(!picked.length){wrap.innerHTML='<li class="empty">لسه مفيش حاجة في المفضلة. دوسي على القلب في أي منتج وهتلاقيه هنا.</li>';return}
     wrap.innerHTML=picked.map(function(p){
-      return '<li class="card"><a class="tile" href="p/'+p.id+'.html"><span class="thumb"><img src="assets/photos/'+p.photo+'" alt=""></span><span class="name">'+p.name+'</span><span class="price">'+p.priceText+'</span></a>'+
-      '<button class="fav on" type="button" data-unfav="'+p.id+'">♥</button>'+
-      '<button class="addbtn" type="button" data-add="'+p.id+'" data-name="'+p.name+'" data-price="'+p.price+'" data-pricetext="'+p.priceText+'" data-photo="assets/photos/'+p.photo+'">أضف للسلة</button></li>';
+      /* a product with variants has no single price: the card states the floor
+         the way the grids do, and the buy button waits on the page where the
+         size is chosen. */
+      var vs=p.variants&&p.variants.length?p.variants:null;
+      var low=vs?vs.reduce(function(m,v){return v.price<m?v.price:m;},vs[0].price):p.price;
+      var price=vs?('من '+low+' جنيه'):p.priceText;
+      var buy=vs?'':'<button class="addbtn" type="button" data-add="'+p.id+'" data-name="'+p.name+'" data-price="'+p.price+'" data-pricetext="'+p.priceText+'" data-photo="assets/photos/'+p.photo+'">أضف للسلة</button>';
+      return '<li class="card"'+(vs?' data-range="1"':'')+'><a class="tile" href="p/'+p.id+'.html"><span class="thumb"><img src="assets/photos/'+p.photo+'" alt=""></span><span class="name">'+p.name+'</span><span class="price">'+price+'</span></a>'+
+      '<button class="fav on" type="button" data-unfav="'+p.id+'">♥</button>'+buy+'</li>';
     }).join('');
   });
   document.addEventListener('click',function(ev){
