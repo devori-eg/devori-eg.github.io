@@ -443,9 +443,15 @@
     var hasSizes = !!document.querySelector('.sizepick');
 
     if (name) {
+      /* the page's own heading is the name: a rename lands on the row and the
+         page in the same pass, so only a page with no heading takes the row's
+         name here. A cached catalogue must never write an old name back over
+         a page that already carries the new one. */
       var h1 = document.querySelector('main h1');
-      if (h1 && h1.textContent.trim() !== name) { h1.textContent = name; }
-      if (document.title.indexOf(name) !== 0) { document.title = name + ' — ديفوري'; }
+      if (h1 && !h1.textContent.trim()) {
+        h1.textContent = name;
+        if (document.title.indexOf(name) !== 0) { document.title = name + ' — ديفوري'; }
+      }
     }
     var pp = priceFor(r);
     /* a page that runs packs (DVPack) owns the sticky bar and the add buttons:
