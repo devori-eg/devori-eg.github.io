@@ -947,6 +947,7 @@ window.DVI18N_NAMES = {
 "باسكت غسيل بامبو ببطانة كتان وغطاء دائري 75 لتر": "Bamboo laundry basket with a linen lining and a round lid, 75 litre",
 "علبة بقوليات أو مسحوق أكريليك 2500 مل": "Acrylic dry-goods or powder container, 2,500 ml",
 "ترمس الحرم 2 لتر مع 6 أكواب": "2 litre flask with 6 cups",
+"ترمس الحرم 2.3 لتر مع 6 أكواب": "2.3 litre flask with 6 cups",
 "طقم توزيع خشب طبيعي 7 قطع بحامل": "7-piece natural wood serving set with a stand",
 "طقم عشاء وفطار بورسلين 12 قطعة أزرق": "12-piece blue porcelain dinner and breakfast set",
 "طقم علب ثلاجة سيليكون 4 قطع قابلة للطي": "Set of 4 foldable silicone fridge containers",
@@ -1460,6 +1461,7 @@ window.DVI18N_NAMES = {
 "طقم بلانشات تقطيع 4 قطع بحامل": "Cutting board set, 4 pieces with a holder"
 };
 window.DVI18N_SENT = {
+"2.3 لتر مع 6 أكواب في حامل، والصب بضغطة واحدة، بألوان أبيض وكريمي وأحمر.": "2.3 litres with 6 cups in a holder, pours with one press, in white, cream and red.",
 "بمقاس 10 سم و15 سم و20 سم و25 سم.": "In 10 cm, 15 cm, 20 cm and 25 cm sizes.",
 "والسعر للطقم كله.": "The price is for the whole set.",
 "السعر لفرشة واحدة، واللون حسب المتاح.": "The price is for one brush, and the colour depends on what is in stock.",
