@@ -4565,5 +4565,11 @@ window.DVI18N_SENT = {
 "طقم شاي 18 قطعة زجاج فروست بفروع وردة ذهبي": "18-piece frosted tea set with gold rose branches",
 "طقم شاي 18 قطعة: 6 كوبايات زجاج فروست بفروع وردة دهبي، و6 صحون بحرف دهبي، و6 معالق دهبي. السعر للطقم كله.": "An 18-piece tea set: 6 frosted glasses with gold rose branches, 6 gold-rimmed saucers and 6 gold spoons. The price is for the whole set.",
 "منظم أكياس شاي أكريليك 4 خانات": "Clear acrylic tea-bag organiser, 4 compartments",
-"منظم أكريليك شفاف بأربع خانات بغطاء، بيتحط فيه أكياس الشاي أو السكر أو أي حاجة صغيرة، وبيبان اللي جواه من غير ما تفتحيه.": "A clear acrylic organiser with four compartments and a lid, for tea bags, sugar or small odds and ends. You can see what is inside without opening it."
+"منظم أكريليك شفاف بأربع خانات بغطاء، بيتحط فيه أكياس الشاي أو السكر أو أي حاجة صغيرة، وبيبان اللي جواه من غير ما تفتحيه.": "A clear acrylic organiser with four compartments and a lid, for tea bags, sugar or small odds and ends. You can see what is inside without opening it.",
+"طقم عشاء بورسلين 32 قطعة تصميم ليمون": "32-piece porcelain dinner set, lemon design",
+"طقم عشاء بورسلين 32 قطعة بتصميم ليمون: 6 أطباق مسطحة كبيرة، و6 أطباق غويطة متوسطة، و6 أطباق مسطحة صغيرة، و6 بولات، و6 مجات، وطبقين تقديم. السعر للطقم كله.": "A 32-piece porcelain dinner set with a lemon design: 6 large flat plates, 6 medium deep plates, 6 small flat plates, 6 bowls, 6 mugs and 2 serving dishes. The price is for the whole set.",
+"مج زجاج 400 مل بغطاء محكم وشاليمو": "400 ml glass mug with a sealed lid and straw",
+"مج زجاج 400 مل بغطاء محكم وشاليمو، متوفر بألوان مختلفة.": "A 400 ml glass mug with a sealed lid and a straw. Available in different colours.",
+"ترابيزة لابتوب خشب قابلة للطي بطبعة كرتون 60x40x28": "Wooden folding laptop table with a 3D printed design, 60x40x28 cm",
+"ترابيزة لابتوب خشب قابلة للطي، مقاس 60×40×28 سم. الرسمة مطبوعة 3D مش استيكر.": "A wooden folding laptop table, 60x40x28 cm. The design is 3D printed, not a sticker."
 };
