@@ -4559,5 +4559,7 @@ window.DVI18N_SENT = {
 "3 لتر": "3 l",
 "1 لتر": "1 l",
 "3 قطع": "3 pieces",
-"أبيض": "White"
+"أبيض": "White",
+"سكرية زجاج فروست بغطاء ومقبض ذهبي بفروع وردة": "Frosted glass sugar bowl with a gold lid and knob",
+"سكرية زجاج فروست بغطاء ومقبض ذهبي، وعليها فروع وردة. بتتحط على السفرة أو على رف المطبخ.": "A frosted glass sugar bowl with a gold lid and knob, finished with gold rose branches. For the table or a kitchen shelf."
 };
