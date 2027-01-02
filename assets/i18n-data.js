@@ -1462,6 +1462,11 @@ window.DVI18N_NAMES = {
 "طقم بلانشات تقطيع 4 قطع بحامل": "Cutting board set, 4 pieces with a holder"
 };
 window.DVI18N_SENT = {
+"طقم أكواب زجاج باشابتشي أزور 6 قطع 320 مل": "Set of 6 coloured glass cups, Paşabahçe Azur, 320 ml",
+"طقم 6 كاسات زجاج باشابتشي أليجرا 425 مل": "Set of 6 glass tumblers, Paşabahçe Allegra, 425 ml",
+"طاجن زجاج حراري بوركام 2750 مل": "Heat-proof glass casserole dish, Borcam, 2,750 ml",
+"مضرب بيض سيليكون AITOS": "Silicone egg whisk, AITOS",
+"منظم أطعمة SEMO PLAST 4 أدوار": "Four-tier food organiser, SEMO PLAST",
 "صينية تقديم دائرية بقاعدة رخام سوداء وحافة معدنية فضية مفرغة، مقاس 28 سم.": "A round serving tray on a black marble base with an openwork silver metal rim, 28 cm.",
 "40×50 سم": "40×50 cm",
 "المقاس": "Size",
